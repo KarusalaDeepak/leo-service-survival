@@ -1,0 +1,13 @@
+{
+  "request_url": "https://celestrak.org/NORAD/elements/gp.php?GROUP=active&FORMAT=tle",
+  "request_start_utc": "2026-12-13T06:58:28.503993+00:00",
+  "retrieval_end_utc": "2026-12-13T06:58:36.105951+00:00",
+  "final_url": "https://celestrak.org/NORAD/elements/gp.php?GROUP=active&FORMAT=tle",
+  "http_status": 200,
+  "http_date": "Sun, 13 Dec 2026 06:58:32 GMT",
+  "last_modified": null,
+  "etag": null,
+  "bytes": 2649192,
+  "sha256": "a77ded0c816e7037b500652552fb74ad2b5138050b53305ab258b8bccd635198",
+  "original_snapshot_replaced": false
+}

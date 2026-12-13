@@ -1,5 +1,11 @@
 # Orbital-contact and forecast-sensitivity experiments
 
+**Current December update:** see [DECEMBER_REPRODUCTION.md](DECEMBER_REPRODUCTION.md)
+for the exact timestamped orbital rerun, three-date fixed-demand extension,
+twenty-assignment replication, mathematical checks and a single reproduction
+command. The following original package description refers to the retained
+November experiment, not the newer December result folders.
+
 This package adds controlled experiments to **Auditing Service-Duration Forecasts for Earth-Observation Downlink Decisions in LEO Networks**. It contains author-written code, tests, frozen calibration parameters, generated orbital-contact inputs and aggregate results. It contains no manuscript, raw network measurements, operational EO records or reviewer correspondence.
 
 ## Evidence boundary

@@ -1,0 +1,56 @@
+[
+  {
+    "bins": 2015,
+    "censor_reasons": {
+      "administrative_horizon": 5,
+      "qualifying_event": 1
+    },
+    "episodes": 6,
+    "events": 1,
+    "invalid_cycles": 1,
+    "minimum_cycles": 1,
+    "observed_bins": 2015,
+    "source_rows": 8857,
+    "target": "1.1.1.1"
+  },
+  {
+    "bins": 2015,
+    "censor_reasons": {
+      "administrative_horizon": 7
+    },
+    "episodes": 7,
+    "events": 0,
+    "invalid_cycles": 0,
+    "minimum_cycles": 1,
+    "observed_bins": 2015,
+    "source_rows": 8857,
+    "target": "8.8.8.8"
+  },
+  {
+    "bins": 2015,
+    "censor_reasons": {
+      "administrative_horizon": 5,
+      "qualifying_event": 1
+    },
+    "episodes": 6,
+    "events": 1,
+    "invalid_cycles": 1,
+    "minimum_cycles": 3,
+    "observed_bins": 2015,
+    "source_rows": 8857,
+    "target": "1.1.1.1"
+  },
+  {
+    "bins": 2015,
+    "censor_reasons": {
+      "administrative_horizon": 7
+    },
+    "episodes": 7,
+    "events": 0,
+    "invalid_cycles": 0,
+    "minimum_cycles": 3,
+    "observed_bins": 2015,
+    "source_rows": 8857,
+    "target": "8.8.8.8"
+  }
+]

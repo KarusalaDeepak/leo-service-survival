@@ -1,0 +1,15 @@
+{
+  "assignments": 20,
+  "bootstrap": 20000,
+  "exact_demand_invariance": true,
+  "interval_scope": "four outcomes per comparator per panel; no cross-panel adjustment",
+  "new_policy_cases": 3072,
+  "panels": 5,
+  "protocol_sha256": "db2963ab3ecd51dfe5896eb7889002ef445fc9eed068cbcb3d04adc20456ea61",
+  "repeated_original_policy_cases": 128,
+  "runs": 3200,
+  "seed": 72131,
+  "source_sha256": "6c2792a061b139a14eb1ab4bf5cc2154fd0fe58be023f044900ca9c4c125d7ca",
+  "status": "EXECUTED",
+  "workloads": 8
+}

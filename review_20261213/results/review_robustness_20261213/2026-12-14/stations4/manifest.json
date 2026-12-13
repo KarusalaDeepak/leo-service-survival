@@ -1,0 +1,8 @@
+{
+  "contact_sha256": "780cb1a3410e97795f9f0b9a3fda4a6a5bf260529f4b3690758d375855d04b27",
+  "elapsed_seconds": 254.48220770899206,
+  "forecast_refit": false,
+  "protocol_sha256": "db2963ab3ecd51dfe5896eb7889002ef445fc9eed068cbcb3d04adc20456ea61",
+  "runs": 640,
+  "status": "EXECUTED_AND_MODEL_CONSTRAINTS_VALIDATED"
+}

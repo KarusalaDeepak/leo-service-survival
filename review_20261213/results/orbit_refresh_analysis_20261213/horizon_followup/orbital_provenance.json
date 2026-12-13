@@ -1,0 +1,336 @@
+{
+  "acquisition": {
+    "bytes": 2649192,
+    "etag": null,
+    "final_url": "https://celestrak.org/NORAD/elements/gp.php?GROUP=active&FORMAT=tle",
+    "http_date": "Sun, 13 Dec 2026 06:58:32 GMT",
+    "http_status": 200,
+    "last_modified": null,
+    "original_snapshot_replaced": false,
+    "request_start_utc": "2026-12-13T06:58:28.503993+00:00",
+    "request_url": "https://celestrak.org/NORAD/elements/gp.php?GROUP=active&FORMAT=tle",
+    "retrieval_end_utc": "2026-12-13T06:58:36.105951+00:00",
+    "sha256": "a77ded0c816e7037b500652552fb74ad2b5138050b53305ab258b8bccd635198"
+  },
+  "contacts_sha256": "eecd83f61e2e72e9755484887e4a44b687a075a0d543bd6ca19e2c1d1575d48c",
+  "current_results_use": "timestamped December rerun",
+  "original_download_timestamp": null,
+  "propagation_start": "2026-12-13T00:00:00Z",
+  "satellites": [
+    {
+      "age_days": 0.0769792397816976,
+      "epoch_utc": "2026-12-12T22:09:09Z",
+      "name": "AQUA",
+      "norad_id": 27424,
+      "rank": 0
+    },
+    {
+      "age_days": 0.2342579403630009,
+      "epoch_utc": "2026-12-12T18:22:40Z",
+      "name": "IRS-P5 (CARTOSAT-1)",
+      "norad_id": 28649,
+      "rank": 1
+    },
+    {
+      "age_days": 0.0881959897500497,
+      "epoch_utc": "2026-12-12T21:53:00Z",
+      "name": "YAOGAN-2",
+      "norad_id": 31490,
+      "rank": 2
+    },
+    {
+      "age_days": 0.0978867799264413,
+      "epoch_utc": "2026-12-12T21:39:03Z",
+      "name": "WORLDVIEW-1 (WV-1)",
+      "norad_id": 32060,
+      "rank": 3
+    },
+    {
+      "age_days": 0.0303850202207212,
+      "epoch_utc": "2026-12-12T23:16:15Z",
+      "name": "YAOGAN-3",
+      "norad_id": 32289,
+      "rank": 4
+    },
+    {
+      "age_days": 0.0469018399273907,
+      "epoch_utc": "2026-12-12T22:52:28Z",
+      "name": "CARTOSAT-2A",
+      "norad_id": 32783,
+      "rank": 5
+    },
+    {
+      "age_days": 0.0691179296705458,
+      "epoch_utc": "2026-12-12T22:20:28Z",
+      "name": "GEOEYE 1",
+      "norad_id": 33331,
+      "rank": 6
+    },
+    {
+      "age_days": 0.2085426902770996,
+      "epoch_utc": "2026-12-12T18:59:42Z",
+      "name": "YAOGAN-4",
+      "norad_id": 33446,
+      "rank": 7
+    },
+    {
+      "age_days": 0.015273309636999,
+      "epoch_utc": "2026-12-12T23:38:00Z",
+      "name": "OCEANSAT-2",
+      "norad_id": 35931,
+      "rank": 8
+    },
+    {
+      "age_days": 0.0679518099184389,
+      "epoch_utc": "2026-12-12T22:22:09Z",
+      "name": "WORLDVIEW-2 (WV-2)",
+      "norad_id": 35946,
+      "rank": 9
+    },
+    {
+      "age_days": 0.3282149099420618,
+      "epoch_utc": "2026-12-12T16:07:22Z",
+      "name": "YAOGAN-7",
+      "norad_id": 36110,
+      "rank": 10
+    },
+    {
+      "age_days": 0.1161203702290853,
+      "epoch_utc": "2026-12-12T21:12:47Z",
+      "name": "YAOGAN-8",
+      "norad_id": 36121,
+      "rank": 11
+    },
+    {
+      "age_days": 0.1594662602742513,
+      "epoch_utc": "2026-12-12T20:10:22Z",
+      "name": "YAOGAN-9 01A",
+      "norad_id": 36413,
+      "rank": 12
+    },
+    {
+      "age_days": 0.1807079099725794,
+      "epoch_utc": "2026-12-12T19:39:47Z",
+      "name": "YAOGAN-9 01B",
+      "norad_id": 36414,
+      "rank": 13
+    },
+    {
+      "age_days": 0.1825962003072103,
+      "epoch_utc": "2026-12-12T19:37:04Z",
+      "name": "YAOGAN-9 01C",
+      "norad_id": 36415,
+      "rank": 14
+    },
+    {
+      "age_days": 0.0105728696893763,
+      "epoch_utc": "2026-12-12T23:44:47Z",
+      "name": "CARTOSAT-2B",
+      "norad_id": 36795,
+      "rank": 15
+    },
+    {
+      "age_days": 0.0178926400785093,
+      "epoch_utc": "2026-12-12T23:34:14Z",
+      "name": "YAOGAN-10",
+      "norad_id": 36834,
+      "rank": 16
+    },
+    {
+      "age_days": 0.3910125803064417,
+      "epoch_utc": "2026-12-12T14:36:57Z",
+      "name": "YAOGAN-11",
+      "norad_id": 37165,
+      "rank": 17
+    },
+    {
+      "age_days": 0.0689982502548783,
+      "epoch_utc": "2026-12-12T22:20:39Z",
+      "name": "RESOURCESAT-2",
+      "norad_id": 37387,
+      "rank": 18
+    },
+    {
+      "age_days": 0.0117659300344962,
+      "epoch_utc": "2026-12-12T23:43:03Z",
+      "name": "YAOGAN-12",
+      "norad_id": 37875,
+      "rank": 19
+    },
+    {
+      "age_days": 0.0323393602724428,
+      "epoch_utc": "2026-12-12T23:13:26Z",
+      "name": "YAOGAN-14",
+      "norad_id": 38257,
+      "rank": 20
+    },
+    {
+      "age_days": 5.197855909842032,
+      "epoch_utc": "2026-12-07T19:15:05Z",
+      "name": "YAOGAN-15",
+      "norad_id": 38354,
+      "rank": 21
+    },
+    {
+      "age_days": 0.1539509398848922,
+      "epoch_utc": "2026-12-12T20:18:19Z",
+      "name": "YAOGAN-16 01A",
+      "norad_id": 39011,
+      "rank": 22
+    },
+    {
+      "age_days": 0.2235164599948459,
+      "epoch_utc": "2026-12-12T18:38:08Z",
+      "name": "YAOGAN-16 01B",
+      "norad_id": 39012,
+      "rank": 23
+    },
+    {
+      "age_days": 0.0737999301486545,
+      "epoch_utc": "2026-12-12T22:13:44Z",
+      "name": "YAOGAN-16 01C",
+      "norad_id": 39013,
+      "rank": 24
+    },
+    {
+      "age_days": 0.0904851203494602,
+      "epoch_utc": "2026-12-12T21:49:42Z",
+      "name": "LANDSAT 8",
+      "norad_id": 39084,
+      "rank": 25
+    },
+    {
+      "age_days": 0.0310614098442925,
+      "epoch_utc": "2026-12-12T23:15:16Z",
+      "name": "GAOFEN-1",
+      "norad_id": 39150,
+      "rank": 26
+    },
+    {
+      "age_days": 0.0292532500514278,
+      "epoch_utc": "2026-12-12T23:17:53Z",
+      "name": "YAOGAN-17 01A",
+      "norad_id": 39239,
+      "rank": 27
+    },
+    {
+      "age_days": 0.0537759399414062,
+      "epoch_utc": "2026-12-12T22:42:34Z",
+      "name": "YAOGAN-17 01B",
+      "norad_id": 39240,
+      "rank": 28
+    },
+    {
+      "age_days": 0.0078863200434932,
+      "epoch_utc": "2026-12-12T23:48:39Z",
+      "name": "YAOGAN-17 01C",
+      "norad_id": 39241,
+      "rank": 29
+    },
+    {
+      "age_days": 0.045722519909894,
+      "epoch_utc": "2026-12-12T22:54:10Z",
+      "name": "YAOGAN-19",
+      "norad_id": 39410,
+      "rank": 30
+    },
+    {
+      "age_days": 0.3545121097564697,
+      "epoch_utc": "2026-12-12T15:29:30Z",
+      "name": "SKYSAT-A",
+      "norad_id": 39418,
+      "rank": 31
+    },
+    {
+      "age_days": 0.0107305102878146,
+      "epoch_utc": "2026-12-12T23:44:33Z",
+      "name": "SENTINEL-1A",
+      "norad_id": 39634,
+      "rank": 32
+    },
+    {
+      "age_days": 0.039546710120307,
+      "epoch_utc": "2026-12-12T23:03:03Z",
+      "name": "ALOS-2",
+      "norad_id": 39766,
+      "rank": 33
+    },
+    {
+      "age_days": 0.4999882002230044,
+      "epoch_utc": "2026-12-12T12:00:01Z",
+      "name": "SKYSAT-B",
+      "norad_id": 40072,
+      "rank": 34
+    },
+    {
+      "age_days": 0.0372024401911982,
+      "epoch_utc": "2026-12-12T23:06:26Z",
+      "name": "YAOGAN-20 01A",
+      "norad_id": 40109,
+      "rank": 35
+    },
+    {
+      "age_days": 0.0352153499038131,
+      "epoch_utc": "2026-12-12T23:09:17Z",
+      "name": "YAOGAN-20 01B",
+      "norad_id": 40110,
+      "rank": 36
+    },
+    {
+      "age_days": 0.0460047601770471,
+      "epoch_utc": "2026-12-12T22:53:45Z",
+      "name": "YAOGAN-20 01C",
+      "norad_id": 40111,
+      "rank": 37
+    },
+    {
+      "age_days": 0.0819750898855704,
+      "epoch_utc": "2026-12-12T22:01:57Z",
+      "name": "WORLDVIEW-3 (WV-3)",
+      "norad_id": 40115,
+      "rank": 38
+    },
+    {
+      "age_days": 0.0520799901750352,
+      "epoch_utc": "2026-12-12T22:45:00Z",
+      "name": "GAOFEN-2",
+      "norad_id": 40118,
+      "rank": 39
+    }
+  ],
+  "sites": {
+    "canberra": [
+      -35.2809,
+      149.13
+    ],
+    "fairbanks": [
+      64.8378,
+      -147.7164
+    ],
+    "hartebeesthoek": [
+      -25.8897,
+      27.6854
+    ],
+    "hawaii": [
+      19.7297,
+      -155.09
+    ],
+    "hyderabad": [
+      17.385,
+      78.4867
+    ],
+    "kiruna": [
+      67.8558,
+      20.2253
+    ],
+    "punta_arenas": [
+      -53.1638,
+      -70.9171
+    ],
+    "svalbard": [
+      78.2298,
+      15.4078
+    ]
+  },
+  "tle_sha256": "a77ded0c816e7037b500652552fb74ad2b5138050b53305ab258b8bccd635198"
+}

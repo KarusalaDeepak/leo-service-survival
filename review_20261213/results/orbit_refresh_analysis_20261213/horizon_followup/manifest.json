@@ -1,0 +1,10 @@
+{
+  "forecast_sha256": "f141055c546dc908294e0e476f71444cdb5447516058a085c8c3d14b08e717f7",
+  "gap": "IPCW weighted predicted minus observed survival; signed calibration-in-the-large error",
+  "interpretation": "Same reused cohort and action logs; no new independent evaluation",
+  "post_review": true,
+  "refitting": false,
+  "script_sha256": "222da6ac948b3ec48f168ea81cd36aa4660fd2392d5c132f70be07863f819d62",
+  "slope": "Unpenalized IPCW weighted logistic diagnostic; not model recalibration; constant forecasts not identifiable",
+  "status": "EXECUTED"
+}

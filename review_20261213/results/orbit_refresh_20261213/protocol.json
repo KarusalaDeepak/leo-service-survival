@@ -1,0 +1,255 @@
+{
+  "acquisition": {
+    "bytes": 2649192,
+    "etag": null,
+    "final_url": "https://celestrak.org/NORAD/elements/gp.php?GROUP=active&FORMAT=tle",
+    "http_date": "Sun, 13 Dec 2026 06:58:32 GMT",
+    "http_status": 200,
+    "last_modified": null,
+    "original_snapshot_replaced": false,
+    "request_start_utc": "2026-12-13T06:58:28.503993+00:00",
+    "request_url": "https://celestrak.org/NORAD/elements/gp.php?GROUP=active&FORMAT=tle",
+    "retrieval_end_utc": "2026-12-13T06:58:36.105951+00:00",
+    "sha256": "a77ded0c816e7037b500652552fb74ad2b5138050b53305ab258b8bccd635198"
+  },
+  "arms": [
+    "geometry_edf",
+    "link_edf",
+    "link_priority",
+    "caed",
+    "rolling_nominal",
+    "rolling_recent",
+    "rolling_isotonic",
+    "rolling_milp"
+  ],
+  "assignments": [
+    7201,
+    7202,
+    7203,
+    7204
+  ],
+  "claim_boundary": "New controlled orbital scenarios using reused measured Internet-service episodes; not an external RF validation",
+  "code_sha256": {
+    "scripts/review_common.py": "2b508ac524c1b4745f31d7cc18a9aa71b94ea991aded35749fe324ec7794406c",
+    "scripts/review_rolling_planner.py": "14e3c441f68761546e6434cbd4b94f8ef8bc542cad7c9815f1b0772b475d098b",
+    "scripts/review_scheduler.py": "47aa7743a77571789f144fb642bd81d80d753c88c0ed63bb690ef0ba84a60b88",
+    "scripts/run_orbit_refresh.py": "54993f1d88d9cf07f97fd92ddad0b7d4196192b001d7e263c5801713c7bb39dd",
+    "scripts/run_review_geometry.py": "7504562e70d887b31132a8fbda3483e3e9e63bb6dfdd68f3f2ea0e38288902e2"
+  },
+  "configurations": [
+    {
+      "buffer": 2.0,
+      "deadline_hours": 6,
+      "fleet": 20,
+      "load": 0.5,
+      "mask": 10,
+      "name": "anchor",
+      "priority": "uniform",
+      "stations": 4
+    },
+    {
+      "buffer": 2.0,
+      "deadline_hours": 6,
+      "fleet": 10,
+      "load": 0.5,
+      "mask": 10,
+      "name": "fleet10",
+      "priority": "uniform",
+      "stations": 4
+    },
+    {
+      "buffer": 2.0,
+      "deadline_hours": 6,
+      "fleet": 40,
+      "load": 0.5,
+      "mask": 10,
+      "name": "fleet40",
+      "priority": "uniform",
+      "stations": 4
+    },
+    {
+      "buffer": 2.0,
+      "deadline_hours": 6,
+      "fleet": 20,
+      "load": 0.5,
+      "mask": 10,
+      "name": "stations2",
+      "priority": "uniform",
+      "stations": 2
+    },
+    {
+      "buffer": 2.0,
+      "deadline_hours": 6,
+      "fleet": 20,
+      "load": 0.5,
+      "mask": 10,
+      "name": "stations8",
+      "priority": "uniform",
+      "stations": 8
+    },
+    {
+      "buffer": 2.0,
+      "deadline_hours": 6,
+      "fleet": 20,
+      "load": 0.5,
+      "mask": 20,
+      "name": "mask20",
+      "priority": "uniform",
+      "stations": 4
+    },
+    {
+      "buffer": 2.0,
+      "deadline_hours": 6,
+      "fleet": 20,
+      "load": 1.0,
+      "mask": 10,
+      "name": "load1",
+      "priority": "uniform",
+      "stations": 4
+    },
+    {
+      "buffer": 2.0,
+      "deadline_hours": 2,
+      "fleet": 20,
+      "load": 0.5,
+      "mask": 10,
+      "name": "tight_deadlines",
+      "priority": "uniform",
+      "stations": 4
+    },
+    {
+      "buffer": 0.5,
+      "deadline_hours": 6,
+      "fleet": 20,
+      "load": 0.5,
+      "mask": 10,
+      "name": "tight_buffer",
+      "priority": "uniform",
+      "stations": 4
+    },
+    {
+      "buffer": 2.0,
+      "deadline_hours": 6,
+      "fleet": 20,
+      "load": 0.5,
+      "mask": 10,
+      "name": "priority_skew",
+      "priority": "skew",
+      "stations": 4
+    }
+  ],
+  "contacts_sha256": "eecd83f61e2e72e9755484887e4a44b687a075a0d543bd6ca19e2c1d1575d48c",
+  "date": "2026-12-13",
+  "element_age_safeguard_days": 14,
+  "horizon_seconds": 86400,
+  "inference": {
+    "additional_family": "rolling_isotonic minus rolling_recent, same four outcomes",
+    "bootstrap": 20000,
+    "cluster_axes": [
+      "generated workload",
+      "episode assignment"
+    ],
+    "contrast": "rolling_isotonic minus rolling_nominal",
+    "family": [
+      "completed",
+      "high_completed",
+      "delivered_percent",
+      "high_delivered_percent"
+    ],
+    "focal_scenario": "anchor",
+    "other_intervals": "pointwise exploratory; no overall superiority claim"
+  },
+  "original_snapshot_replaced": false,
+  "primary": {
+    "ack_delay": 0.0,
+    "assignment": "ipcw",
+    "residual": 0.0,
+    "world": "replay"
+  },
+  "radio_budget": {
+    "bandwidth_hz": 20000000.0,
+    "cn_threshold_db": 8,
+    "eirp_dbw": 25,
+    "frequency_ghz": 8.2,
+    "interpretation": "hypothetical constant midpoint budget per contact; not measured hardware or a time-resolved RF link",
+    "loss_db": 2,
+    "noise_temperature_k": 500,
+    "rate_mbps": 50,
+    "receive_gain_dbi": 30
+  },
+  "sample_step_seconds": 10,
+  "scope": "new controlled orbit date, reused forecasts; not independent service/mission data",
+  "sensitivity": {
+    "ack_delays": [
+      0.0,
+      0.1,
+      1.0,
+      5.0
+    ],
+    "arms": [
+      "rolling_nominal",
+      "rolling_isotonic"
+    ],
+    "residuals": [
+      0.0,
+      0.25,
+      0.5,
+      0.75
+    ],
+    "scenario": "anchor",
+    "workloads": [
+      7201,
+      7202,
+      7203,
+      7204
+    ]
+  },
+  "sites": {
+    "canberra": [
+      -35.2809,
+      149.13
+    ],
+    "fairbanks": [
+      64.8378,
+      -147.7164
+    ],
+    "hartebeesthoek": [
+      -25.8897,
+      27.6854
+    ],
+    "hawaii": [
+      19.7297,
+      -155.09
+    ],
+    "hyderabad": [
+      17.385,
+      78.4867
+    ],
+    "kiruna": [
+      67.8558,
+      20.2253
+    ],
+    "punta_arenas": [
+      -53.1638,
+      -70.9171
+    ],
+    "svalbard": [
+      78.2298,
+      15.4078
+    ]
+  },
+  "start_utc": "2026-12-13T00:00:00Z",
+  "status": "FROZEN_BEFORE_NEW_EVALUATION",
+  "study": "timestamped orbital-input refresh",
+  "tle_sha256": "a77ded0c816e7037b500652552fb74ad2b5138050b53305ab258b8bccd635198",
+  "workloads": [
+    7201,
+    7202,
+    7203,
+    7204,
+    7205,
+    7206,
+    7207,
+    7208
+  ]
+}

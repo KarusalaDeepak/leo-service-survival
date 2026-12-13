@@ -1,0 +1,11 @@
+{
+  "code_sha256": "e5ee1068df169032ff7d42624da5e8295b47d7a3e46b43fb3d5c4997433024d3",
+  "external_independent_sites": 1,
+  "external_model_fitting": false,
+  "metrics_sha256": "5f5bc6e732d0ede42d32a30c460ecb04a7b86698151f297db31fcf7291f69fb9",
+  "model_sha256": "839289c280ec82d5bed138728e4e4456eaa2b805b687e498066422b4a75658af",
+  "original_results_modified": false,
+  "protocol_sha256": "ac2841667c3180e74e60cec96679c6409c030e4c31e0374bed3a052f7ed8cfbf",
+  "status": "EXECUTED",
+  "target_independence": false
+}

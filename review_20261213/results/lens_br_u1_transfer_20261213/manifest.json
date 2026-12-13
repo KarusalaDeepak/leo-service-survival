@@ -1,0 +1,19 @@
+{
+  "censor_reasons": {
+    "administrative_horizon": 2
+  },
+  "code_sha256": "47cf5516f31029bb68cd6d59e435ebf53d2c2df8ff1e290d94585bfd2c9f6cf3",
+  "episodes": 2,
+  "events_within_60min": 0,
+  "files": 43,
+  "five_minute_bins": 576,
+  "full_sixteen_feature_validation": false,
+  "invalid_records": 0,
+  "missions_validated": 0,
+  "model_sha256": "839289c280ec82d5bed138728e4e4456eaa2b805b687e498066422b4a75658af",
+  "no_refitting": true,
+  "observed_bins": 516,
+  "protocol_sha256": "0e674a2d6418b6bc2d45fdedf29df3903d65d08966ba55cef67540f67dfa18cc",
+  "records": 15429206,
+  "status": "EXECUTED"
+}

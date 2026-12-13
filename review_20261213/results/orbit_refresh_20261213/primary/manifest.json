@@ -1,0 +1,10 @@
+{
+  "all_arms_share_outcomes": true,
+  "cases": 320,
+  "elapsed_seconds": 969.4412052920088,
+  "frozen_forecasts_refit": false,
+  "outcomes_are_simulated": true,
+  "protocol_sha256": "f9387f9517355541a94fe7f05c26ec3db42d4e83f2805b9700ee700b7d916f16",
+  "runs": 2560,
+  "status": "EXECUTED_AND_PHYSICALLY_VALIDATED"
+}

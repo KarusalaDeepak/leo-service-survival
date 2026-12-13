@@ -1,0 +1,45 @@
+{
+  "frozen_utc": "2026-12-13T06:49:01.120035+00:00",
+  "specification": {
+    "archive_sha256": "968471d59ea0ac2ea85384637d6a0e85bd5798ec2b84138d9c6a4b1608cb4a70",
+    "comparator": "training-only Kaplan-Meier and always-survive persistence",
+    "endpoint": "80 ms mean RTT or 1 percent loss, same limit in two adjacent 5-minute bins",
+    "external_selection": "dataset selected after manuscript review; prior schema and observational inspection disclosed",
+    "external_tuning": false,
+    "features": [
+      "latency_mean_ms",
+      "latency_max_ms",
+      "packet_loss_pct",
+      "latency_roll3",
+      "loss_roll3",
+      "hour_sin",
+      "hour_cos"
+    ],
+    "horizons_bins": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      12
+    ],
+    "inference": "descriptive target-specific IPCW metrics; no independent-campaign CI or superiority test",
+    "method": "single-risk linear discrete hazard; C=0.1 inherited from frozen baseline configuration",
+    "minimum_observed_cycles_per_bin": [
+      1,
+      3
+    ],
+    "missing_bins": "censor; no interpolation; incomplete all-loss/no-RTT cycles remain unobserved",
+    "period": "metadata start/end; April pilot excluded; partial boundary bins excluded",
+    "primary_minimum": 1,
+    "primary_target": "1.1.1.1",
+    "secondary_target": "8.8.8.8; same terminal, not independent replication",
+    "study": "post-review exploratory reduced-input external-site transfer",
+    "training": "original WetLinks training calendar blocks only",
+    "unchanged_sixteen_feature_validation": false,
+    "wetlinks_inputs": {
+      "analysis_data_Enschede.csv": "a9bcdf7c1d54f91332b884b1b58aa24b0f746bb9b54d65709d59bb8006fbe816",
+      "analysis_data_Osnabr++ck.csv": "80528a056c5947e31f1922d5ef9e259d1b8d99a983e355a561868d1060b4a321"
+    }
+  }
+}

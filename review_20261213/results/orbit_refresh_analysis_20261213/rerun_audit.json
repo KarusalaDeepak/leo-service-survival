@@ -1,0 +1,26 @@
+{
+  "changed_inputs": [
+    "TLE snapshot",
+    "propagation date",
+    "resulting contact geometry and capacity-scaled workloads"
+  ],
+  "code_sha256": "29507e0af154d034f52b3d4a523737354a29ae02660b4858af255eea3971d0e6",
+  "identical_protocol_fields": [
+    "arms",
+    "assignments",
+    "configurations",
+    "horizon_seconds",
+    "inference",
+    "primary",
+    "radio_budget",
+    "sample_step_seconds",
+    "sensitivity",
+    "sites",
+    "workloads"
+  ],
+  "inherited_analysis_sha256": "b1310b5897e1234dde343798f214e3e5422fdd2219e97e7c0c1f3738cb34da0b",
+  "inherited_horizon_audit_sha256": "222da6ac948b3ec48f168ea81cd36aa4660fd2392d5c132f70be07863f819d62",
+  "original_protocol_sha256": "d9800aa2b633e24840716af97b011718310ad01c46669701ff3d7982d251e395",
+  "refreshed_protocol_sha256": "f9387f9517355541a94fe7f05c26ec3db42d4e83f2805b9700ee700b7d916f16",
+  "status": "EXECUTED"
+}

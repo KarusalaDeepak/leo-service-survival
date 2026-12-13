@@ -112,7 +112,7 @@ def main():
         ax.errorbar(part.estimate,y,xerr=[part.estimate-part.low,part.high-part.estimate],fmt='o',capsize=2,color='#14658b',markersize=3)
         ax.axvline(0,color='0.4',lw=.8);ax.set_yticks(y,part.scenario.str.replace('_',' '),fontsize=7)
         ax.xaxis.set_major_locator(MaxNLocator(4))
-        ax.invert_yaxis();ax.set_title(title,fontsize=9);ax.set_xlabel('Isotonic minus forecast-off',fontsize=8)
+        ax.invert_yaxis();ax.set_title(title,fontsize=9);ax.set_xlabel('Isotonic minus nominal-service',fontsize=8)
         ax.grid(axis='x',alpha=.2);ax.tick_params(axis='x',labelsize=7)
     fig.savefig(target/'geometry_forecast_contrast.pdf');fig.savefig(target/'geometry_forecast_contrast.png',dpi=180);plt.close(fig)
     manifest=dict(primary_runs=len(primary),sensitivity_runs=len(sens),total_new_policy_runs=len(primary)+len(sens),

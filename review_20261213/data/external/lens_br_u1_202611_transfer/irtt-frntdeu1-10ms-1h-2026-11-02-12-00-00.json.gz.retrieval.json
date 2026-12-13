@@ -1,0 +1,13 @@
+{
+  "date": "2026-11-02",
+  "name": "irtt-frntdeu1-10ms-1h-2026-11-02-12-00-00.json.gz",
+  "url": "https://lens-starlink.jinwei.me/bruhl/irtt/2026/11/2026-11-02/irtt-frntdeu1-10ms-1h-2026-11-02-12-00-00.json.gz",
+  "start_utc": "2026-12-13T07:10:59.863755+00:00",
+  "end_utc": "2026-12-13T07:11:31.899091+00:00",
+  "bytes": 36369576,
+  "sha256": "8a363d17dc66e54f8002a15eeb65b6d81cc52ea38815c0a44ec0687167bc1487",
+  "md5": "6a2265cc0eca95faff308252df189cfb",
+  "etag": "6a2265cc0eca95faff308252df189cfb",
+  "http_date": "Sun, 13 Dec 2026 07:11:02 GMT",
+  "final_url": "https://lens-starlink.jinwei.me/bruhl/irtt/2026/11/2026-11-02/irtt-frntdeu1-10ms-1h-2026-11-02-12-00-00.json.gz"
+}

@@ -1,0 +1,260 @@
+[
+  {
+    "configured_interval_ns": 10000000,
+    "file": "irtt-frntdeu1-10ms-1h-2026-11-01-03-00-00.json.gz",
+    "invalid_records": 0,
+    "records": 358522
+  },
+  {
+    "configured_interval_ns": 10000000,
+    "file": "irtt-frntdeu1-10ms-1h-2026-11-01-04-00-00.json.gz",
+    "invalid_records": 0,
+    "records": 358428
+  },
+  {
+    "configured_interval_ns": 10000000,
+    "file": "irtt-frntdeu1-10ms-1h-2026-11-01-05-00-00.json.gz",
+    "invalid_records": 0,
+    "records": 358852
+  },
+  {
+    "configured_interval_ns": 10000000,
+    "file": "irtt-frntdeu1-10ms-1h-2026-11-01-07-00-00.json.gz",
+    "invalid_records": 0,
+    "records": 358965
+  },
+  {
+    "configured_interval_ns": 10000000,
+    "file": "irtt-frntdeu1-10ms-1h-2026-11-01-08-00-00.json.gz",
+    "invalid_records": 0,
+    "records": 358914
+  },
+  {
+    "configured_interval_ns": 10000000,
+    "file": "irtt-frntdeu1-10ms-1h-2026-11-01-09-00-00.json.gz",
+    "invalid_records": 0,
+    "records": 358733
+  },
+  {
+    "configured_interval_ns": 10000000,
+    "file": "irtt-frntdeu1-10ms-1h-2026-11-01-10-00-00.json.gz",
+    "invalid_records": 0,
+    "records": 358968
+  },
+  {
+    "configured_interval_ns": 10000000,
+    "file": "irtt-frntdeu1-10ms-1h-2026-11-01-11-00-00.json.gz",
+    "invalid_records": 0,
+    "records": 358957
+  },
+  {
+    "configured_interval_ns": 10000000,
+    "file": "irtt-frntdeu1-10ms-1h-2026-11-01-12-00-00.json.gz",
+    "invalid_records": 0,
+    "records": 358997
+  },
+  {
+    "configured_interval_ns": 10000000,
+    "file": "irtt-frntdeu1-10ms-1h-2026-11-01-13-00-00.json.gz",
+    "invalid_records": 0,
+    "records": 358879
+  },
+  {
+    "configured_interval_ns": 10000000,
+    "file": "irtt-frntdeu1-10ms-1h-2026-11-01-14-00-00.json.gz",
+    "invalid_records": 0,
+    "records": 359006
+  },
+  {
+    "configured_interval_ns": 10000000,
+    "file": "irtt-frntdeu1-10ms-1h-2026-11-01-15-00-00.json.gz",
+    "invalid_records": 0,
+    "records": 358982
+  },
+  {
+    "configured_interval_ns": 10000000,
+    "file": "irtt-frntdeu1-10ms-1h-2026-11-01-16-00-00.json.gz",
+    "invalid_records": 0,
+    "records": 358419
+  },
+  {
+    "configured_interval_ns": 10000000,
+    "file": "irtt-frntdeu1-10ms-1h-2026-11-01-17-00-00.json.gz",
+    "invalid_records": 0,
+    "records": 359064
+  },
+  {
+    "configured_interval_ns": 10000000,
+    "file": "irtt-frntdeu1-10ms-1h-2026-11-01-18-00-00.json.gz",
+    "invalid_records": 0,
+    "records": 358952
+  },
+  {
+    "configured_interval_ns": 10000000,
+    "file": "irtt-frntdeu1-10ms-1h-2026-11-01-19-00-00.json.gz",
+    "invalid_records": 0,
+    "records": 358786
+  },
+  {
+    "configured_interval_ns": 10000000,
+    "file": "irtt-frntdeu1-10ms-1h-2026-11-01-20-00-00.json.gz",
+    "invalid_records": 0,
+    "records": 358997
+  },
+  {
+    "configured_interval_ns": 10000000,
+    "file": "irtt-frntdeu1-10ms-1h-2026-11-01-21-00-00.json.gz",
+    "invalid_records": 0,
+    "records": 358900
+  },
+  {
+    "configured_interval_ns": 10000000,
+    "file": "irtt-frntdeu1-10ms-1h-2026-11-01-22-00-00.json.gz",
+    "invalid_records": 0,
+    "records": 358995
+  },
+  {
+    "configured_interval_ns": 10000000,
+    "file": "irtt-frntdeu1-10ms-1h-2026-11-01-23-00-00.json.gz",
+    "invalid_records": 0,
+    "records": 358989
+  },
+  {
+    "configured_interval_ns": 10000000,
+    "file": "irtt-frntdeu1-10ms-1h-2026-11-02-00-00-00.json.gz",
+    "invalid_records": 0,
+    "records": 358826
+  },
+  {
+    "configured_interval_ns": 10000000,
+    "file": "irtt-frntdeu1-10ms-1h-2026-11-02-01-00-00.json.gz",
+    "invalid_records": 0,
+    "records": 358969
+  },
+  {
+    "configured_interval_ns": 10000000,
+    "file": "irtt-frntdeu1-10ms-1h-2026-11-02-02-00-00.json.gz",
+    "invalid_records": 0,
+    "records": 358415
+  },
+  {
+    "configured_interval_ns": 10000000,
+    "file": "irtt-frntdeu1-10ms-1h-2026-11-02-03-00-00.json.gz",
+    "invalid_records": 0,
+    "records": 358957
+  },
+  {
+    "configured_interval_ns": 10000000,
+    "file": "irtt-frntdeu1-10ms-1h-2026-11-02-04-00-00.json.gz",
+    "invalid_records": 0,
+    "records": 358702
+  },
+  {
+    "configured_interval_ns": 10000000,
+    "file": "irtt-frntdeu1-10ms-1h-2026-11-02-05-00-00.json.gz",
+    "invalid_records": 0,
+    "records": 358881
+  },
+  {
+    "configured_interval_ns": 10000000,
+    "file": "irtt-frntdeu1-10ms-1h-2026-11-02-06-00-00.json.gz",
+    "invalid_records": 0,
+    "records": 358577
+  },
+  {
+    "configured_interval_ns": 10000000,
+    "file": "irtt-frntdeu1-10ms-1h-2026-11-02-07-00-00.json.gz",
+    "invalid_records": 0,
+    "records": 359006
+  },
+  {
+    "configured_interval_ns": 10000000,
+    "file": "irtt-frntdeu1-10ms-1h-2026-11-02-08-00-00.json.gz",
+    "invalid_records": 0,
+    "records": 359021
+  },
+  {
+    "configured_interval_ns": 10000000,
+    "file": "irtt-frntdeu1-10ms-1h-2026-11-02-09-00-00.json.gz",
+    "invalid_records": 0,
+    "records": 358625
+  },
+  {
+    "configured_interval_ns": 10000000,
+    "file": "irtt-frntdeu1-10ms-1h-2026-11-02-10-00-00.json.gz",
+    "invalid_records": 0,
+    "records": 358856
+  },
+  {
+    "configured_interval_ns": 10000000,
+    "file": "irtt-frntdeu1-10ms-1h-2026-11-02-11-00-00.json.gz",
+    "invalid_records": 0,
+    "records": 358873
+  },
+  {
+    "configured_interval_ns": 10000000,
+    "file": "irtt-frntdeu1-10ms-1h-2026-11-02-12-00-00.json.gz",
+    "invalid_records": 0,
+    "records": 359086
+  },
+  {
+    "configured_interval_ns": 10000000,
+    "file": "irtt-frntdeu1-10ms-1h-2026-11-02-13-00-00.json.gz",
+    "invalid_records": 0,
+    "records": 358891
+  },
+  {
+    "configured_interval_ns": 10000000,
+    "file": "irtt-frntdeu1-10ms-1h-2026-11-02-14-00-00.json.gz",
+    "invalid_records": 0,
+    "records": 358485
+  },
+  {
+    "configured_interval_ns": 10000000,
+    "file": "irtt-frntdeu1-10ms-1h-2026-11-02-15-00-00.json.gz",
+    "invalid_records": 0,
+    "records": 358422
+  },
+  {
+    "configured_interval_ns": 10000000,
+    "file": "irtt-frntdeu1-10ms-1h-2026-11-02-16-00-00.json.gz",
+    "invalid_records": 0,
+    "records": 358762
+  },
+  {
+    "configured_interval_ns": 10000000,
+    "file": "irtt-frntdeu1-10ms-1h-2026-11-02-17-00-00.json.gz",
+    "invalid_records": 0,
+    "records": 358333
+  },
+  {
+    "configured_interval_ns": 10000000,
+    "file": "irtt-frntdeu1-10ms-1h-2026-11-02-18-00-00.json.gz",
+    "invalid_records": 0,
+    "records": 358658
+  },
+  {
+    "configured_interval_ns": 10000000,
+    "file": "irtt-frntdeu1-10ms-1h-2026-11-02-19-00-00.json.gz",
+    "invalid_records": 0,
+    "records": 358913
+  },
+  {
+    "configured_interval_ns": 10000000,
+    "file": "irtt-frntdeu1-10ms-1h-2026-11-02-20-00-00.json.gz",
+    "invalid_records": 0,
+    "records": 359027
+  },
+  {
+    "configured_interval_ns": 10000000,
+    "file": "irtt-frntdeu1-10ms-1h-2026-11-02-21-00-00.json.gz",
+    "invalid_records": 0,
+    "records": 358843
+  },
+  {
+    "configured_interval_ns": 10000000,
+    "file": "irtt-frntdeu1-10ms-1h-2026-11-02-22-00-00.json.gz",
+    "invalid_records": 0,
+    "records": 358773
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "status": "ALLOWLIST_CONTENT_HASH_AND_EXECUTION_CHECKS_PASSED",
+  "date": "2026-12-13",
+  "allowlisted_update_files": 141,
+  "primary_runs": 2560,
+  "sensitivity_runs": 864,
+  "fixed_demand_robustness_runs": 3200,
+  "robustness_repeats_of_original_policy_cases": 128,
+  "workload_seeds": 8,
+  "robustness_assignment_seeds": 20,
+  "orbital_dates": 3,
+  "public_package_tests_passed": 117,
+  "public_package_tests_skipped": 2,
+  "skip_reason": "Optional checks require separately held raw provider snapshots or Athens episode inputs; both pass in the author environment",
+  "targeted_local_tests_passed": 39,
+  "public_prediction_reconstruction_maximum_difference": 0.0,
+  "smoke_reproduction": "Eight arms: identical action hashes/completion counts; byte percentages match within 1e-12",
+  "audit_checks": ["Explicit file allowlist", "Every included file SHA-256", "All seven primary/sensitivity/robustness trace counts", "Private-key and access-token pattern checks", "No manuscripts, raw telemetry, raw TLE responses or correspondence"],
+  "raw_orbital_source": "Retained separately; retrieval record and checksum included; exact generated contacts for all dates are public inputs",
+  "remaining_scientific_limits": ["No mission-linked EO validation", "No established joint forecast advantage", "One orbital element snapshot and reused service pool", "Unknown historical November retrieval time remains unknown"]
+}

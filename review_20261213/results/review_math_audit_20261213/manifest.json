@@ -1,0 +1,11 @@
+{
+  "bin_predictions": 9852,
+  "episodes": 821,
+  "limits": "not an audit of unarchived training or future inputs; lower hazard floor unchanged; no refit",
+  "maximum_inferred_hazard": 0.017377877692870913,
+  "method": "positive consecutive raw-survival ratios; upper-cap inactivity proven on evaluated records",
+  "minimum_previous_survival": 0.8556191806221788,
+  "source_sha256": "7a21c54e059da3f2376a9b96113fa735a8173b3f09c7167e1dbfb678f0ef2c21",
+  "status": "EXECUTED",
+  "upper_cap_bindings": 0
+}

@@ -1,0 +1,62 @@
+{
+  "ack_delay": 0.0,
+  "arms": [
+    "link_edf",
+    "rolling_nominal",
+    "rolling_recent",
+    "rolling_isotonic"
+  ],
+  "assignments": [
+    7201,
+    7202,
+    7203,
+    7204,
+    7205,
+    7206,
+    7207,
+    7208,
+    7209,
+    7210,
+    7211,
+    7212,
+    7213,
+    7214,
+    7215,
+    7216,
+    7217,
+    7218,
+    7219,
+    7220
+  ],
+  "days": [
+    "2026-12-13",
+    "2026-12-14",
+    "2026-12-15"
+  ],
+  "demand": "identical anchor requests, rates, priorities, deadlines, readiness, storage",
+  "fleet": 20,
+  "law": "ipcw",
+  "mask": 10,
+  "panels": "three dates at four stations; two and eight stations on December 13",
+  "residual": 0.0,
+  "scope": "post-review geometry/assignment sensitivity; reused forecasts and episode pool",
+  "source_sha256": "ad16ed2b7ffe0f1cb3714cd1b60858b4c0d900492f56b4640781b3a40175a1e6",
+  "stations": [
+    2,
+    4,
+    8
+  ],
+  "status": "FROZEN_BEFORE_OUTCOMES",
+  "tle_sha256": "a77ded0c816e7037b500652552fb74ad2b5138050b53305ab258b8bccd635198",
+  "workloads": [
+    7201,
+    7202,
+    7203,
+    7204,
+    7205,
+    7206,
+    7207,
+    7208
+  ],
+  "world": "replay"
+}
