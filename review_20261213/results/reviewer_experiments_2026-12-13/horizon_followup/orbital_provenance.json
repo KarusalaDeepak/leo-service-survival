@@ -1,0 +1,210 @@
+{
+  "altitude_m": 0,
+  "contacts_sha256": "35f976ecd9129278d4a159cd0a18a4833f1545801f42046618ad60d0ec151ddb",
+  "earth_model": "WGS84",
+  "original_download_timestamp": null,
+  "propagation_start": "2026-11-05T00:00:00Z",
+  "refraction": false,
+  "satellites": [
+    {
+      "catalogue_id": 25994,
+      "name": "TERRA"
+    },
+    {
+      "catalogue_id": 27424,
+      "name": "AQUA"
+    },
+    {
+      "catalogue_id": 28649,
+      "name": "IRS-P5 (CARTOSAT-1)"
+    },
+    {
+      "catalogue_id": 31490,
+      "name": "YAOGAN-2"
+    },
+    {
+      "catalogue_id": 32060,
+      "name": "WORLDVIEW-1 (WV-1)"
+    },
+    {
+      "catalogue_id": 32289,
+      "name": "YAOGAN-3"
+    },
+    {
+      "catalogue_id": 32783,
+      "name": "CARTOSAT-2A"
+    },
+    {
+      "catalogue_id": 33331,
+      "name": "GEOEYE 1"
+    },
+    {
+      "catalogue_id": 33446,
+      "name": "YAOGAN-4"
+    },
+    {
+      "catalogue_id": 35931,
+      "name": "OCEANSAT-2"
+    },
+    {
+      "catalogue_id": 35946,
+      "name": "WORLDVIEW-2 (WV-2)"
+    },
+    {
+      "catalogue_id": 36110,
+      "name": "YAOGAN-7"
+    },
+    {
+      "catalogue_id": 36121,
+      "name": "YAOGAN-8"
+    },
+    {
+      "catalogue_id": 36413,
+      "name": "YAOGAN-9 01A"
+    },
+    {
+      "catalogue_id": 36414,
+      "name": "YAOGAN-9 01B"
+    },
+    {
+      "catalogue_id": 36415,
+      "name": "YAOGAN-9 01C"
+    },
+    {
+      "catalogue_id": 36795,
+      "name": "CARTOSAT-2B"
+    },
+    {
+      "catalogue_id": 36834,
+      "name": "YAOGAN-10"
+    },
+    {
+      "catalogue_id": 37165,
+      "name": "YAOGAN-11"
+    },
+    {
+      "catalogue_id": 37387,
+      "name": "RESOURCESAT-2"
+    },
+    {
+      "catalogue_id": 37875,
+      "name": "YAOGAN-12"
+    },
+    {
+      "catalogue_id": 38257,
+      "name": "YAOGAN-14"
+    },
+    {
+      "catalogue_id": 38354,
+      "name": "YAOGAN-15"
+    },
+    {
+      "catalogue_id": 39011,
+      "name": "YAOGAN-16 01A"
+    },
+    {
+      "catalogue_id": 39012,
+      "name": "YAOGAN-16 01B"
+    },
+    {
+      "catalogue_id": 39013,
+      "name": "YAOGAN-16 01C"
+    },
+    {
+      "catalogue_id": 39084,
+      "name": "LANDSAT 8"
+    },
+    {
+      "catalogue_id": 39150,
+      "name": "GAOFEN-1"
+    },
+    {
+      "catalogue_id": 39239,
+      "name": "YAOGAN-17 01A"
+    },
+    {
+      "catalogue_id": 39240,
+      "name": "YAOGAN-17 01B"
+    },
+    {
+      "catalogue_id": 39241,
+      "name": "YAOGAN-17 01C"
+    },
+    {
+      "catalogue_id": 39410,
+      "name": "YAOGAN-19"
+    },
+    {
+      "catalogue_id": 39418,
+      "name": "SKYSAT-A"
+    },
+    {
+      "catalogue_id": 39634,
+      "name": "SENTINEL-1A"
+    },
+    {
+      "catalogue_id": 39766,
+      "name": "ALOS-2"
+    },
+    {
+      "catalogue_id": 40072,
+      "name": "SKYSAT-B"
+    },
+    {
+      "catalogue_id": 40109,
+      "name": "YAOGAN-20 01A"
+    },
+    {
+      "catalogue_id": 40110,
+      "name": "YAOGAN-20 01B"
+    },
+    {
+      "catalogue_id": 40111,
+      "name": "YAOGAN-20 01C"
+    },
+    {
+      "catalogue_id": 40115,
+      "name": "WORLDVIEW-3 (WV-3)"
+    }
+  ],
+  "sgp4": "2.25",
+  "sites": {
+    "canberra": [
+      -35.2809,
+      149.13
+    ],
+    "fairbanks": [
+      64.8378,
+      -147.7164
+    ],
+    "hartebeesthoek": [
+      -25.8897,
+      27.6854
+    ],
+    "hawaii": [
+      19.7297,
+      -155.09
+    ],
+    "hyderabad": [
+      17.385,
+      78.4867
+    ],
+    "kiruna": [
+      67.8558,
+      20.2253
+    ],
+    "punta_arenas": [
+      -53.1638,
+      -70.9171
+    ],
+    "svalbard": [
+      78.2298,
+      15.4078
+    ]
+  },
+  "skyfield": "1.53",
+  "source": "https://celestrak.org/NORAD/elements/gp.php?GROUP=active&FORMAT=tle",
+  "source_record_date": "2026-11-06",
+  "timescale": "Skyfield built-in",
+  "tle_sha256": "db58ce236dc16b87a26bd68c412d137297d5f3cd2ad4d8952aa95bed08bfac3e"
+}

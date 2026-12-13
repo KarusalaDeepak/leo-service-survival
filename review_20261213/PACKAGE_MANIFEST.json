@@ -1,7 +1,7 @@
 {
   "boundary": "Author-written code, fitted parameter maps, generated orbital benchmark inputs and aggregate results. No manuscripts, raw datasets, episode predictions or correspondence.",
   "files": {
-    "README.md": "49a7afda186d8c0ff06c0fda423c284046e454aea983b94caf6d1219934d1fdd",
+    "README.md": "2eb9b8bb58c3b118674121393d23d4a84be1f88ccbb034f156755968c404f220",
     "results/reviewer_experiments_2026-12-13/forecast_diagnostics/envelope_effects.csv": "85f51698e5aca2f8f59bcda6401b445c64978679731ac9ae2a0762628f2bc649",
     "results/reviewer_experiments_2026-12-13/forecast_diagnostics/manifest.json": "28f85ec14907b374645f01d451719e08e9972a6cceb809916008e0091d26aab7",
     "results/reviewer_experiments_2026-12-13/forecast_diagnostics/original_cohort_weight_sensitivity.csv": "5d6f0a6cb33fac3b61a1bb73ff90691dccfabaebd1c4a3f270f0516d775315b7",
@@ -96,7 +96,12 @@
     "support/frozen_r61/tests/test_r60_reservation_scheduler.py": "6e3ea6f3ba96a451613ed0b6f9176e9224dbd2ec9466dae8c89681c6efb5399b",
     "support/frozen_r61/tests/test_r61_rolling_engine.py": "078f61777172a0f84d79b35d0b539548721d7ca8132b395cfdb73cb7e61851fe",
     "support/frozen_r61/tests/test_r61_rolling_planner.py": "1621f18c4a90d2056ab3d7dfd61f117b00f3d6bb9ba1a208e7ca91cc53eabc71",
-    "tests/test_review_experiments.py": "ca155b2c613a792f1371dd813a580e80a8c2d578ea1931fcce85cd805715c52c"
+    "tests/test_review_experiments.py": "ca155b2c613a792f1371dd813a580e80a8c2d578ea1931fcce85cd805715c52c",
+    "scripts/review_horizon_followup.py": "222da6ac948b3ec48f168ea81cd36aa4660fd2392d5c132f70be07863f819d62",
+    "results/reviewer_experiments_2026-12-13/horizon_followup/horizon_metrics.csv": "b026442c34acafa3a8454c68166de5522b3a7c1fc90e4c62a4e543a909fa4919",
+    "results/reviewer_experiments_2026-12-13/horizon_followup/first_action_feasibility.csv": "ca59c976875e8885755178e36805f5373561ecab6517f8df58919a4e6c0c8843",
+    "results/reviewer_experiments_2026-12-13/horizon_followup/manifest.json": "ba3119c7199a2565609ba374a82c039327c89c8e88278a4a46d76392fd47a394",
+    "results/reviewer_experiments_2026-12-13/horizon_followup/orbital_provenance.json": "21062f1c80da2836e715a257069e589b75b4d12a81bb87022e4357d8c4de8279"
   },
   "separate_input_requirements": {
     "support/frozen_r61/results/r59_calibration/validated/evaluation_predictions.csv.gz": "f141055c546dc908294e0e476f71444cdb5447516058a085c8c3d14b08e717f7",

@@ -1,0 +1,19 @@
+{
+  "status": "AUDITED_CODE_AND_AGGREGATES_ONLY",
+  "date": "2026-12-13",
+  "paths": [
+    "scripts/review_horizon_followup.py",
+    "results/reviewer_experiments_2026-12-13/horizon_followup/horizon_metrics.csv",
+    "results/reviewer_experiments_2026-12-13/horizon_followup/first_action_feasibility.csv",
+    "results/reviewer_experiments_2026-12-13/horizon_followup/manifest.json",
+    "results/reviewer_experiments_2026-12-13/horizon_followup/orbital_provenance.json"
+  ],
+  "excluded": [
+    "manuscripts",
+    "raw TLEs",
+    "raw telemetry",
+    "episode forecasts",
+    "private correspondence"
+  ],
+  "evaluation": "24 frozen horizon-method scores; first-divergence feasibility audit; no tuning"
+}

@@ -4,6 +4,18 @@ This package adds controlled experiments to **Auditing Service-Duration Forecast
 
 ## Evidence boundary
 
+The short-horizon follow-up adds frozen forecast diagnostics at 5, 10, 15,
+20, 30 and 60 minutes, and checks the first differing action against the
+remaining orbital contact. Run `python scripts/review_horizon_followup.py`
+after generating the primary traces. The `horizon_followup` result folder
+contains the exact scores, first-action feasibility and orbital provenance.
+This is a post-review analysis of unchanged predictions and logs, not a new
+independent test or a retuned controller. Budget EDF already supplies the
+same link filter used by the rolling arms; it is not missing from the baseline set.
+The archive's source record is dated November 6, 2026; its original TLE
+download timestamp was not retained. Generated contacts are bundled; the
+raw TLE snapshot is not redistributed in this code-only package.
+
 - 2,560 primary policy runs: ten settings, eight generated workloads, four assignments and eight controllers.
 - 864 additional acknowledgement-delay, residual-service and service-world runs.
 - One orbital day, hypothetical stations and a declared midpoint link filter. These are not measured EO RF links.
