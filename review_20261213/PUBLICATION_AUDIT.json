@@ -1,0 +1,27 @@
+{
+  "status": "ALLOWLIST_AND_CONTENT_AUDIT_PASSED",
+  "date": "2026-12-13",
+  "exclusions": [
+    "manuscripts",
+    "raw datasets",
+    "episode prediction rows",
+    "operational identifiers",
+    "private correspondence"
+  ],
+  "includes": [
+    "author code",
+    "tests",
+    "frozen calibration parameters",
+    "generated orbital benchmark contacts",
+    "aggregate results"
+  ],
+  "tests_passed": 88,
+  "public_prediction_reconstruction": "exact decompressed CSV match; no refitting",
+  "isolated_smoke": "eight controllers passed receipt and resource validation",
+  "total_experiment_runs": 3424,
+  "mission_rf_validation": false,
+  "limitations": [
+    "historical variant executors beyond recovered core are not included",
+    "generated benchmark contacts and reused Internet episodes are not operational EO observations"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "analysis_code": "d3bee58e70afc4154d4811f6433f301e0de18af14f9471a55552a157a7fcdca1",
+  "bootstrap_draws": 20000,
+  "bootstrap_seed": 72113,
+  "independence": "8 generated workloads by 4 assignments; one orbital day and reused 208 episodes, not independent missions",
+  "intervals": "Two focal four-outcome families separately Bonferroni adjusted; other intervals pointwise exploratory",
+  "primary_runs": 2560,
+  "primary_source": "e47723d073df3a91adf46af0097febea21bccc03d5b6c4b530106f8a68320422",
+  "sensitivity_runs": 864,
+  "sensitivity_source": "ab00aa632ebcdb8d0089fb3798d629337556c21328e848965e2c23841e756528",
+  "total_new_policy_runs": 3424
+}

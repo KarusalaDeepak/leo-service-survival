@@ -1,0 +1,7 @@
+{
+  "platform": "darwin",
+  "replicates": 1,
+  "scope": "single host process measurement per cell, not uncertainty or onboard latency",
+  "seed": 7299,
+  "status": "EXECUTED"
+}

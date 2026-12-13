@@ -1,0 +1,10 @@
+scenario,arm,case_seconds,controller_seconds,process_peak_rss_bytes,rss_unit,milp_solves
+fleet10,link_edf,0.12764266703743488,0.09112112503498793,176734208,bytes on macOS; process includes Python and prediction inputs,0
+fleet10,rolling_isotonic,1.0320123329292983,1.0015393750509247,179994624,bytes on macOS; process includes Python and prediction inputs,0
+fleet10,rolling_milp,2.728801291086711,2.6881728750886396,180142080,bytes on macOS; process includes Python and prediction inputs,564
+anchor,link_edf,0.25253499997779727,0.18651266698725522,186515456,bytes on macOS; process includes Python and prediction inputs,0
+anchor,rolling_isotonic,3.114209832972847,3.0681752080563456,170508288,bytes on macOS; process includes Python and prediction inputs,0
+anchor,rolling_milp,3.0273693749913946,2.9600291249807924,185745408,bytes on macOS; process includes Python and prediction inputs,916
+fleet40,link_edf,0.5599885419942439,0.40920858399476856,182091776,bytes on macOS; process includes Python and prediction inputs,0
+fleet40,rolling_isotonic,4.860552040976472,4.696211458998732,175112192,bytes on macOS; process includes Python and prediction inputs,0
+fleet40,rolling_milp,3.8523367499001324,3.7011696249246597,189054976,bytes on macOS; process includes Python and prediction inputs,1257

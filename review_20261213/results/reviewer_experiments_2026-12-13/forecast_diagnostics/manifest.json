@@ -1,0 +1,18 @@
+{
+  "envelope_reconstruction": "matches archived output to 1e-12",
+  "episodes": 383,
+  "historical_denominators_recomputed": false,
+  "limitations": [
+    "site stratification is not leave-one-site-out training",
+    "weight truncation does not resolve informative censoring",
+    "previously inspected temporal cohort; exploratory diagnostics"
+  ],
+  "prediction_sha256": "f141055c546dc908294e0e476f71444cdb5447516058a085c8c3d14b08e717f7",
+  "raw_prediction_sha256": "7a21c54e059da3f2376a9b96113fa735a8173b3f09c7167e1dbfb678f0ef2c21",
+  "refitting": false,
+  "sites": [
+    "uos-rz",
+    "utwente"
+  ],
+  "status": "EXECUTED"
+}
