@@ -1,6 +1,10 @@
 # LEO usable-service survival evaluation
 
-## Current R34 correction and reproduction package
+## Current orbital-contact and diagnostic extension — 13 December 2026
+
+Start with [the audited code and reproduction instructions](review_20261213/README.md). This extension adds 3,424 controlled policy runs, matched forecast ablations, conventional and bounded optimization baselines, and censoring/site/monotonicity diagnostics. It does not establish a joint delivery advantage from individualized forecasts or operational EO validation. Manuscripts and raw measurements are excluded. The package documents which older executors it does and does not contain.
+
+## Historical R34 correction and reproduction package
 
 Start with [R34 correction and results](reproduction/r34/paper4/docs/r34_correction_and_results.md) and [reproduction instructions](reproduction/r34/paper4/docs/r34_reviewer_instructions.md). The allowlisted snapshot contains causal chunk/recovery code, matched EDF and survival controllers, protocols, tests, and all assignment-level aggregates from 1,440 runs. It contains no manuscript, raw measurements, benchmark scenario, or private correspondence.
 
