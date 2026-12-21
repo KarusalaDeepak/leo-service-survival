@@ -12,6 +12,15 @@ Start with [R34 correction and results](reproduction/r34/paper4/docs/r34_correct
 
 The external scenario still requires lawful acquisition and the exact transformation/input hash. The existing WetLinks prediction derivative has a separate CC BY-SA 4.0 notice. Public visibility does **not** change the source-code rights in [NOTICE.md](NOTICE.md). Older release and local-worktree notes below describe their named historical revisions, not the current R34 conclusion.
 
+## Paper 4 R61 reproducibility records — 21 December 2026
+
+The complete R61 controlled-simulation bundle is available at
+[`review_20261221/results/r61_rolling_repeat/`](review_20261221/results/r61_rolling_repeat/README.md).
+It includes the exact workload inputs, 1,680 run records, simulated
+action/receipt traces, validation certificates, and input/source provenance.
+The README gives the rerun command, attribution, and data license. No raw
+WetLinks measurements or operational EO records are included.
+
 ## Local R5 parameter revision
 
 The working tree includes the unpublished 5 November R5 parameter revision:
@@ -192,23 +201,23 @@ adapters](docs/public_trace_adapters.md) before obtaining or using any input.
 
 ## Reproducibility snapshot
 
-The aggregate tables in `results/` correspond to the final reproducibility run
-completed on 4 November 2026. They preserve negative and unresolved findings,
-including limited competing-risk support and the absence of a resolved
-calibration-attributable scheduler benefit.
+The public repository contains frozen artifacts through 21 December 2026,
+including the complete Paper 4 R61 run-level records and licensed inputs. The
+dated release documentation states each experiment's scope and reproducibility
+limits.
 
 ## Citation
 
 Use [CITATION.cff](CITATION.cff). This reviewer archive is version `1.3.1`.
-The GitHub repository is private; its URL identifies the author-maintained
-archive and does not imply anonymous access. Repository visibility and source-code
-reuse rights remain separate. No open-source license is asserted.
+The GitHub repository is public. Repository visibility and source-code reuse
+rights remain separate; no open-source license is asserted for author-written
+code unless a specific directory or file says otherwise.
 
 ## License and third-party material
 
 No license has yet been granted for the authors' original source code. Public
 visibility permits inspection but does not by itself grant reuse rights. See
-[NOTICE.md](NOTICE.md). Third-party datasets are not redistributed and remain
-subject to their own licenses and access terms. The derived WetLinks files in
-`results/reviewer_prediction_release/` are separately identified as CC BY-SA
-4.0 and do not relicense the source code.
+[NOTICE.md](NOTICE.md). Third-party datasets remain subject to their own
+licenses and access terms. The derived WetLinks files in
+`results/reviewer_prediction_release/` and the R61 derived data package are
+separately identified as CC BY-SA 4.0 and do not relicense the source code.

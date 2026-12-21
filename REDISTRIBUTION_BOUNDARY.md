@@ -1,6 +1,6 @@
 # Redistribution boundary
 
-Current R34 public-release update: the author approved public visibility after a reachable-history audit. The code-only snapshot under `reproduction/r34/` includes author-written code and aggregate results, not source scenarios, raw measurements, manuscripts or correspondence. The historical private-release language below records earlier versions; it does not describe the current visibility. Public visibility grants no new source-code licence; NOTICE.md remains authoritative. The separately attributed WetLinks derivative and LENS/OneWeb summaries retain their source data terms.
+Current public-release boundary: the repository is publicly readable. The R61 derived-data package under `review_20261221/results/r61_rolling_repeat/` includes exact generated workload inputs, run-level simulated action/receipt traces, validation records, and checksums. Its README provides upstream attribution and CC BY-SA 4.0 terms. It contains no raw WetLinks measurement tables. Other records remain subject to the exclusions and input-specific terms below. Public visibility grants no new source-code licence; NOTICE.md remains authoritative.
 
 This version 1.3.1 repository is an allowlisted, redistribution-safe reviewer
 package. It retains the verified v1.3.0 empirical core and adds current R3
@@ -24,6 +24,8 @@ This does not alter repository visibility, source rights or data licences.
   that contain no source scenario rows, task identifiers, or saved schedules.
 - Aggregate scheduler-to-path bridge status and hashes; task-level handoff
   tables are excluded.
+- R61 rolling-policy simulation records, exact workload inputs and validation
+  certificates, licensed as a derived-data package under CC BY-SA 4.0.
 - A deterministic `FAKE_DRIVER_TEST` rehearsal regenerated with package-relative
   paths and fresh hashes/signatures. It is software evidence, not field evidence.
 
@@ -31,21 +33,22 @@ This does not alter repository visibility, source rights or data licences.
 
 - All row-level outputs from `results/eos_mechanism_ablation_v3/` and
   `results/racs_eos_transfer_integration_v1/`. They depend on EOS-Bench source
-  scenarios for which an explicit redistribution license was not found.
+  scenarios with a separate data license; those unrelated outputs remain
+  excluded. The R61 EOS-Bench-derived input/output package is the separately
+  attributed CC BY-SA 4.0 exception described above.
 - Raw WetLinks measurements and all row-level datasets or derived row-level
   copies without explicit release clearance, including Palo Alto, COMMECT,
   LENS, OneWeb, NUWiNS, SatInView, NEXASPHERE, FjordLink, SPOT5, and Paper 1
-  geometry rows. The licensed WetLinks reviewer derivative described above is
-  the only stated exception.
+  geometry rows. The licensed WetLinks reviewer derivative and derived R61
+  simulation package are stated exceptions.
 - Private `results/`, `data/`, `upstream/`, `simulation/`, manuscript-run,
   completion-run, archive, cache, and local build directories.
 - Local execution manifests that contained machine-specific absolute paths.
 - Third-party ns-3, 5G-LENA, and ns-3-NTN source trees and generated traces.
 
 These exclusions preserve the private evidence tree without silently granting
-redistribution rights. The manuscript reports bounded aggregate results; the
-author-written summary in `aggregate_evidence/AGGREGATE_RESULTS.md` does not
-contain measurement rows or permit reconstruction of restricted source data.
+redistribution rights. The R61 files are synthetic run records and permitted
+derived inputs; they do not grant access to restricted source measurements.
 
 ## Source acquisition
 
@@ -78,5 +81,5 @@ days, or sessions as independent acquisition families.
 
 ## Public-release condition
 
-The earlier v1.3.1 repository was private. R34 changes visibility under explicit
-author approval after audit, without granting a new source-code licence.
+The repository is public. Public visibility does not grant a new source-code
+licence; directory-specific third-party and derived-data terms remain in force.

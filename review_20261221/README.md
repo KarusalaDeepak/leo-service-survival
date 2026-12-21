@@ -11,8 +11,9 @@ the earlier `review_20261213` package in this repository.
   geometry modules they use. `support/frozen_r61/scripts/` contains the
   public-reservation helper. `src/` contains the geometry parser used by the
   orbital bridge.
-- `results/` contains compact metrics, protocols, manifests and aggregate
-  controller outcomes. It does not include raw WetLinks, L2D2 or LENS data,
+- `results/` contains metrics, protocols, manifests, aggregate summaries,
+  controller outcomes, and the complete R61 run-level simulation package. It
+  does not include raw WetLinks, L2D2 or LENS data,
   session-level LENS records, raw TLEs, manuscripts, reviewer correspondence,
   or private files. External source data must be acquired separately and used
   under its provider's terms.
@@ -34,7 +35,9 @@ protocol. Source measurements are not redistributed here. Re-running an
 experiment writes a new result directory; do not overwrite the frozen result
 files in this update.
 
-The `results/` CSV and JSON files are the frozen outputs used for the
-corresponding manuscript and supplement statements. They are not independent
-campaign replicates; see each included protocol and manifest for the paired
-design and evidence limits.
+The `results/` CSV and JSON files are the frozen outputs used in the manuscript
+and supplement. The R61 folder includes its exact workload inputs, all 1,680
+run records, simulated action/receipt traces, validation certificates, and
+input/source provenance. See its README for the license and rerun command.
+These outputs are not independent campaign replicates; see each protocol and
+manifest for the paired design and evidence limits.

@@ -1,0 +1,57 @@
+{
+  "arms": [
+    "r60",
+    "static",
+    "rolling",
+    "rolling_no_forecast",
+    "rolling_short",
+    "rolling_no_high_guard",
+    "rolling_no_byte_guard"
+  ],
+  "focal_only_arms": [
+    "rolling_short",
+    "rolling_no_high_guard",
+    "rolling_no_byte_guard"
+  ],
+  "full_panel_arms": [
+    "r60",
+    "static",
+    "rolling",
+    "rolling_no_forecast"
+  ],
+  "inputs": {
+    "results/r52_stable_isotonic/forecast_curves.csv": "27d3ae4e42407b0ea6f4223c6f0dcdc530939409a1752272255d46ebb5c8445c",
+    "results/reviewer_prediction_release/wetlinks_all_pipeline_horizon_predictions.csv.gz": "7a21c54e059da3f2376a9b96113fa735a8173b3f09c7167e1dbfb678f0ef2c21",
+    "support/paper3_reference/data/external/eos_bench/eos_s1_overlay.json": "b67658446273f547e05ebef2ac64cf4ff179614680a4957048afb5c265eaa650"
+  },
+  "nondeterministic_files": [
+    "runtime_observations.csv"
+  ],
+  "protocol_sha256": "8ac41396d4d7b2e0a9e9730cf4c812bdb7f17b74c9cd46356b791bea76da5266",
+  "runs": 1680,
+  "scope": "bounded public nominal rolling planning; projected constraints not actual guarantees; same208 measured episodes",
+  "seeds": [
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    134,
+    135
+  ],
+  "source_inventory_timing": "captured before simulation; later postprocessing changes are separately recorded",
+  "source_sha256": {
+    "analyze_r60_reservations.py": "693420365beb4d7787d0107a8961cc8987f8c8f8818d41dcb28817585dfc35cc",
+    "audit_r61_validation.py": "b4fc405e20997a9b595055161017702ec3817ec2c6ba2ef6dca2e80bb7ee5255",
+    "r59_expected_delivery.py": "c8c1759c588fdc62f5b9ed2ca35ac7fca5f58990aab6a549f8413b9eace27dfc",
+    "r60_reservation_scheduler.py": "cc46a11f3854d52b3bd392ebf553af84c905c426af81d6ab566b335a7f797856",
+    "r61_rolling_planner.py": "8c029fabfbba56067a34d13e2186aaf4837618a1299e590aab9b9f660bdcb84a",
+    "r61_rolling_scheduler.py": "456b356e8aa61391b3c572cd3204d7fd5153904a8ef6419d410771a56b34b4cb",
+    "run_r61_rolling.py": "efcd9d1c9aca7147f7d8fec896e22384728ceebe6761872428c5611175ab1364"
+  }
+}
