@@ -1,0 +1,13 @@
+{
+  "adjusted_significant_contrasts": 0,
+  "claim_boundary": "Do not call q>0 a deployable forecast or independent evidence. Report setting-wise effects and whether adjusted tests support a contrast; do not pool settings to imply a field benefit.",
+  "elapsed_seconds": 719.9022499580169,
+  "output_sha256": {
+    "paired_outcomes.csv": "7a57d5f244af3edd7647cb809d2dd813654777d55b8ec4290f72322f288c3fd5",
+    "runs.csv": "57b53aa441329621ca82df06cf1a499231fb390dbf38b4b7ea2a7810463313dc"
+  },
+  "protocol_sha256": "25f72ab88a5c69b318a14e2ca11617ded76d9f16bbcf25defb5f7572e266dae6",
+  "runs": 1600,
+  "settings": 10,
+  "status": "EXECUTED_CONTROLLED_HELDOUT_OUTCOME_SENSITIVITY"
+}

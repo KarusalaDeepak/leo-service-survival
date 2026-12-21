@@ -1,0 +1,9 @@
+comparator,outcome,mean_difference,simultaneous_lcb,simultaneous_ucb,bootstrap_draws,confidence_family
+geometry_only,completed,0.0,0.0,0.0,20000,4
+geometry_only,high_completed,0.0,0.0,0.0,20000,4
+geometry_only,delivered_percent,0.0,0.0,0.0,20000,4
+geometry_only,high_delivered_percent,0.0,0.0,0.0,20000,4
+space_assumed,completed,-0.96875,-1.71875,-0.28125,20000,4
+space_assumed,high_completed,0.125,0.0,0.5,20000,4
+space_assumed,delivered_percent,0.5714647063360119,0.4146785909295922,0.7337898479641326,20000,4
+space_assumed,high_delivered_percent,1.1281126316185792,0.33856818714153275,1.9866758019835349,20000,4

@@ -1,0 +1,14 @@
+{
+  "analysis_script": "code/implementation/scripts/run_l2d2_elevation_pilot.py",
+  "analysis_script_sha256": "56fa7b862d09d3ff47ffc52d2403879781c3e3c2fa0ff1756ad8d235d88ceb56",
+  "plot_script": "latex code for papers/source/figures/l2d2_signal_vs_elevation.gp",
+  "plot_script_sha256": "a2936f437ed5664ab8dda18f82716c5215280f09b53302ea9e36780108d3f51a",
+  "source_commit": "8f8307cf715a0ae743276487c9b5ed965c447e02",
+  "outputs_sha256": {
+    "elevation_bin_summary.csv": "9291f1ad42b2d98b6c6c74419358473e38893d1985234dcf693e0f7194873a21",
+    "link_elevation_bin_means.csv": "0bb3b21d09882f5de5256b5473bbde025c65decb55b29f0e07d8f88e46bf70ff",
+    "pass_elevation_bin_means.csv": "f41aa614751f0ff6d43acce9556ecb3f0948b14241ff83c36c0ac31df4ad4f6a",
+    "protocol.json": "e4bfdf0c12ebd7c2acc4e3637af372514db5c5ed0cc76c8cbf49372e47a9d4b1",
+    "l2d2_signal_vs_elevation.pdf": "e8ddc6514c8bb053fad6327709e1b9f7ee09574840fd0221ecfc83f38e6cbe1a"
+  }
+}

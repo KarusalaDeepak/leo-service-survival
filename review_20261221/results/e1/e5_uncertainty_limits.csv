@@ -1,0 +1,5 @@
+model,horizon_s,metric,lo95,hi95,resampled_calendar_days,interpretation
+measured_frozen,420,eust_s,417.4966975889288,417.51098415829335,14,conditional as-recorded-day bootstrap; not a 14-day block or campaign interval
+measured_frozen,420,utility_s,416.00379866778013,416.02655302277145,14,conditional as-recorded-day bootstrap; not a 14-day block or campaign interval
+measured_frozen,420,overestimation,0.005926228194539627,0.005960243835883892,14,conditional as-recorded-day bootstrap; not a 14-day block or campaign interval
+measured_frozen,420,drop_probability,0.007014640098135342,0.007056530727472615,14,conditional as-recorded-day bootstrap; not a 14-day block or campaign interval

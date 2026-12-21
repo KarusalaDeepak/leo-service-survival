@@ -1,0 +1,20 @@
+{
+  "arms": [
+    "geometry_only",
+    "measured_frozen",
+    "space_assumed"
+  ],
+  "cases": "same 8 anchor workload seeds x 4 episode assignment labels",
+  "id": "e2-anchor-setup-overhead-sensitivity-v1",
+  "inference": "two-axis paired bootstrap across 8 workload seeds and 4 episode assignments; pointwise intervals",
+  "interpretation": "Synthetic-controller sensitivity only; setup values are not measured hardware delays.",
+  "paired_controls": "same contacts, workload, assignment and hidden outcomes across arms and setup settings",
+  "question": "Does a declared per-chunk setup cost contribute to the E2 completion/byte trade-off?",
+  "setup_seconds_per_chunk": [
+    0.0,
+    5.0,
+    10.0,
+    20.0
+  ],
+  "status": "POST_HOC_MECHANISM_DIAGNOSTIC"
+}

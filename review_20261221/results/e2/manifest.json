@@ -1,0 +1,16 @@
+{
+  "all_arms_share_hidden_outcomes": true,
+  "cases": 320,
+  "elapsed_seconds": 672.8245851660613,
+  "joint_improvement": {
+    "geometry_only": false,
+    "space_assumed": false
+  },
+  "protocol_sha256": "9c6546dd33d8cf3c9a5d9352e8f6498fd5050bf996e9ded22cab56c1d9320e46",
+  "results_sha256": {
+    "anchor_simultaneous_intervals.csv": "d0fc301d9bfd5fde3412d3d32945df65f549901538c376d4b3a146198ed05362",
+    "runs.csv": "6edf48ea526c31e2bc0873d504d6f3e6bc09e97247bdc2df1a8c109b46c47f75"
+  },
+  "runs": 960,
+  "status": "EXECUTED_AND_VALIDATED"
+}

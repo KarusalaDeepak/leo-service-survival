@@ -1,0 +1,26 @@
+{
+  "blend": "S_q=(1-q)S_population+qS_event-informed; q in {0, 0.25, 0.50, 0.75, 1}. The event-informed curve uses the held-out episode outcome and is only a mechanism diagnostic.",
+  "date": "2026-12-16",
+  "design": "10 orbital workload settings x 8 generated workload seeds x 4 hashed episode assignments x 5 blend levels = 1,600 paired controller runs.",
+  "exclusions": "No tuning, endpoint changes, or outcome-driven parameter changes after this protocol freeze.",
+  "fixed_components": "Same episode assignment, hidden event realization, contact set, reservations, CAED/CRR rolling dispatcher, and resource constraints within each paired case.",
+  "inference": "Within each setting/outcome, 20,000 workload-cluster bootstrap draws; exact two-sided sign-flip tests over 8 workload-cluster means. Holm correction across all 80 nonzero-q setting/outcome contrasts.",
+  "interpretation": "Do not call q>0 a deployable forecast or independent evidence. Report setting-wise effects and whether adjusted tests support a contrast; do not pool settings to imply a field benefit.",
+  "outcomes": [
+    "completed",
+    "delivered_percent"
+  ],
+  "settings": [
+    "anchor",
+    "fleet10",
+    "fleet40",
+    "stations2",
+    "stations8",
+    "mask20",
+    "load1",
+    "tight_deadlines",
+    "tight_buffer",
+    "priority_skew"
+  ],
+  "status": "ANALYSIS_PLAN_FROZEN_BEFORE_RUN"
+}

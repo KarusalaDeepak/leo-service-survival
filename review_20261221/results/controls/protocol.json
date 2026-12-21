@@ -1,0 +1,25 @@
+{
+  "arms": [
+    "space_assumed",
+    "constant_shrink",
+    "shuffled_elevation",
+    "without_geometry",
+    "without_beam",
+    "without_rain"
+  ],
+  "constant_shrink": "S(t)=1-0.2443898 at every 300-s bin; 0.2443898 is the previously reported mean SPACE per-contact fractional EUST shortfall.",
+  "date": "2026-12-16",
+  "inference": "Exploratory paired contrasts, 20,000 two-axis bootstrap resamples of workload and assignment; no confirmatory or superiority claim.",
+  "leave_one_out": "Recompute SPACE survival after setting one hazard component to zero; other terms and published coefficients unchanged.",
+  "limitation": "Synthetic asynchronous WetLinks-to-orbit assignment; not synchronized RF or independent mission observations.",
+  "outcome_family": [
+    "completed",
+    "high_completed",
+    "delivered_percent",
+    "high_delivered_percent"
+  ],
+  "paired_controls": "All arms share workload, hashed service episode assignment, hidden outcomes, reservations, and CAED/CRR dispatcher.",
+  "shuffled_elevation": "Within each site and elevation-mask group, deterministically rotate complete SPACE survival profiles across contacts; this breaks the contact-to-profile match without introducing within-pass discontinuities.",
+  "status": "EXPLORATORY_EXTENSION_PROTOCOL_FROZEN_BEFORE_RUN",
+  "workloads": "8 seeds x 4 assignments x 10 orbital configurations"
+}

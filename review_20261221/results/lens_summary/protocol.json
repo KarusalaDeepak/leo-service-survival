@@ -1,0 +1,22 @@
+{
+  "status": "exploratory_retrospective_external_site_check",
+  "data_selection": "all available LENS public ping-session members in the four locally acquired site archives",
+  "sites": [
+    "brisbane",
+    "ghana",
+    "seattle",
+    "victoria"
+  ],
+  "endpoint": "mean RTT >80 ms or packet loss >1% in two adjacent 5-minute bins; same limits as WetLinks",
+  "probe_processing": "wrap-aware ICMP sequence counts; sequence gaps are losses; missing probe times linearly placed between received sequence timestamps for 5-minute bin allocation",
+  "model": "frozen seven-input WetLinks-trained linear discrete-hazard comparator; no LENS fitting, tuning, or calibration",
+  "known_limit": "site archives and outcomes had been inspected in prior coverage audits; not confirmatory or preregistered",
+  "interpretation": "regional external transfer check only; not full 16-input model, physical SPACE hazard, or EO RF validation",
+  "source_sha256": {
+    "data/external/lens/public_measurement_subset/brisbane_2025-W46/brisbane_ping_2025-W46.tar.zst": "0ea4ebe5ac72cec50ec47e6e4881ba67832ed4794061a290e9cdc57a26864c45",
+    "data/external/lens/public_measurement_subset/ghana_2025-W47/ghana_ping_2025-W47.tar.zst": "ba233f9918582ce1335ae45540e9b29926bd642b2dd0b6bdd9f9e0bd0e71ae88",
+    "data/external/lens/public_measurement_subset/seattle_2025-W46/seattle_ping_2025-W46.tar.zst": "4237a2f3f6f9b8e1d216cc2adbcc7b9b2dc5778e096b94e7d5aa3c6e3edb6058",
+    "data/external/lens/public_measurement_subset/victoria_2025-11-14T19Z/ping-sttlwax1-2605:59c8:500:7804::1-10ms-1h-2025-11-14-19-00-00.txt.tar.zst": "96a44c67cf4c0995774a391ede97c7b539f2e8175821be91581f62cfa3f6318f"
+  },
+  "model_sha256": "839289c280ec82d5bed138728e4e4456eaa2b805b687e498066422b4a75658af"
+}

@@ -1,0 +1,331 @@
+{
+  "purpose": "descriptive RF signal-versus-elevation pilot only",
+  "source": "ConnectedSystemsLab/L2D2 public SatelliteLinkData X-band archive",
+  "source_url": "https://github.com/ConnectedSystemsLab/L2D2",
+  "source_commit": "8f8307cf715a0ae743276487c9b5ed965c447e02",
+  "alignment": "nearest antenna-position sample within 1 second of receiver telemetry timestamp",
+  "elevation_bins_deg": [
+    [
+      0.0,
+      10.0
+    ],
+    [
+      10.0,
+      20.0
+    ],
+    [
+      20.0,
+      30.0
+    ],
+    [
+      30.0,
+      40.0
+    ],
+    [
+      40.0,
+      50.0
+    ],
+    [
+      50.0,
+      60.0
+    ],
+    [
+      60.0,
+      70.0
+    ],
+    [
+      70.0,
+      80.0
+    ],
+    [
+      80.0,
+      90.0
+    ]
+  ],
+  "aggregation": "timestamp rows averaged within pass and elevation bin, then passes averaged within station-satellite link",
+  "interval": "95% percentile interval from 10,000 resamples of observed station-satellite links within each elevation bin; descriptive with only 12 links and 3 stations",
+  "targets": [
+    "ebno_db",
+    "signal_level_dbm"
+  ],
+  "limitations": [
+    "E_b/N_0 and receiver signal level are not packet-success or service-ending outcomes",
+    "no matched weather, handover, mission request, scheduler action, or ground-receipt records",
+    "the analysis cannot estimate or validate SPACE physical hazard coefficients",
+    "link bootstrap does not establish generalization to a population of stations or missions"
+  ],
+  "archives": [
+    {
+      "archive": "aoml_aqua_metadata.tar.gz",
+      "sha256": "af499555cd4c2751da50ca65f750437f8bd2268c16c5f566e90a175675350bf9",
+      "station": "AOML",
+      "satellite": "AQUA",
+      "track_directories": 82,
+      "with_position_and_radio": 82,
+      "position_rows": 5760,
+      "radio_rows": 8998,
+      "receiver_file_counts": {
+        "HRD_RX_1.csv": 82,
+        "MODIS_RX_1.csv": 0
+      },
+      "aligned_rows_with_ebno": 5759,
+      "aligned_rows_with_signal_level": 5760,
+      "median_abs_timestamp_offset_s": 0.0
+    },
+    {
+      "archive": "aoml_jpss_metadata.tar.gz",
+      "sha256": "45035ab4d1c5e66061af153b9002d7352ba8e36dca23a754f59a85b62bc52bc2",
+      "station": "AOML",
+      "satellite": "JPSS",
+      "track_directories": 136,
+      "with_position_and_radio": 136,
+      "position_rows": 46636,
+      "radio_rows": 80340,
+      "receiver_file_counts": {
+        "HRD_RX_1.csv": 136,
+        "MODIS_RX_1.csv": 0
+      },
+      "aligned_rows_with_ebno": 46636,
+      "aligned_rows_with_signal_level": 46636,
+      "median_abs_timestamp_offset_s": 0.0
+    },
+    {
+      "archive": "aoml_npp_metadata.tar.gz",
+      "sha256": "4c41527010040124ca5d29ebc0784e69df91eba8dceefec67bf95638e40a9d24",
+      "station": "AOML",
+      "satellite": "NPP",
+      "track_directories": 135,
+      "with_position_and_radio": 135,
+      "position_rows": 46128,
+      "radio_rows": 79408,
+      "receiver_file_counts": {
+        "HRD_RX_1.csv": 135,
+        "MODIS_RX_1.csv": 0
+      },
+      "aligned_rows_with_ebno": 46127,
+      "aligned_rows_with_signal_level": 46128,
+      "median_abs_timestamp_offset_s": 0.0
+    },
+    {
+      "archive": "aoml_terra_metadata.tar.gz",
+      "sha256": "59b21bd8d1103d2fee4bbb44172aa57c4808bf22d2acc1c051c215221c8ffb20",
+      "station": "AOML",
+      "satellite": "TERRA",
+      "track_directories": 124,
+      "with_position_and_radio": 124,
+      "position_rows": 38541,
+      "radio_rows": 65575,
+      "receiver_file_counts": {
+        "HRD_RX_1.csv": 124,
+        "MODIS_RX_1.csv": 0
+      },
+      "aligned_rows_with_ebno": 38541,
+      "aligned_rows_with_signal_level": 38541,
+      "median_abs_timestamp_offset_s": 0.0
+    },
+    {
+      "archive": "guam_aqua_metadata.tar.gz",
+      "sha256": "83f4d5766bdf62e54c943d539ec20be9836019cd1e0403e17b6d45544e5d3fdf",
+      "station": "GUAM",
+      "satellite": "AQUA",
+      "track_directories": 108,
+      "with_position_and_radio": 108,
+      "position_rows": 46405,
+      "radio_rows": 46989,
+      "receiver_file_counts": {
+        "HRD_RX_1.csv": 108,
+        "MODIS_RX_1.csv": 0
+      },
+      "aligned_rows_with_ebno": 46189,
+      "aligned_rows_with_signal_level": 46012,
+      "median_abs_timestamp_offset_s": 0.0
+    },
+    {
+      "archive": "guam_jpss_metadata.tar.gz",
+      "sha256": "6599eb6fd25c46d2d95d58e6290157740f9fd73284600298fd061af83f85ecde",
+      "station": "GUAM",
+      "satellite": "JPSS",
+      "track_directories": 123,
+      "with_position_and_radio": 123,
+      "position_rows": 73291,
+      "radio_rows": 75938,
+      "receiver_file_counts": {
+        "HRD_RX_1.csv": 123,
+        "MODIS_RX_1.csv": 0
+      },
+      "aligned_rows_with_ebno": 73181,
+      "aligned_rows_with_signal_level": 73249,
+      "median_abs_timestamp_offset_s": 0.0
+    },
+    {
+      "archive": "guam_npp_metadata.tar.gz",
+      "sha256": "21da800978110dc4a21ca5d9fc85bbc72bea07ce3ca93259064b86bd792e4729",
+      "station": "GUAM",
+      "satellite": "NPP",
+      "track_directories": 122,
+      "with_position_and_radio": 122,
+      "position_rows": 73193,
+      "radio_rows": 75814,
+      "receiver_file_counts": {
+        "HRD_RX_1.csv": 122,
+        "MODIS_RX_1.csv": 0
+      },
+      "aligned_rows_with_ebno": 73083,
+      "aligned_rows_with_signal_level": 73134,
+      "median_abs_timestamp_offset_s": 0.0
+    },
+    {
+      "archive": "guam_terra_metadata.tar.gz",
+      "sha256": "c605af762f1fa0f18cfdfe26a4f55c0cfaba2b309297d0996247f2913c84f09b",
+      "station": "GUAM",
+      "satellite": "TERRA",
+      "track_directories": 116,
+      "with_position_and_radio": 116,
+      "position_rows": 60925,
+      "radio_rows": 63583,
+      "receiver_file_counts": {
+        "HRD_RX_1.csv": 116,
+        "MODIS_RX_1.csv": 0
+      },
+      "aligned_rows_with_ebno": 60917,
+      "aligned_rows_with_signal_level": 60903,
+      "median_abs_timestamp_offset_s": 0.0
+    },
+    {
+      "archive": "hcc_aqua_metadata.tar.gz",
+      "sha256": "41a5306615e6479d84de388ce1517b831ecf688b8655a763c776dfdb171ee733",
+      "station": "HCC",
+      "satellite": "AQUA",
+      "track_directories": 88,
+      "with_position_and_radio": 88,
+      "position_rows": 6650,
+      "radio_rows": 9820,
+      "receiver_file_counts": {
+        "HRD_RX_1.csv": 0,
+        "MODIS_RX_1.csv": 88
+      },
+      "aligned_rows_with_ebno": 6649,
+      "aligned_rows_with_signal_level": 6651,
+      "median_abs_timestamp_offset_s": 0.0
+    },
+    {
+      "archive": "hcc_jpss_metadata.tar.gz",
+      "sha256": "b1b7aec0479400e689b540d3dec6a9dddfef034de5e8e42b1d277213222a900d",
+      "station": "HCC",
+      "satellite": "JPSS",
+      "track_directories": 123,
+      "with_position_and_radio": 123,
+      "position_rows": 46606,
+      "radio_rows": 75323,
+      "receiver_file_counts": {
+        "HRD_RX_1.csv": 0,
+        "MODIS_RX_1.csv": 123
+      },
+      "aligned_rows_with_ebno": 46599,
+      "aligned_rows_with_signal_level": 46600,
+      "median_abs_timestamp_offset_s": 0.0
+    },
+    {
+      "archive": "hcc_npp_metadata.tar.gz",
+      "sha256": "e59add3961b780ecb739ec3d95b0fbb871277f0a3b42efede7f6f604426eb333",
+      "station": "HCC",
+      "satellite": "NPP",
+      "track_directories": 123,
+      "with_position_and_radio": 123,
+      "position_rows": 46535,
+      "radio_rows": 75156,
+      "receiver_file_counts": {
+        "HRD_RX_1.csv": 0,
+        "MODIS_RX_1.csv": 123
+      },
+      "aligned_rows_with_ebno": 46520,
+      "aligned_rows_with_signal_level": 46523,
+      "median_abs_timestamp_offset_s": 0.0
+    },
+    {
+      "archive": "hcc_terra_metadata.tar.gz",
+      "sha256": "c7e75a597d415ed51d9b7c74f777cd68a2f9beb13011a3c79479afe9748028b3",
+      "station": "HCC",
+      "satellite": "TERRA",
+      "track_directories": 115,
+      "with_position_and_radio": 115,
+      "position_rows": 38358,
+      "radio_rows": 61702,
+      "receiver_file_counts": {
+        "HRD_RX_1.csv": 0,
+        "MODIS_RX_1.csv": 115
+      },
+      "aligned_rows_with_ebno": 38355,
+      "aligned_rows_with_signal_level": 38354,
+      "median_abs_timestamp_offset_s": 0.0
+    },
+    {
+      "archive": "ssec_aqua_metadata.tar.gz",
+      "sha256": "c82ee7af987ac8d815addb38afacd28b01cf7c2746fa8949755e5b438d4816f6",
+      "station": "SSEC",
+      "satellite": "AQUA",
+      "track_directories": 134,
+      "with_position_and_radio": 134,
+      "position_rows": 49176,
+      "radio_rows": 56160,
+      "receiver_file_counts": {
+        "HRD_RX_1.csv": 134,
+        "MODIS_RX_1.csv": 0
+      },
+      "aligned_rows_with_ebno": 49164,
+      "aligned_rows_with_signal_level": 49155,
+      "median_abs_timestamp_offset_s": 0.0
+    },
+    {
+      "archive": "ssec_jpss_metadata.tar.gz",
+      "sha256": "8da7c418f2d855fda09d1e53a65b58b8586141ecd6229724670ca6161bacd279",
+      "station": "SSEC",
+      "satellite": "JPSS",
+      "track_directories": 169,
+      "with_position_and_radio": 169,
+      "position_rows": 85445,
+      "radio_rows": 100349,
+      "receiver_file_counts": {
+        "HRD_RX_1.csv": 169,
+        "MODIS_RX_1.csv": 0
+      },
+      "aligned_rows_with_ebno": 85387,
+      "aligned_rows_with_signal_level": 85416,
+      "median_abs_timestamp_offset_s": 0.0
+    },
+    {
+      "archive": "ssec_npp_metadata.tar.gz",
+      "sha256": "5921ab7d7961dac15ff1310edf78e527a0cce7cc4244f635852af2af8332273c",
+      "station": "SSEC",
+      "satellite": "NPP",
+      "track_directories": 165,
+      "with_position_and_radio": 165,
+      "position_rows": 79173,
+      "radio_rows": 97569,
+      "receiver_file_counts": {
+        "HRD_RX_1.csv": 165,
+        "MODIS_RX_1.csv": 0
+      },
+      "aligned_rows_with_ebno": 79144,
+      "aligned_rows_with_signal_level": 79175,
+      "median_abs_timestamp_offset_s": 0.0
+    },
+    {
+      "archive": "ssec_terra_metadata.tar.gz",
+      "sha256": "b75b6ccd814816161c0ecad1eb5e52bfb446a9748744d7ecfb0278661deb008b",
+      "station": "SSEC",
+      "satellite": "TERRA",
+      "track_directories": 134,
+      "with_position_and_radio": 134,
+      "position_rows": 41477,
+      "radio_rows": 50786,
+      "receiver_file_counts": {
+        "HRD_RX_1.csv": 134,
+        "MODIS_RX_1.csv": 0
+      },
+      "aligned_rows_with_ebno": 41460,
+      "aligned_rows_with_signal_level": 41490,
+      "median_abs_timestamp_offset_s": 0.0
+    }
+  ]
+}

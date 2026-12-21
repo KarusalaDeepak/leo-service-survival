@@ -1,0 +1,23 @@
+{
+  "status": "exploratory_descriptive_transfer_check_completed",
+  "site_count": 4,
+  "eligible_sessions": 117,
+  "eligible_sessions_by_site": {
+    "brisbane": 37,
+    "ghana": 32,
+    "seattle": 47,
+    "victoria": 1
+  },
+  "sixty_minute_events_by_site": {
+    "brisbane": 1,
+    "ghana": 2,
+    "seattle": 12,
+    "victoria": 0
+  },
+  "frozen_reduced_input_model": "results/athens_common_input_transfer_20261213/frozen_reduced_model.json",
+  "model_sha256": "839289c280ec82d5bed138728e4e4456eaa2b805b687e498066422b4a75658af",
+  "protocol_sha256": "d91744d325c1d5b5d468f9b83bd4e633b9cf5fc43b35d8f23dcb90f22756d51f",
+  "code_sha256": "a64726248865c2f44684978e80324c8c8cd2227c8a623087de3bee215d8dec5a",
+  "inference": "descriptive only; no campaign-level intervals; sessions are not independent campaigns",
+  "scope": "seven-input Internet RTT/loss transfer check only; not full WetLinks predictor, physical hazard calibration, spacecraft RF, or EO mission delivery"
+}

@@ -1,0 +1,48 @@
+{
+  "arms": {
+    "q0": "same population-style survival curve for both contacts",
+    "q1": "contact-specific event-informed curve using the constructed event assignment"
+  },
+  "date": "2026-12-16",
+  "interpretation": "Constructed software/harness sensitivity only. q1 uses known event assignments; no population, external-validation, or operational claim is permitted.",
+  "no_tuning": "Payloads, deadlines, windows, and event time are fixed in this protocol before running either arm.",
+  "outcomes": [
+    "first_contact",
+    "acknowledged_gb",
+    "completed_requests",
+    "action_count"
+  ],
+  "regimes": [
+    {
+      "deadline": 1200.0,
+      "early_end": 700.0,
+      "early_event": 300.0,
+      "early_start": 0.0,
+      "payload_seconds": 650.0,
+      "regime": "simultaneous_standard",
+      "stable_end": 700.0,
+      "stable_start": 0.0
+    },
+    {
+      "deadline": 1500.0,
+      "early_end": 900.0,
+      "early_event": 300.0,
+      "early_start": 0.0,
+      "payload_seconds": 850.0,
+      "regime": "simultaneous_long_payload",
+      "stable_end": 900.0,
+      "stable_start": 0.0
+    },
+    {
+      "deadline": 1200.0,
+      "early_end": 700.0,
+      "early_event": 300.0,
+      "early_start": 0.0,
+      "payload_seconds": 650.0,
+      "regime": "delayed_stable_window",
+      "stable_end": 1000.0,
+      "stable_start": 300.0
+    }
+  ],
+  "status": "REGIMES_FROZEN_BEFORE_EXECUTION"
+}

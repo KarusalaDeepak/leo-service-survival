@@ -1,0 +1,9 @@
+{
+  "claim_boundary": "Constructed software/harness sensitivity only. q1 uses known event assignments; no population, external-validation, or operational claim is permitted.",
+  "protocol_sha256": "48e7048d4dfc65fb5616b3d983cdebd98f07c2d37d74bbfabb9aeafae0dd941e",
+  "q1_more_completions_in_regimes": 1,
+  "regimes": 3,
+  "results_sha256": "a25bfdf2caf2b5dbe3463fd320fa2da9e899626381da2bb0cf2c003261a960dc",
+  "runs": 6,
+  "status": "EXECUTED_CONSTRUCTED_POSITIVE_CONTROL"
+}

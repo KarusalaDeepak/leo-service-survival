@@ -1,0 +1,7 @@
+regime,payload_seconds,deadline,early_start,early_end,stable_start,stable_end,early_event,arm,first_contact,acknowledged_gb,completed_requests,action_count
+simultaneous_standard,650.0,1200.0,0.0,700.0,0.0,700.0,300.0,q0_population,Z_early,2.3125,0,2
+simultaneous_standard,650.0,1200.0,0.0,700.0,0.0,700.0,300.0,q1_event_informed,A_stable,4.0625,1,1
+simultaneous_long_payload,850.0,1500.0,0.0,900.0,0.0,900.0,300.0,q0_population,,0.0,0,0
+simultaneous_long_payload,850.0,1500.0,0.0,900.0,0.0,900.0,300.0,q1_event_informed,,0.0,0,0
+delayed_stable_window,650.0,1200.0,0.0,700.0,300.0,1000.0,300.0,q0_population,Z_early,4.0625,1,2
+delayed_stable_window,650.0,1200.0,0.0,700.0,300.0,1000.0,300.0,q1_event_informed,Z_early,4.0625,1,2

@@ -1,0 +1,210 @@
+[
+  {
+    "target": "ebno_db",
+    "holdout_unit": "link_id",
+    "model": "geometry_only",
+    "groups_scored": 16,
+    "rows_scored": 783711,
+    "mean_group_geometry_mae": 4.738261664775992,
+    "mean_group_geometry_rmse": 5.178362527562731,
+    "mean_group_baseline_rmse": 5.213992244151561,
+    "mean_group_delta_rmse": -0.03562971658883002,
+    "pooled_geometry": {
+      "n": 783711,
+      "mae": 4.2009891758677265,
+      "rmse": 5.08522521388448,
+      "bias": -0.120665665259363,
+      "r2": -0.08229392740868935
+    },
+    "pooled_training_mean": {
+      "n": 783711,
+      "mae": 4.2462790337891105,
+      "rmse": 5.126319654782524,
+      "bias": -0.028667054459205168,
+      "r2": -0.09985695422396312
+    },
+    "interpretation": "descriptive grouped transfer; no population-level claim"
+  },
+  {
+    "target": "ebno_db",
+    "holdout_unit": "link_id",
+    "model": "geometry_plus_station_satellite_ids",
+    "groups_scored": 16,
+    "rows_scored": 783711,
+    "mean_group_geometry_mae": 4.0796033308320965,
+    "mean_group_geometry_rmse": 4.545374391714303,
+    "mean_group_baseline_rmse": 5.213992244151561,
+    "mean_group_delta_rmse": -0.6686178524372584,
+    "pooled_geometry": {
+      "n": 783711,
+      "mae": 3.6303676567844207,
+      "rmse": 4.373348410243928,
+      "bias": -0.13571950160004426,
+      "r2": 0.1995153775358972
+    },
+    "pooled_training_mean": {
+      "n": 783711,
+      "mae": 4.2462790337891105,
+      "rmse": 5.126319654782524,
+      "bias": -0.028667054459205168,
+      "r2": -0.09985695422396312
+    },
+    "interpretation": "descriptive grouped transfer; no population-level claim"
+  },
+  {
+    "target": "ebno_db",
+    "holdout_unit": "station",
+    "model": "geometry_only",
+    "groups_scored": 4,
+    "rows_scored": 783711,
+    "mean_group_geometry_mae": 4.057839976408591,
+    "mean_group_geometry_rmse": 4.9511821006570305,
+    "mean_group_baseline_rmse": 5.057834783189531,
+    "mean_group_delta_rmse": -0.10665268253250004,
+    "pooled_geometry": {
+      "n": 783711,
+      "mae": 4.096116168338635,
+      "rmse": 4.931674611240486,
+      "bias": -0.20275122656344058,
+      "r2": -0.01792004620599874
+    },
+    "pooled_training_mean": {
+      "n": 783711,
+      "mae": 4.177297418899751,
+      "rmse": 5.01626251253241,
+      "bias": -0.15067355596431184,
+      "r2": -0.05313816222445222
+    },
+    "interpretation": "descriptive grouped transfer; no population-level claim"
+  },
+  {
+    "target": "ebno_db",
+    "holdout_unit": "station",
+    "model": "geometry_plus_station_satellite_ids",
+    "groups_scored": 4,
+    "rows_scored": 783711,
+    "mean_group_geometry_mae": 3.4833282487018504,
+    "mean_group_geometry_rmse": 4.235424734120247,
+    "mean_group_baseline_rmse": 5.057834783189531,
+    "mean_group_delta_rmse": -0.8224100490692825,
+    "pooled_geometry": {
+      "n": 783711,
+      "mae": 3.509904479872537,
+      "rmse": 4.2071302758582245,
+      "bias": -0.27263928675097504,
+      "r2": 0.2592071890190606
+    },
+    "pooled_training_mean": {
+      "n": 783711,
+      "mae": 4.177297418899751,
+      "rmse": 5.01626251253241,
+      "bias": -0.15067355596431184,
+      "r2": -0.05313816222445222
+    },
+    "interpretation": "descriptive grouped transfer; no population-level claim"
+  },
+  {
+    "target": "signal_level_dbm",
+    "holdout_unit": "link_id",
+    "model": "geometry_only",
+    "groups_scored": 16,
+    "rows_scored": 783727,
+    "mean_group_geometry_mae": 4.304687348025897,
+    "mean_group_geometry_rmse": 4.795676425734532,
+    "mean_group_baseline_rmse": 5.007591365430301,
+    "mean_group_delta_rmse": -0.2119149396957689,
+    "pooled_geometry": {
+      "n": 783727,
+      "mae": 4.290475306647595,
+      "rmse": 5.348712704425229,
+      "bias": 1.3146124689922873,
+      "r2": -0.16145371895760663
+    },
+    "pooled_training_mean": {
+      "n": 783727,
+      "mae": 4.24709483736124,
+      "rmse": 5.256969249103968,
+      "bias": 0.09007255858911592,
+      "r2": -0.12195190324784044
+    },
+    "interpretation": "descriptive grouped transfer; no population-level claim"
+  },
+  {
+    "target": "signal_level_dbm",
+    "holdout_unit": "link_id",
+    "model": "geometry_plus_station_satellite_ids",
+    "groups_scored": 16,
+    "rows_scored": 783727,
+    "mean_group_geometry_mae": 3.6110795677698975,
+    "mean_group_geometry_rmse": 4.134316891606703,
+    "mean_group_baseline_rmse": 5.007591365430301,
+    "mean_group_delta_rmse": -0.8732744738235974,
+    "pooled_geometry": {
+      "n": 783727,
+      "mae": 3.591000868325711,
+      "rmse": 4.536976733430084,
+      "bias": 1.0253048970712666,
+      "r2": 0.16432680754439555
+    },
+    "pooled_training_mean": {
+      "n": 783727,
+      "mae": 4.24709483736124,
+      "rmse": 5.256969249103968,
+      "bias": 0.09007255858911592,
+      "r2": -0.12195190324784044
+    },
+    "interpretation": "descriptive grouped transfer; no population-level claim"
+  },
+  {
+    "target": "signal_level_dbm",
+    "holdout_unit": "station",
+    "model": "geometry_only",
+    "groups_scored": 4,
+    "rows_scored": 783727,
+    "mean_group_geometry_mae": 4.968841595087729,
+    "mean_group_geometry_rmse": 5.866688197250793,
+    "mean_group_baseline_rmse": 5.58589552835355,
+    "mean_group_delta_rmse": 0.2807926688972441,
+    "pooled_geometry": {
+      "n": 783727,
+      "mae": 4.812168605326511,
+      "rmse": 5.97905921179641,
+      "bias": 1.4938835336284404,
+      "r2": -0.4513396999589059
+    },
+    "pooled_training_mean": {
+      "n": 783727,
+      "mae": 4.469240861855362,
+      "rmse": 5.670387002579247,
+      "bias": 0.34373869364508086,
+      "r2": -0.30535539137668377
+    },
+    "interpretation": "descriptive grouped transfer; no population-level claim"
+  },
+  {
+    "target": "signal_level_dbm",
+    "holdout_unit": "station",
+    "model": "geometry_plus_station_satellite_ids",
+    "groups_scored": 4,
+    "rows_scored": 783727,
+    "mean_group_geometry_mae": 4.763416354078206,
+    "mean_group_geometry_rmse": 5.582153135540238,
+    "mean_group_baseline_rmse": 5.58589552835355,
+    "mean_group_delta_rmse": -0.003742392813312012,
+    "pooled_geometry": {
+      "n": 783727,
+      "mae": 4.59460702191606,
+      "rmse": 5.723798799389467,
+      "bias": 1.3556355156151443,
+      "r2": -0.330062609635317
+    },
+    "pooled_training_mean": {
+      "n": 783727,
+      "mae": 4.469240861855362,
+      "rmse": 5.670387002579247,
+      "bias": 0.34373869364508086,
+      "r2": -0.30535539137668377
+    },
+    "interpretation": "descriptive grouped transfer; no population-level claim"
+  }
+]

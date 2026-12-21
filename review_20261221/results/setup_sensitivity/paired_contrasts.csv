@@ -1,0 +1,9 @@
+setup_overhead_s,contrast,outcome,mean,pointwise_95_lo,pointwise_95_hi,workload_seeds,episode_assignments,paired_cases
+0.0,SPACE minus geometry,completions_per_100,0.625,0.09375,1.40625,8,4,32
+0.0,SPACE minus geometry,delivered_bytes_pp,-0.15055203431165576,-0.32453420822195644,0.016679035321394305,8,4,32
+5.0,SPACE minus geometry,completions_per_100,0.75,0.25,1.28125,8,4,32
+5.0,SPACE minus geometry,delivered_bytes_pp,-0.35991926672220775,-0.464279398346247,-0.25741596293765,8,4,32
+10.0,SPACE minus geometry,completions_per_100,0.96875,0.4375,1.53125,8,4,32
+10.0,SPACE minus geometry,delivered_bytes_pp,-0.5714647063360119,-0.6997440215197817,-0.4458294873186284,8,4,32
+20.0,SPACE minus geometry,completions_per_100,0.46875,-0.25,1.1875,8,4,32
+20.0,SPACE minus geometry,delivered_bytes_pp,-0.9883081400669709,-1.181032702921347,-0.7926533786195675,8,4,32

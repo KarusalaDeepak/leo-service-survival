@@ -1,0 +1,23 @@
+{
+  "cases": 128,
+  "claim_boundary": "Synthetic-controller sensitivity only; setup values are not measured hardware delays.",
+  "controller_runs": 384,
+  "elapsed_seconds": 871.6677547090003,
+  "inputs": {
+    "contact_profiles.csv": "2f5061ace2d825d3cd96bd6e97375306e6e6fddbc91532f4c26344fa53e4b76e",
+    "contact_set.csv": "eecd83f61e2e72e9755484887e4a44b687a075a0d543bd6ca19e2c1d1575d48c"
+  },
+  "outputs": {
+    "arm_summary.csv": "a25b7aeb337585922d66764ea37a72d574f835b76687c2dabe3e5141da280601",
+    "case_results.csv": "c9445e9b96591c4f2acfc017fcff3fdf6f8241773ddc6147bc778216fd490134",
+    "paired_contrasts.csv": "b981debccd6e01fd83521d7d7351014a3dd8e09486699a4c75484899406bd40a",
+    "protocol.json": "aa5ed49413980dadf118996ccd6ceb45eff3f2078520277f0dac33609e591b23",
+    "traces.jsonl.gz": "67e99802b22f75c41eadd0c32bea822ecf40eab6e59b1754eaabcf66796395bc"
+  },
+  "source": {
+    "review_rolling_planner.py": "baa9cc56494fc5bb6e8d9f1127019521ec7c60677fc3ab5192e868b85c3ad465",
+    "review_scheduler.py": "cde613bd89c8b85f5dc643b054501527e270ebf475a894434f13fc784c32305b",
+    "run_space_measured_contact_controllers.py": "ba93ea28d27877da5bbc925e666864169f698316ae435d62d3d882e500a55d2a"
+  },
+  "status": "EXECUTED"
+}

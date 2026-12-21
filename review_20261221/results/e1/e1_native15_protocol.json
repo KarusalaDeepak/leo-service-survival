@@ -1,0 +1,12 @@
+{
+  "assumed_model": "SPACE engineering hazard proxies; alpha_geo=.001, alpha_beam=.002, alpha_rain=.005, lambda=.6",
+  "assumed_resolution": "15-s orbital grid, trapezoidal survival integration, actual contact start phase for periodic beam proxy",
+  "evidence_boundary": "WetLinks episodes are assigned to contacts by hashed weighted sampling; asynchronous synthetic bridge, not paired RF observation",
+  "measured_resolution": "frozen WetLinks forecast is held in left-step 300-s bins; no sub-bin inference",
+  "source_sha256": {
+    "contacts": "eecd83f61e2e72e9755484887e4a44b687a075a0d543bd6ca19e2c1d1575d48c",
+    "input_metrics": "df09bcd1ab1aaef442c886f1a455430dc3b490c4b1ab8b43ff60fc215147b1ea",
+    "profiles": "2f5061ace2d825d3cd96bd6e97375306e6e6fddbc91532f4c26344fa53e4b76e"
+  },
+  "status": "RECOMPUTED_NATIVE_RESOLUTION"
+}
