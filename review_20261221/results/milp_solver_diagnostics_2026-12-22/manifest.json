@@ -1,0 +1,45 @@
+{
+  "status": "EXECUTED_SOLVER_DIAGNOSTIC_RERUN",
+  "date_utc": "2026-12-22T02:48:06.480493+00:00",
+  "cases": 320,
+  "solver_invocations": 296515,
+  "scenarios": [
+    "anchor",
+    "fleet10",
+    "fleet40",
+    "stations2",
+    "stations8",
+    "mask20",
+    "load1",
+    "tight_deadlines",
+    "tight_buffer",
+    "priority_skew"
+  ],
+  "workload_seeds": [
+    7201,
+    7202,
+    7203,
+    7204,
+    7205,
+    7206,
+    7207,
+    7208
+  ],
+  "assignment_seeds": [
+    7201,
+    7202,
+    7203,
+    7204
+  ],
+  "arm": "rolling_milp",
+  "outcomes_match_primary_for_all_cases": true,
+  "time_limit_seconds": 1.0,
+  "node_limit": 1000,
+  "mip_relative_gap_target": 0.0,
+  "solver": "SciPy HiGHS via scipy.optimize.milp",
+  "source_run_ledger_sha256": "c40ca6a1c0244559e4f3b654a59b1f9e02dfc9d62034932505049a0031dd8469",
+  "contacts_sha256": "eecd83f61e2e72e9755484887e4a44b687a075a0d543bd6ca19e2c1d1575d48c",
+  "prediction_input_sha256": "f141055c546dc908294e0e476f71444cdb5447516058a085c8c3d14b08e717f7",
+  "solver_invocations_sha256": "87ae5d6185ee0c823eff6e72223eed36c6ec2ef5cc7fb351defe089541acb9e8",
+  "scope": "Solver diagnostic rerun on the exact 10 x 8 x 4 generated workload/assignment grid. It records solver-level outputs and checks that completion and delivered-byte outcomes reproduce the archived primary records. It is not an independent experiment or field validation."
+}
