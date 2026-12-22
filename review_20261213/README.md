@@ -22,6 +22,15 @@ The archive's source record is dated November 6, 2026; its original TLE
 download timestamp was not retained. Generated contacts are bundled; the
 raw TLE snapshot is not redistributed in this code-only package.
 
+### Boundary-test index
+
+The focused event/ACK/alarm boundary suite is indexed in
+[`support/frozen_r61/BOUNDARY_TESTS.md`](support/frozen_r61/BOUNDARY_TESTS.md).
+It covers completion at planned finish, forecast-bin boundary acknowledgements,
+partial acknowledgements followed by alarms, alarms during residual service,
+and contact loss before replanning. Run the documented command from the
+repository root. These are simulator software checks, not field validation.
+
 - 2,560 primary policy runs: ten settings, eight generated workloads, four assignments and eight controllers.
 - 864 additional acknowledgement-delay, residual-service and service-world runs.
 - One orbital day, hypothetical stations and a declared midpoint link filter. These are not measured EO RF links.
