@@ -7,6 +7,7 @@ WetLinks model, physical SPACE hazards, spacecraft RF, or EO delivery.
 from __future__ import annotations
 
 import hashlib
+import argparse
 import importlib.util
 import json
 import re
@@ -21,7 +22,10 @@ SRC = ROOT / "src"
 if str(SRC) not in sys.path:
     sys.path.insert(0, str(SRC))
 
-_ADAPTER_PATH = SRC / "leo_service_survival/lens_adapter.py"
+_ADAPTER_PATH = next((p for p in (
+    SRC / "leo_service_survival/lens_adapter.py",
+    ROOT.parent / "src/leo_service_survival/lens_adapter.py",
+) if p.is_file()), SRC / "leo_service_survival/lens_adapter.py")
 _SPEC = importlib.util.spec_from_file_location("p4_lens_adapter", _ADAPTER_PATH)
 if _SPEC is None or _SPEC.loader is None:
     raise ImportError(f"cannot load LENS adapter: {_ADAPTER_PATH}")
@@ -33,7 +37,9 @@ _list_tar_members = _ADAPTER._list_tar_members
 _ping_member_text = _ADAPTER._ping_member_text
 
 DATA = ROOT / "data/external/lens/public_measurement_subset"
-MODEL_PATH = ROOT / "results/athens_common_input_transfer_20261213/frozen_reduced_model.json"
+_MODEL_REL = "results/athens_common_input_transfer_20261213/frozen_reduced_model.json"
+MODEL_PATH = next((p for p in (ROOT / _MODEL_REL, ROOT.parent / "review_20261213" / _MODEL_REL)
+                   if p.is_file()), ROOT / _MODEL_REL)
 OUT = ROOT / "results/lens_multiregion_external_check_20261221_v3"
 SITES = ("brisbane", "ghana", "seattle", "victoria")
 HORIZONS = (1, 2, 3, 6, 12)
@@ -247,9 +253,32 @@ def binary_auc(event: np.ndarray, risk: np.ndarray) -> float | None:
 
 
 def main() -> None:
-    OUT.mkdir(parents=True, exist_ok=True)
-    if (OUT / "site_metrics.csv").exists():
-        raise FileExistsError("retain first run; create a new version for changes")
+    global DATA, MODEL_PATH, OUT
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--data', type=Path, default=DATA, help='directory containing the four site archive directories')
+    parser.add_argument('--model', type=Path, default=MODEL_PATH, help='frozen seven-input model JSON')
+    parser.add_argument('--output', type=Path, required=True, help='new output directory; never replaces existing results')
+    parser.add_argument('--verify-against', type=Path, help='published lens_summary directory; checks input hashes and all site/horizon metrics')
+    args = parser.parse_args()
+    DATA, MODEL_PATH, OUT = args.data.resolve(), args.model.resolve(), args.output.resolve()
+    if OUT.exists():
+        raise FileExistsError('use a new output directory; retain previous runs')
+    archives_by_site = {}
+    for site in SITES:
+        archives = sorted(p for d in DATA.glob(f'{site}_*') for p in d.glob('*ping*.tar.zst'))
+        if len(archives) != 1:
+            raise ValueError(f'expected one fixed archive for {site}, found {len(archives)}')
+        archives_by_site[site] = archives[0]
+    source_hashes = {str(p.relative_to(DATA)): sha256(p) for p in archives_by_site.values()}
+    model_hash = sha256(MODEL_PATH)
+    if args.verify_against:
+        reference_protocol = json.loads((args.verify_against / 'protocol.json').read_text())
+        if model_hash != reference_protocol['model_sha256']:
+            raise ValueError('frozen model hash differs from published protocol')
+        expected_sources = {Path(k).name: v for k, v in reference_protocol['source_sha256'].items()}
+        if {Path(k).name: v for k,v in source_hashes.items()} != expected_sources:
+            raise ValueError('source archive hashes differ from published protocol')
+    OUT.mkdir(parents=True)
     model = json.loads(MODEL_PATH.read_text())
     protocol = {
         "status": "exploratory_retrospective_external_site_check",
@@ -260,13 +289,8 @@ def main() -> None:
         "model": "frozen seven-input WetLinks-trained linear discrete-hazard comparator; no LENS fitting, tuning, or calibration",
         "known_limit": "site archives and outcomes had been inspected in prior coverage audits; not confirmatory or preregistered",
         "interpretation": "regional external transfer check only; not full 16-input model, physical SPACE hazard, or EO RF validation",
-        "source_sha256": {
-            str(p.relative_to(ROOT)): sha256(p)
-            for site in SITES
-            for directory in sorted(DATA.glob(f"{site}_*"))
-            for p in sorted(directory.glob("*ping*.tar.zst"))
-        },
-        "model_sha256": sha256(MODEL_PATH),
+        "source_sha256": source_hashes,
+        "model_sha256": model_hash,
     }
     (OUT / "protocol.json").write_text(json.dumps(protocol, indent=2) + "\n")
 
@@ -338,7 +362,7 @@ def main() -> None:
             str(site): int(((episode_frame.site == site) & episode_frame.event_bin.notna()).sum())
             for site in SITES
         },
-        "frozen_reduced_input_model": str(MODEL_PATH.relative_to(ROOT)),
+        "frozen_reduced_input_model": MODEL_PATH.name,
         "model_sha256": sha256(MODEL_PATH),
         "protocol_sha256": sha256(OUT / "protocol.json"),
         "code_sha256": sha256(Path(__file__)),
@@ -346,6 +370,24 @@ def main() -> None:
         "scope": "seven-input Internet RTT/loss transfer check only; not full WetLinks predictor, physical hazard calibration, spacecraft RF, or EO mission delivery",
     }
     (OUT / "manifest.json").write_text(json.dumps(manifest, indent=2) + "\n")
+    if args.verify_against:
+        expected = pd.read_csv(args.verify_against / 'site_metrics.csv').set_index(['site','horizon_min']).sort_index()
+        actual = pd.DataFrame(metric_rows).set_index(['site','horizon_min']).sort_index()
+        pd.testing.assert_frame_equal(actual[expected.columns], expected, check_dtype=False, atol=1e-12, rtol=1e-12)
+        old_manifest = json.loads((args.verify_against / 'manifest.json').read_text())
+        for key in ('eligible_sessions','eligible_sessions_by_site','sixty_minute_events_by_site'):
+            if manifest[key] != old_manifest[key]:
+                raise AssertionError(f'manifest mismatch: {key}')
+        report = dict(status='PASSED', source_archives=4, source_hashes_match=True,
+            frozen_model_hash_match=True, sessions=len(sessions), eligible_sessions=len(episode_frame),
+            site_horizon_rows=len(metric_rows), all_site_horizon_metrics='MATCH',
+            counts='MATCH', absolute_tolerance=1e-12, relative_tolerance=1e-12,
+            code_sha256=sha256(Path(__file__)), adapter_sha256=sha256(_ADAPTER_PATH),
+            output_metrics_sha256=sha256(OUT/'site_metrics.csv'),
+            reference_metrics_sha256=sha256(args.verify_against/'site_metrics.csv'),
+            scope='Exact archived inputs and frozen model; reproduction, not new independent evidence.')
+        (OUT/'verification.json').write_text(json.dumps(report,indent=2)+'\n')
+        print(json.dumps(report,indent=2),flush=True)
     print(pd.DataFrame(metric_rows).to_string(index=False))
     print("\nSession coverage:")
     print(pd.DataFrame(sessions).groupby(["site", "status"], dropna=False).size().to_string())

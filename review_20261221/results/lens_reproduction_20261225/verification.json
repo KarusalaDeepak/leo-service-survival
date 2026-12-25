@@ -1,0 +1,18 @@
+{
+  "status": "PASSED",
+  "source_archives": 4,
+  "source_hashes_match": true,
+  "frozen_model_hash_match": true,
+  "sessions": 167,
+  "eligible_sessions": 117,
+  "site_horizon_rows": 20,
+  "all_site_horizon_metrics": "MATCH",
+  "counts": "MATCH",
+  "absolute_tolerance": 1e-12,
+  "relative_tolerance": 1e-12,
+  "code_sha256": "79a511ebdd4d05c170dd8009b0b128657be0435240d5f6b3dff86b1dea77f678",
+  "adapter_sha256": "cbe843f9d94b3e65cccf7f775f489fdb8f96a4c7e371580a66613ac36f80093a",
+  "output_metrics_sha256": "38a5547169437b8396b2c1f92a70a12cebbde503436a7d6f2c39d28804a42069",
+  "reference_metrics_sha256": "38a5547169437b8396b2c1f92a70a12cebbde503436a7d6f2c39d28804a42069",
+  "scope": "Exact archived inputs and frozen model; reproduction, not new independent evidence."
+}

@@ -1,11 +1,25 @@
 # Exploratory four-site LENS transfer check
 
-Run from the implementation directory with its Python dependencies and the
-system `tar`/Zstandard tools available:
+Run directly from the repository root with its Python dependencies and the
+system `tar`/Zstandard tools available. No prepared overlay is required:
 
 ```sh
-python scripts/run_lens_multiregion_external_check.py
+python review_20261221/scripts/run_lens_multiregion_external_check.py \
+  --data /path/to/public_measurement_subset \
+  --output /tmp/leo-lens-new-run \
+  --verify-against review_20261221/results/lens_summary
 ```
+
+The output directory must not already exist. The script locates the public
+adapter and frozen model within the checkout; `--model` can override the model
+path, but verification rejects a different model hash. The input directory
+must contain the four site subdirectories named in `protocol.json`, each with
+its one pinned ping archive. Acquire these archives separately from the LENS
+provider; they are not distributed here. Input archive hashes are checked
+before parsing, and all 20 site/horizon metric rows and eligibility/event
+counts are compared against this directory. A successful run writes
+`verification.json`. Missing probe timestamps are linearly interpolated
+between received sequence timestamps, not generated on a fixed 10-ms clock.
 
 The script uses the locally held public LENS ping archives.
 `protocol.json` records source-archive hashes,

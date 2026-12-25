@@ -1,0 +1,21 @@
+site,horizon_min,episodes,events_by_horizon,observed_survival,mean_predicted_survival,brier,auc,inference
+brisbane,5,37,0,1.0,0.9996179052693485,1.5514451390503304e-07,,descriptive; site/session dependence; no confidence interval
+brisbane,10,37,0,1.0,0.9992207805265373,6.44632996770123e-07,,descriptive; site/session dependence; no confidence interval
+brisbane,15,37,0,1.0,0.9988003947276485,1.5264213542921534e-06,,descriptive; site/session dependence; no confidence interval
+brisbane,30,37,0,1.0,0.9973443933685379,7.4606124633635705e-06,,descriptive; site/session dependence; no confidence interval
+brisbane,60,37,1,0.972972972972973,0.9930858805916337,0.026739893629146222,0.4444444444444444,descriptive; site/session dependence; no confidence interval
+ghana,5,32,0,1.0,0.9995318543468255,2.2372256062366638e-07,,descriptive; site/session dependence; no confidence interval
+ghana,10,32,0,1.0,0.9990459181517402,9.288695656611101e-07,,descriptive; site/session dependence; no confidence interval
+ghana,15,32,0,1.0,0.9985321868676043,2.1976812938541776e-06,,descriptive; site/session dependence; no confidence interval
+ghana,30,32,0,1.0,0.9967577170899353,1.071199196297396e-05,,descriptive; site/session dependence; no confidence interval
+ghana,60,32,2,0.9375,0.9916014708650858,0.06142946074574872,0.7333333333333333,descriptive; site/session dependence; no confidence interval
+seattle,5,47,0,1.0,0.9994922518701597,2.8779242985814865e-07,,descriptive; site/session dependence; no confidence interval
+seattle,10,47,2,0.9574468085106383,0.9989655161377403,0.042482198065766565,0.36666666666666664,descriptive; site/session dependence; no confidence interval
+seattle,15,47,3,0.9361702127659575,0.9984089814507618,0.06364773715572693,0.4772727272727273,descriptive; site/session dependence; no confidence interval
+seattle,30,47,7,0.851063829787234,0.9964890627580503,0.14784680820642646,0.6035714285714285,descriptive; site/session dependence; no confidence interval
+seattle,60,47,12,0.7446808510638298,0.9909272305003186,0.2505873043683749,0.5952380952380952,descriptive; site/session dependence; no confidence interval
+victoria,5,1,0,1.0,0.9996368728860578,1.3186130087995674e-07,,descriptive; site/session dependence; no confidence interval
+victoria,10,1,0,1.0,0.9992604793736974,5.468907567269289e-07,,descriptive; site/session dependence; no confidence interval
+victoria,15,1,0,1.0,0.9988631285815964,1.2924766219829526e-06,,descriptive; site/session dependence; no confidence interval
+victoria,30,1,0,1.0,0.9974947822655822,6.276115896841497e-06,,descriptive; site/session dependence; no confidence interval
+victoria,60,1,0,1.0,0.9935470377228476,4.1640722150352125e-05,,descriptive; site/session dependence; no confidence interval

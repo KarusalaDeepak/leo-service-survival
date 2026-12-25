@@ -43,6 +43,12 @@ the historical S16 measurements. The original snapshot is now included in
 
 ## Raw-data refits (provider data acquired separately)
 
+For S22's frozen LENS check, use the direct command in
+[the LENS reproduction guide](results/lens_summary/README.md). It resolves
+public dependencies without an overlay, verifies the four provider archives
+and frozen model by hash, and compares every site/horizon metric. Raw and
+session-level outputs remain local; only aggregate verification is published.
+
 ```sh
 python review_20261221/scripts/verify_supplement_closure.py /tmp/leo-learned --job learned --wetlinks /path/to/Preprocessed_Data
 python review_20261221/scripts/verify_supplement_closure.py /tmp/leo-stability --job stability --wetlinks /path/to/Preprocessed_Data
