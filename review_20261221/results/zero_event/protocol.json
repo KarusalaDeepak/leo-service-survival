@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-17",
+  "dose_response": {
+    "design": "Not included in this event-rate-only follow-up",
+    "duration_rule": "end time shortened from pass start by floor((1-shrink)*geometric duration); all other resources and outcomes fixed",
+    "included": false,
+    "shrink_fractions": []
+  },
+  "event_rate_stress": {
+    "design": "anchor setting x 8 workloads x 4 assignments; same eight policies",
+    "reweighting": "Within-event and non-event strata, preserve normalized frozen IPCW episode weights and set stratum mass to target rate and its complement",
+    "target_60min_event_rates": [
+      0.0
+    ]
+  },
+  "interpretation": "Post-review controlled stress analyses on an asynchronous Internet-trace/orbit simulation. Reweighting is not a field estimate; no EO RF records are present.",
+  "outcomes": [
+    "completed",
+    "high_completed",
+    "delivered_percent",
+    "high_delivered_percent"
+  ],
+  "status": "EXPLORATORY_PROTOCOL_FROZEN_BEFORE_RUN"
+}

@@ -1,0 +1,7 @@
+{
+  "status": "EXECUTED_CONDITIONAL_RANK_AUDIT",
+  "epoch_definition": "every 300 seconds; candidates are anchor-setting contacts starting within the next 1800 seconds; all four anchor sites and top-20 satellites, 10-degree mask",
+  "top1": "indicator that the highest-ranked contact is identical under both criteria",
+  "top3": "Jaccard overlap of the top-three contact sets",
+  "bootstrap": "1000 draws resampling 14 as-recorded service-data days; conditional on one orbital day and synthetic hashed assignment; not independent campaign uncertainty"
+}

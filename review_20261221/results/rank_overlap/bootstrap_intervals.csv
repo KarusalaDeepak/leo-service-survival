@@ -1,0 +1,4 @@
+left,right,draws,top1_lo95,top1_hi95,top3_jaccard_lo95,top3_jaccard_hi95,interpretation
+duration_s,u_assumed_s,1000,0.8432055749128919,0.8432055749128919,0.8822299651567944,0.8822299651567944,conditional as-recorded-day bootstrap over one 14-day evaluation span; synthetic contact assignment
+duration_s,u_measured,1000,1.0,1.0,1.0,1.0,conditional as-recorded-day bootstrap over one 14-day evaluation span; synthetic contact assignment
+u_assumed_s,u_measured,1000,0.8432055749128919,0.8432055749128919,0.8822299651567944,0.8822299651567944,conditional as-recorded-day bootstrap over one 14-day evaluation span; synthetic contact assignment

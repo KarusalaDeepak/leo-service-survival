@@ -1,0 +1,170 @@
+{
+  "arms": {
+    "geometry_cap_150": {
+      "cap": 150.0,
+      "curve": "geometry",
+      "first": 300.0,
+      "interp": "step",
+      "step": 300.0
+    },
+    "geometry_cap_300": {
+      "cap": 300.0,
+      "curve": "geometry",
+      "first": 300.0,
+      "interp": "step",
+      "step": 300.0
+    },
+    "geometry_cap_600": {
+      "cap": 600.0,
+      "curve": "geometry",
+      "first": 300.0,
+      "interp": "step",
+      "step": 300.0
+    },
+    "geometry_full": {
+      "cap": 900.0,
+      "curve": "geometry",
+      "first": 300.0,
+      "interp": "step",
+      "step": 300.0
+    },
+    "measured_linear_300": {
+      "cap": 900.0,
+      "curve": "measured",
+      "first": 300.0,
+      "interp": "linear",
+      "step": 300.0
+    },
+    "measured_step_300": {
+      "cap": 900.0,
+      "curve": "measured",
+      "first": 300.0,
+      "interp": "step",
+      "step": 300.0
+    },
+    "single_step_b150_d12": {
+      "cap": 900.0,
+      "curve": "single_step",
+      "first": 150.0,
+      "interp": "step",
+      "step": 300.0,
+      "value": 0.88
+    },
+    "single_step_b150_d24": {
+      "cap": 900.0,
+      "curve": "single_step",
+      "first": 150.0,
+      "interp": "step",
+      "step": 300.0,
+      "value": 0.756
+    },
+    "single_step_b150_d40": {
+      "cap": 900.0,
+      "curve": "single_step",
+      "first": 150.0,
+      "interp": "step",
+      "step": 300.0,
+      "value": 0.6
+    },
+    "single_step_b300_d12": {
+      "cap": 900.0,
+      "curve": "single_step",
+      "first": 300.0,
+      "interp": "step",
+      "step": 300.0,
+      "value": 0.88
+    },
+    "single_step_b300_d24": {
+      "cap": 900.0,
+      "curve": "single_step",
+      "first": 300.0,
+      "interp": "step",
+      "step": 300.0,
+      "value": 0.756
+    },
+    "single_step_b300_d40": {
+      "cap": 900.0,
+      "curve": "single_step",
+      "first": 300.0,
+      "interp": "step",
+      "step": 300.0,
+      "value": 0.6
+    },
+    "single_step_b450_d12": {
+      "cap": 900.0,
+      "curve": "single_step",
+      "first": 450.0,
+      "interp": "step",
+      "step": 300.0,
+      "value": 0.88
+    },
+    "single_step_b450_d24": {
+      "cap": 900.0,
+      "curve": "single_step",
+      "first": 450.0,
+      "interp": "step",
+      "step": 300.0,
+      "value": 0.756
+    },
+    "single_step_b450_d40": {
+      "cap": 900.0,
+      "curve": "single_step",
+      "first": 450.0,
+      "interp": "step",
+      "step": 300.0,
+      "value": 0.6
+    },
+    "single_step_b600_d12": {
+      "cap": 900.0,
+      "curve": "single_step",
+      "first": 600.0,
+      "interp": "step",
+      "step": 300.0,
+      "value": 0.88
+    },
+    "single_step_b600_d24": {
+      "cap": 900.0,
+      "curve": "single_step",
+      "first": 600.0,
+      "interp": "step",
+      "step": 300.0,
+      "value": 0.756
+    },
+    "single_step_b600_d40": {
+      "cap": 900.0,
+      "curve": "single_step",
+      "first": 600.0,
+      "interp": "step",
+      "step": 300.0,
+      "value": 0.6
+    },
+    "space_linear_300": {
+      "cap": 900.0,
+      "curve": "space",
+      "first": 300.0,
+      "interp": "linear",
+      "step": 300.0
+    },
+    "space_step_300": {
+      "cap": 900.0,
+      "curve": "space",
+      "first": 300.0,
+      "interp": "step",
+      "step": 300.0
+    }
+  },
+  "common_engine": "Immediate CAED action selection with the same causal event realization, contacts, request records and setup cost; no rolling reservations or CRR in this diagnostic probe.",
+  "date": "2026-12-17",
+  "decision_rule": "Descriptive paired mechanism analysis; no claim of confirmatory field benefit.",
+  "limits": "This immediate-dispatch mechanism probe is distinct from the main rolling-portfolio comparison and does not establish behavior of a deployed LEO radio link.",
+  "outcomes": [
+    "completed",
+    "high_completed",
+    "delivered_percent",
+    "high_delivered_percent"
+  ],
+  "question": "Does the first-bin score boundary explain the SPACE completion contrast through chunk choice?",
+  "sample": "Anchor setting; eight generated workloads x four hashed episode assignments (32 paired cases).",
+  "status": "FROZEN_BEFORE_EXECUTION",
+  "survival_grid": "Forecast values use 300-s intervals; score-only first-boundary shifts are 150/300/450/600 s. Linear interpolation is a sensitivity convention, not additional measurement resolution."
+}

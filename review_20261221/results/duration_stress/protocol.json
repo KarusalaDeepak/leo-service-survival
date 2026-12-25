@@ -1,0 +1,33 @@
+{
+  "break_even": {
+    "design": "anchor setting x 8 workloads x 4 assignments; same eight policies",
+    "reweighting": "Within-event and non-event strata, preserve normalized frozen IPCW episode weights and set stratum mass to target rate and its complement",
+    "target_60min_event_rates": [
+      0.01,
+      0.05,
+      0.1,
+      0.25,
+      0.431
+    ]
+  },
+  "date": "2026-12-17",
+  "dose_response": {
+    "design": "10 orbital settings x 8 workloads x 4 assignments; geometry, measured, SPACE and five deterministic duration-haircut arms",
+    "duration_rule": "end time shortened from pass start by floor((1-shrink)*geometric duration); all other resources and outcomes fixed",
+    "shrink_fractions": [
+      0.0,
+      0.1,
+      0.244,
+      0.4,
+      0.6
+    ]
+  },
+  "interpretation": "Post-review controlled stress analyses on an asynchronous Internet-trace/orbit simulation. Reweighting is not a field estimate; no EO RF records are present.",
+  "outcomes": [
+    "completed",
+    "high_completed",
+    "delivered_percent",
+    "high_delivered_percent"
+  ],
+  "status": "EXPLORATORY_PROTOCOL_FROZEN_BEFORE_RUN"
+}

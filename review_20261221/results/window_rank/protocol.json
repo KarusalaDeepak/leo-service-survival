@@ -1,0 +1,12 @@
+{
+  "candidate_rule": "top 20 satellites at Fairbanks, Kiruna, Hyderabad and Canberra; 10-degree elevation mask; candidates start in the next 30 minutes.",
+  "criteria": {
+    "SPACE": "risk-adjusted SPACE utility",
+    "geometry": "contact duration",
+    "measured": "frozen logistic EUST minus 0.6 integrated uncertainty penalty"
+  },
+  "epochs": "5-minute start grid across the same generated orbital day.",
+  "outputs": "Within-window Spearman/Kendall rank correlations and top-1 identity agreement; windows with fewer than five candidates are omitted for correlation.",
+  "status": "DESCRIPTIVE_FOLLOWUP_FROZEN_BEFORE_COMPUTATION",
+  "uncertainty": "Descriptive windows overlap and share one generated orbital day; no inferential interval is claimed."
+}

@@ -1,0 +1,5 @@
+contrast,outcome,mean_difference,lo95,hi95,paired_cases,bootstrap
+SPACE minus geometry,completed,1.0,0.5,1.5,32,10000 crossed workload/assignment resamples
+SPACE minus geometry,high_completed,-0.125,-0.375,0.0,32,10000 crossed workload/assignment resamples
+SPACE minus geometry,delivered_percent,-0.5879588111825136,-0.717852714993727,-0.45890466987512823,32,10000 crossed workload/assignment resamples
+SPACE minus geometry,high_delivered_percent,-1.1391629639832663,-1.7956319121592914,-0.5046658455779189,32,10000 crossed workload/assignment resamples
