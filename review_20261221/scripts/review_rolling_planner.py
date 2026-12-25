@@ -12,7 +12,7 @@ import bisect
 import math
 from typing import Any
 from r55_priority_scheduler import public_capacity_gb
-from r59_expected_delivery import choose_job_action
+from expected_service_controls import choose_job_action, _survival as survival_value, integrate_credit
 
 TOL=1e-7
 FLOOR=1e-6
@@ -33,20 +33,12 @@ class Contact:
     step_s:float=300.
     first_boundary_s:float=300.
     interpolation:str='step'
+    alarm_lag_s:float=300.
 
 def _survival(curve,elapsed,left=False,*,step_s=300.,first_boundary_s=300.,interpolation='step'):
-    if left:elapsed=math.nextafter(float(elapsed),-math.inf)
-    if step_s<=0 or first_boundary_s<0 or interpolation not in ('step','linear'):
-        raise ValueError('invalid survival-grid convention')
-    if elapsed<first_boundary_s:return 1.
-    index=(elapsed-first_boundary_s)/step_s
-    if interpolation=='step':return curve[min(len(curve)-1,math.floor(index))]
-    lower=min(len(curve)-1,math.floor(index))
-    if lower>=len(curve)-1:return curve[-1]
-    frac=index-lower
-    return curve[lower]+frac*(curve[lower+1]-curve[lower])
+    return survival_value(curve,elapsed,left,step_s=step_s,first_boundary_s=first_boundary_s,interpolation=interpolation)
 
-def _prepare(contact,now,info,forecast,*,step_s=300.,first_boundary_s=300.,interpolation='step'):
+def _prepare(contact,now,info,forecast,*,step_s=300.,first_boundary_s=300.,interpolation='step',alarm_lag_s=300.):
     opened=contact.start<=now<contact.end
     curve=None;denominator=1.
     if opened and forecast:
@@ -55,7 +47,7 @@ def _prepare(contact,now,info,forecast,*,step_s=300.,first_boundary_s=300.,inter
         if not raw or any(not math.isfinite(v) or not 0<=v<=1 for v in raw) or any(b>a+1e-12 for a,b in zip(raw,raw[1:])):
             raise ValueError('finite nonincreasing survival curve in [0,1] required')
         curve=tuple(max(v,FLOOR) for v in raw)
-        denominator=_survival(curve,now-contact.start-step_s,step_s=step_s,
+        denominator=_survival(curve,now-contact.start-alarm_lag_s,step_s=step_s,
                               first_boundary_s=first_boundary_s,interpolation=interpolation)
         through=info.get(contact.key,{}).get('usable_through')
         if through is not None:
@@ -63,7 +55,7 @@ def _prepare(contact,now,info,forecast,*,step_s=300.,first_boundary_s=300.,inter
             denominator=min(denominator,_survival(curve,through-contact.start,True,step_s=step_s,
                                                    first_boundary_s=first_boundary_s,interpolation=interpolation))
     return Contact(str(contact.key),str(contact.sat),str(contact.gs),float(contact.start),float(contact.end),
-                   float(contact.rate_gb_s),opened,curve,denominator,step_s,first_boundary_s,interpolation)
+                   float(contact.rate_gb_s),opened,curve,denominator,step_s,first_boundary_s,interpolation,alarm_lag_s)
 
 def _conditional(contact,when,left=False):
     return 1. if contact.curve is None else min(1.,_survival(contact.curve,when-contact.start,left,
@@ -73,17 +65,9 @@ def _conditional(contact,when,left=False):
 def expected_bytes(contact,start,duration,overhead,rho):
     """Integrate a future action using evidence frozen at the REAL decision time."""
     left=start+overhead;end=left+duration
-    step=contact.step_s;first=math.floor((left-contact.start-contact.first_boundary_s)/step)+1
-    last=math.ceil((end-contact.start-contact.first_boundary_s)/step)
-    edges=[left]+[contact.start+contact.first_boundary_s+step*k for k in range(first,last)
-        if left<contact.start+contact.first_boundary_s+step*k<end]+[end]
-    if contact.interpolation=='step':
-        return contact.rate_gb_s*math.fsum((b-a)*((1-rho)*_conditional(contact,a)+rho*_conditional(contact,a-300))
-                                            for a,b in zip(edges,edges[1:]))
-    # Linear interpolation is integrated by the trapezoid rule on the exact
-    # piecewise-linear knots; this is exact on each interval between knots.
-    return contact.rate_gb_s*math.fsum((b-a)*(((1-rho)*_conditional(contact,a)+rho*_conditional(contact,a-300))+
-        ((1-rho)*_conditional(contact,b)+rho*_conditional(contact,b-300)))/2 for a,b in zip(edges,edges[1:]))
+    return contact.rate_gb_s*integrate_credit(lambda t:_conditional(contact,t),contact.curve or (1.,),
+        contact.denominator,contact.start,left,end,rho,step_s=contact.step_s,
+        first_boundary_s=contact.first_boundary_s,interpolation=contact.interpolation,alarm_lag_s=contact.alarm_lag_s)
 
 def _capacity_envelope(contacts,fixed,blocked):
     """Same optimistic max-rate integral, prepared once instead of per query."""
@@ -267,7 +251,7 @@ def _rollout(name,public_jobs,contacts,now,end,guarded,hard_fixed,slots,active_a
 def choose_rolling_action(jobs,contacts,now,busy,blocked,guarded,info,overhead=10.,rho=0.,*,hard_fixed,
                           live_slots,active_actions,forecast=True,protect_high=True,protect_bytes=True,
                           diagnostic=None,horizon=1800.,storage=None,duration_candidates=(300.,600.,900.),
-                          max_chunk_s=900.,step_s=300.,first_boundary_s=300.,interpolation='step'):
+                          max_chunk_s=900.,step_s=300.,first_boundary_s=300.,interpolation='step',alarm_lag_s=300.):
     """Compare five bounded future plans and execute only their first action.
 
     `active_actions.contact` is a contact KEY and planned_end is the originally
@@ -295,7 +279,7 @@ def choose_rolling_action(jobs,contacts,now,busy,blocked,guarded,info,overhead=1
     queued=[j for j in public_jobs if j.get('status','queued')=='queued']
     baseline_raw=choose_job_action(queued,raw_contacts,now,busy,blocked,guarded,info,overhead,rho,
         forecast=forecast,hard_fixed=hard_fixed,duration_candidates=duration_candidates,max_chunk_s=max_chunk_s,
-        step_s=step_s,first_boundary_s=first_boundary_s,interpolation=interpolation)
+        step_s=step_s,first_boundary_s=first_boundary_s,interpolation=interpolation,alarm_lag_s=alarm_lag_s)
     if baseline_raw is None:
         diag=dict(plans_evaluated=0,feasible_plans=0,selected_plan='no_action',reference_plan=None,
                   changed_first_action=False,wait_selected=False,projected_actions=0,guard_rejections={'high':0,'bytes':0})
@@ -304,7 +288,7 @@ def choose_rolling_action(jobs,contacts,now,busy,blocked,guarded,info,overhead=1
     prepared=[]
     for c in raw_contacts:
         prepared.append(_prepare(c,now,info,forecast,step_s=step_s,first_boundary_s=first_boundary_s,
-                                 interpolation=interpolation))
+                                 interpolation=interpolation,alarm_lag_s=alarm_lag_s))
     base_action=(str(baseline_raw[0]),str(baseline_raw[1].key),float(baseline_raw[2]))
     # A short requested horizon cannot truncate the reference's real first
     # commitment. Every portfolio member uses this same effective endpoint.

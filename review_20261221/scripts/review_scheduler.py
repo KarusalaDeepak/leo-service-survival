@@ -10,7 +10,7 @@ from collections import defaultdict
 import numpy as np
 from r58_service_scheduler import (q, STOP_OFFSET, service_seconds, queue_order_key,
                                   build_public_reservation_plan, public_plan_signature)
-from r59_expected_delivery import choose_job_action
+from expected_service_controls import choose_job_action
 from review_rolling_planner import choose_rolling_action
 
 
@@ -295,7 +295,7 @@ def simulate(tasks, job_specs, fixed, contacts, hidden_onsets, storage, policy,
                     selected = choose_job_action(list(pending.values()), contacts, now, busy, blocked,
                         guarded, info, overhead, residual_rate, forecast=forecast,
                         completion_term=completion_term, deadline_screen=deadline_screen,
-                        hard_fixed=fixed, policy=policy, diagnostic=public_diagnostic)
+                        hard_fixed=fixed, policy=policy, diagnostic=public_diagnostic,alarm_lag_s=alarm_lag)
                 else:
                     live = [dict(slot_index=i, **slot) for i,slot in enumerate(slots)
                             if slot["end"] > now and i not in reclaimed_slots and
@@ -308,7 +308,7 @@ def simulate(tasks, job_specs, fixed, contacts, hidden_onsets, storage, policy,
                         guarded, info, overhead, residual_rate, hard_fixed=fixed,
                         live_slots=live, active_actions=inflight, forecast=forecast,
                         protect_high=protect_high, protect_bytes=protect_bytes,
-                        horizon=planning_horizon, storage=storage, **(rolling_options or {}),
+                        horizon=planning_horizon, storage=storage, alarm_lag_s=alarm_lag, **(rolling_options or {}),
                         diagnostic=public_diagnostic)
                     diag = planned["diagnostic"]
                     planning_counts["decisions"] += 1

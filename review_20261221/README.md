@@ -26,6 +26,10 @@ the earlier `review_20261213` package in this repository.
 
 ## Reproduction
 
+For the corrected continuous-interpolation, score-grid and alarm-delay controls,
+use [CURVE_CORRECTIONS.md](CURVE_CORRECTIONS.md). It distinguishes the corrected
+reruns from retained historical archives and gives their validation command.
+
 For the additional S5/S14/S16/S21 executors, R59 authenticated derivatives,
 standalone L2D2 plotting and benchmark provenance, see
 [SUPPLEMENT_REPRODUCTION.md](SUPPLEMENT_REPRODUCTION.md).
