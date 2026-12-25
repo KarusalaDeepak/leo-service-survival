@@ -198,7 +198,8 @@ def main():
     for assignment,g in e1.groupby('assignment'):
         w=g.pivot(index='key',columns='model',values='utility_s')
         # geometric criterion is duration; assumed and measured criterion use U.
-        geo=g.drop_duplicates('key').set_index('key').duration_s
+        # scipy correlates by position; pivot sorts the contact keys.
+        geo=g.drop_duplicates('key').set_index('key').duration_s.loc[w.index]
         for left,right in [('geometry','assumed'),('geometry','measured_frozen'),
                            ('assumed','measured_frozen'),('assumed','measured_isotonic')]:
             x=geo if left=='geometry' else w[left]
