@@ -32,6 +32,10 @@ from leo_service_survival.models import (
 OUT = ROOT / "results/terminal_holdout_20261214"
 DATA = ROOT / "upstream/paper2/data/external/wetlinks_dataset/Preprocessed_Data"
 HORIZONS = tuple(range(1, 13))
+INPUT_HASHES = {
+    "Enschede": "a9bcdf7c1d54f91332b884b1b58aa24b0f746bb9b54d65709d59bb8006fbe816",
+    "Osnabrueck": "80528a056c5947e31f1922d5ef9e259d1b8d99a983e355a561868d1060b4a321",
+}
 
 
 def sha(path: Path) -> str:
@@ -40,6 +44,17 @@ def sha(path: Path) -> str:
         for chunk in iter(lambda: stream.read(1024 * 1024), b""):
             h.update(chunk)
     return h.hexdigest()
+
+
+def resolve_inputs(directory: Path) -> dict[str, Path]:
+    """Identify the two frozen inputs by bytes, not provider filename spelling."""
+    paths = sorted(directory.glob("analysis_data_*.csv"))
+    if len(paths) != 2:
+        raise ValueError("Expected exactly two frozen WetLinks input tables")
+    by_hash = {sha(path): path for path in paths}
+    if set(by_hash) != set(INPUT_HASHES.values()):
+        raise ValueError("WetLinks input hashes differ from the frozen source tables")
+    return {site: by_hash[digest] for site, digest in INPUT_HASHES.items()}
 
 
 def inner_dev_split(frame: pd.DataFrame):
@@ -69,6 +84,7 @@ def inner_dev_split(frame: pd.DataFrame):
 
 
 def main():
+    inputs = resolve_inputs(DATA)
     if OUT.exists():
         raise FileExistsError(f"Refusing to overwrite {OUT}")
     OUT.mkdir(parents=True)
@@ -147,8 +163,8 @@ def main():
             "post-hoc terminal-transfer analysis; descriptive metrics without independent-campaign confidence intervals",
             "source and target calendars can overlap, so this tests terminal transfer rather than prospective time transfer",
         ],
-        input_sha256=sha(DATA / "analysis_data_Enschede.csv"),
-        input_sha256_2=sha(DATA / "analysis_data_Osnabr++ck.csv"),
+        input_sha256=sha(inputs["Enschede"]),
+        input_sha256_2=sha(inputs["Osnabrueck"]),
         driver_sha256=sha(Path(__file__)),
     )
     (OUT / "protocol.json").write_text(json.dumps(source_manifest, indent=2, default=str) + "\n")

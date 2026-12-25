@@ -1,0 +1,21 @@
+{
+  "job": "terminal",
+  "status": "PASSED",
+  "comparisons": [
+    {
+      "file": "review_20261221/results/terminal_holdout_20261214/development_selection.csv",
+      "rows": 24,
+      "excluded_host_timing_columns": [],
+      "normalized_location_fields": [],
+      "status": "MATCH"
+    },
+    {
+      "file": "review_20261221/results/terminal_holdout_20261214/metrics.csv",
+      "rows": 6,
+      "excluded_host_timing_columns": [],
+      "normalized_location_fields": [],
+      "status": "MATCH"
+    }
+  ],
+  "scope": "frozen scientific outputs; host timing is not expected to be identical"
+}

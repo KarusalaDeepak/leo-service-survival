@@ -1,0 +1,8 @@
+................................................                         [100%]
+=============================== warnings summary ===============================
+review_20261221/tests/test_supplement_release.py::test_standalone_plot
+  /Users/dkarusal/anaconda3/lib/python3.11/site-packages/fontTools/misc/py23.py:11: DeprecationWarning: The py23 module has been deprecated and will be removed in a future release. Please update your code.
+    warnings.warn(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+48 passed, 1 warning in 14.08s
