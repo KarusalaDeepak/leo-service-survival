@@ -37,3 +37,21 @@ def test_s16_snapshot_cohort():
     assert 821 in data.select_dtypes(include='number').to_numpy()
     times=pd.read_csv(root/'online_scoring_scalability.csv')
     np.testing.assert_allclose(times.median_scoring_ms,[30.015041,34.704,76.64424996,270.959042],atol=.001)
+
+def test_comparison_preserves_measured_durations(tmp_path, monkeypatch):
+    import sys
+    import pytest
+    sys.path.insert(0,str(ROOT/'scripts'))
+    import verify_supplement_closure as verifier
+    monkeypatch.setattr(verifier,'REPO',tmp_path)
+    expected=tmp_path/'expected.csv'
+    actual=tmp_path/'actual.csv'
+    pd.DataFrame([dict(source_file='original.csv',sha256='same-hash',
+                       median_burst_duration_seconds=15,runtime_seconds=1)]).to_csv(expected,index=False)
+    pd.DataFrame([dict(source_file='alternate.csv',sha256='same-hash',
+                       median_burst_duration_seconds=15,runtime_seconds=9)]).to_csv(actual,index=False)
+    assert verifier.compare(actual,expected)['status']=='MATCH'
+    changed=pd.read_csv(actual)
+    changed['median_burst_duration_seconds']=16
+    changed.to_csv(actual,index=False)
+    with pytest.raises(AssertionError): verifier.compare(actual,expected)

@@ -20,10 +20,16 @@ def prepare(root, legacy=False):
 def compare(actual, expected):
     import pandas as pd
     a,b=pd.read_csv(actual),pd.read_csv(expected)
+    normalized=[]
+    if {'source_file','sha256'}.issubset(b.columns):
+        # Provider filename spellings may vary; the exact input bytes may not.
+        a['source_file']=a['sha256']
+        b['source_file']=b['sha256']
+        normalized=['source_file (identified by exact sha256)']
     omit=[c for c in b if c in {'runtime_seconds','elapsed_seconds','wall_seconds','fit_seconds','predict_seconds'}]
     cols=[c for c in b if c not in omit]
     pd.testing.assert_frame_equal(a[cols],b[cols],check_dtype=False,atol=1e-9,rtol=1e-9)
-    return {'file':str(expected.relative_to(REPO)), 'rows':len(b),'excluded_host_timing_columns':omit,'status':'MATCH'}
+    return {'file':str(expected.relative_to(REPO)), 'rows':len(b),'excluded_host_timing_columns':omit,'normalized_location_fields':normalized,'status':'MATCH'}
 
 def main():
     p=argparse.ArgumentParser(description=__doc__)

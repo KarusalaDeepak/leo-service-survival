@@ -1,0 +1,233 @@
+{
+  "status": "PASSED",
+  "execution_commit": "36a98099a9aa36ee3a7edd5b3f1b4ea72ad77ebd",
+  "experimental_sources_unchanged_after_execution": true,
+  "verifier_only_modified_paths": [
+    "review_20261221/scripts/verify_supplement_closure.py",
+    "review_20261221/tests/test_supplement_release.py"
+  ],
+  "unit_tests_passed": 13,
+  "unit_test_nonfailure_warning": "Installed fontTools py23 deprecation during Matplotlib import",
+  "strict_recomparison_count": 30,
+  "comparisons": [
+    {
+      "file": "review_20261221/results/episode_eust_bootstrap_20261216_v1/episode_bootstrap.csv",
+      "rows": 4,
+      "excluded_host_timing_columns": [],
+      "normalized_location_fields": [],
+      "status": "MATCH"
+    },
+    {
+      "file": "review_20261221/results/e1/short_horizon_bootstrap.csv",
+      "rows": 6,
+      "excluded_host_timing_columns": [],
+      "normalized_location_fields": [],
+      "status": "MATCH"
+    },
+    {
+      "file": "review_20261221/results/space_measured_bridge_20261216_v2/same_site_geometry/measured_site_forecasts_420s.csv",
+      "rows": 4,
+      "excluded_host_timing_columns": [],
+      "normalized_location_fields": [],
+      "status": "MATCH"
+    },
+    {
+      "file": "review_20261221/results/space_measured_bridge_20261216_v2/same_site_geometry/site_summary.csv",
+      "rows": 5,
+      "excluded_host_timing_columns": [],
+      "normalized_location_fields": [],
+      "status": "MATCH"
+    },
+    {
+      "file": "review_20261221/results/queue_scale_20261214/runs.csv",
+      "rows": 75,
+      "excluded_host_timing_columns": [
+        "runtime_seconds"
+      ],
+      "normalized_location_fields": [],
+      "status": "MATCH"
+    },
+    {
+      "file": "review_20261221/results/learned_hazard_weights_20261214/evaluation_metrics.csv",
+      "rows": 4,
+      "excluded_host_timing_columns": [],
+      "normalized_location_fields": [],
+      "status": "MATCH"
+    },
+    {
+      "file": "review_20261221/results/learned_hazard_weights_20261214/horizon_metrics.csv",
+      "rows": 48,
+      "excluded_host_timing_columns": [],
+      "normalized_location_fields": [],
+      "status": "MATCH"
+    },
+    {
+      "file": "review_20261221/results/learned_hazard_weights_20261214/learned_coefficients.csv",
+      "rows": 40,
+      "excluded_host_timing_columns": [],
+      "normalized_location_fields": [],
+      "status": "MATCH"
+    },
+    {
+      "file": "review_20261221/results/learned_hazard_weights_20261214/training_only_selection.csv",
+      "rows": 5,
+      "excluded_host_timing_columns": [],
+      "normalized_location_fields": [],
+      "status": "MATCH"
+    },
+    {
+      "file": "review_20261221/results/learned_hazard_weights_20261214/training_preprocessing.csv",
+      "rows": 16,
+      "excluded_host_timing_columns": [],
+      "normalized_location_fields": [],
+      "status": "MATCH"
+    },
+    {
+      "file": "review_20261221/results/learned_weight_review_20261214/coefficient_replicates.csv",
+      "rows": 4640,
+      "excluded_host_timing_columns": [],
+      "normalized_location_fields": [],
+      "status": "MATCH"
+    },
+    {
+      "file": "review_20261221/results/learned_weight_review_20261214/coefficient_stability.csv",
+      "rows": 80,
+      "excluded_host_timing_columns": [],
+      "normalized_location_fields": [],
+      "status": "MATCH"
+    },
+    {
+      "file": "review_20261221/results/learned_weight_review_20261214/expanded_training_selection.csv",
+      "rows": 9,
+      "excluded_host_timing_columns": [],
+      "normalized_location_fields": [],
+      "status": "MATCH"
+    },
+    {
+      "file": "review_20261221/results/reduced_diagonal_qos_refits_20261216_v1/RTT50_loss0p1/calibration_support.csv",
+      "rows": 12,
+      "excluded_host_timing_columns": [],
+      "normalized_location_fields": [],
+      "status": "MATCH"
+    },
+    {
+      "file": "review_20261221/results/reduced_diagonal_qos_refits_20261216_v1/RTT50_loss0p1/development_selection.csv",
+      "rows": 12,
+      "excluded_host_timing_columns": [],
+      "normalized_location_fields": [],
+      "status": "MATCH"
+    },
+    {
+      "file": "review_20261221/results/reduced_diagonal_qos_refits_20261216_v1/RTT50_loss0p1/support.csv",
+      "rows": 36,
+      "excluded_host_timing_columns": [],
+      "normalized_location_fields": [],
+      "status": "MATCH"
+    },
+    {
+      "file": "review_20261221/results/reduced_diagonal_qos_refits_20261216_v1/RTT65_loss0p5/calibration_support.csv",
+      "rows": 12,
+      "excluded_host_timing_columns": [],
+      "normalized_location_fields": [],
+      "status": "MATCH"
+    },
+    {
+      "file": "review_20261221/results/reduced_diagonal_qos_refits_20261216_v1/RTT65_loss0p5/development_selection.csv",
+      "rows": 12,
+      "excluded_host_timing_columns": [],
+      "normalized_location_fields": [],
+      "status": "MATCH"
+    },
+    {
+      "file": "review_20261221/results/reduced_diagonal_qos_refits_20261216_v1/RTT65_loss0p5/support.csv",
+      "rows": 36,
+      "excluded_host_timing_columns": [],
+      "normalized_location_fields": [],
+      "status": "MATCH"
+    },
+    {
+      "file": "review_20261221/results/reduced_diagonal_qos_refits_20261216_v1/RTT80_loss1/calibration_support.csv",
+      "rows": 12,
+      "excluded_host_timing_columns": [],
+      "normalized_location_fields": [],
+      "status": "MATCH"
+    },
+    {
+      "file": "review_20261221/results/reduced_diagonal_qos_refits_20261216_v1/RTT80_loss1/development_selection.csv",
+      "rows": 12,
+      "excluded_host_timing_columns": [],
+      "normalized_location_fields": [],
+      "status": "MATCH"
+    },
+    {
+      "file": "review_20261221/results/reduced_diagonal_qos_refits_20261216_v1/RTT80_loss1/support.csv",
+      "rows": 36,
+      "excluded_host_timing_columns": [],
+      "normalized_location_fields": [],
+      "status": "MATCH"
+    },
+    {
+      "file": "review_20261221/results/reduced_diagonal_qos_refits_20261216_v1/refit_summary.csv",
+      "rows": 3,
+      "excluded_host_timing_columns": [
+        "runtime_seconds"
+      ],
+      "normalized_location_fields": [],
+      "status": "MATCH"
+    },
+    {
+      "file": "review_20261221/results/reduced_diagonal_qos_refits_20261216_v1/source_cadence.csv",
+      "rows": 2,
+      "excluded_host_timing_columns": [],
+      "normalized_location_fields": [
+        "source_file (identified by exact sha256)"
+      ],
+      "status": "MATCH"
+    },
+    {
+      "file": "review_20261221/results/terminal_holdout_20261214/development_selection.csv",
+      "rows": 24,
+      "excluded_host_timing_columns": [],
+      "normalized_location_fields": [],
+      "status": "MATCH"
+    },
+    {
+      "file": "review_20261221/results/terminal_holdout_20261214/metrics.csv",
+      "rows": 6,
+      "excluded_host_timing_columns": [],
+      "normalized_location_fields": [],
+      "status": "MATCH"
+    },
+    {
+      "file": "review_20261221/results/l2d2_context/elevation_bin_summary.csv",
+      "rows": 18,
+      "excluded_host_timing_columns": [],
+      "normalized_location_fields": [],
+      "status": "MATCH"
+    },
+    {
+      "file": "review_20261221/results/space_hazard_joint_sensitivity_20261214/joint_coefficient_grid.csv",
+      "rows": 27,
+      "excluded_host_timing_columns": [],
+      "normalized_location_fields": [],
+      "status": "MATCH"
+    },
+    {
+      "file": "review_20261221/results/space_hazard_joint_sensitivity_20261214/marginal_factor_effects.csv",
+      "rows": 9,
+      "excluded_host_timing_columns": [],
+      "normalized_location_fields": [],
+      "status": "MATCH"
+    },
+    {
+      "file": "review_20261221/results/space_hazard_joint_sensitivity_20261214/one_at_a_time.csv",
+      "rows": 9,
+      "excluded_host_timing_columns": [],
+      "normalized_location_fields": [],
+      "status": "MATCH"
+    }
+  ],
+  "r59_scientific_tables_byte_identical": 7,
+  "verifier_sha256": "ad92be7ef3d7a14f028edfaa01ff06edc2a459892dd1bcefb824716eb1e500a1",
+  "test_sha256": "8a507daac02e895d52995a6a450196850777f08d4ba291514c803748be20fc1f"
+}
