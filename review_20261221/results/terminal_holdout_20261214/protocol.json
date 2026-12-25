@@ -1,0 +1,145 @@
+{
+  "status": "EXPLORATORY_WITHIN_DATASET_TERMINAL_HOLDOUT",
+  "date": "2026-12-14",
+  "horizon_bins": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "endpoint": "same frozen two-bin, 5-minute WetLinks service-violation endpoint",
+  "censoring": "censor-aware IPCW metric evaluation on held-out terminal rows",
+  "folds": {
+    "uos-rz": {
+      "source_site": "utwente",
+      "held_out_site": "uos-rz",
+      "source_train_blocks": [
+        "2023-W41",
+        "2023-W42",
+        "2023-W43",
+        "2023-W44",
+        "2023-W45",
+        "2023-W46",
+        "2023-W47",
+        "2023-W48",
+        "2023-W49",
+        "2023-W50",
+        "2023-W51",
+        "2023-W52",
+        "2024-W01"
+      ],
+      "source_calibration_blocks": [
+        "2024-W03",
+        "2024-W04",
+        "2024-W05"
+      ],
+      "inner_selection": {
+        "fit_blocks": [
+          "2023-W41",
+          "2023-W42",
+          "2023-W43",
+          "2023-W44",
+          "2023-W45",
+          "2023-W46",
+          "2023-W47"
+        ],
+        "embargo_1": "2023-W48",
+        "calibration_blocks": [
+          "2023-W49",
+          "2023-W50"
+        ],
+        "embargo_2": "2023-W51",
+        "validation_blocks": [
+          "2023-W52",
+          "2024-W01"
+        ]
+      },
+      "held_out_episodes": 2368,
+      "held_out_events": 171,
+      "held_out_event_fraction": 0.07221283783783784,
+      "held_out_period": [
+        "2023-09-14 15:10:00+00:00",
+        "2024-03-12 00:10:00+00:00"
+      ],
+      "held_out_target_not_used_for_fit_calibration_or_focal_hyperparameter_selection": true,
+      "site_calendar_may_overlap_source_calendar": true
+    },
+    "utwente": {
+      "source_site": "uos-rz",
+      "held_out_site": "utwente",
+      "source_train_blocks": [
+        "2023-W37",
+        "2023-W38",
+        "2023-W39",
+        "2023-W40",
+        "2023-W41",
+        "2023-W42",
+        "2023-W43",
+        "2023-W44",
+        "2023-W45",
+        "2023-W46",
+        "2023-W47",
+        "2023-W48",
+        "2023-W49",
+        "2023-W51",
+        "2023-W52"
+      ],
+      "source_calibration_blocks": [
+        "2024-W02",
+        "2024-W03",
+        "2024-W04",
+        "2024-W05"
+      ],
+      "inner_selection": {
+        "fit_blocks": [
+          "2023-W37",
+          "2023-W38",
+          "2023-W39",
+          "2023-W40",
+          "2023-W41",
+          "2023-W42",
+          "2023-W43",
+          "2023-W44",
+          "2023-W45"
+        ],
+        "embargo_1": "2023-W46",
+        "calibration_blocks": [
+          "2023-W47",
+          "2023-W48"
+        ],
+        "embargo_2": "2023-W49",
+        "validation_blocks": [
+          "2023-W51",
+          "2023-W52"
+        ]
+      },
+      "held_out_episodes": 4497,
+      "held_out_events": 196,
+      "held_out_event_fraction": 0.04358461196353124,
+      "held_out_period": [
+        "2023-10-12 15:40:00+00:00",
+        "2024-03-08 23:00:00+00:00"
+      ],
+      "held_out_target_not_used_for_fit_calibration_or_focal_hyperparameter_selection": true,
+      "site_calendar_may_overlap_source_calendar": true
+    }
+  },
+  "n_total_episodes": 6865,
+  "caveats": [
+    "only two terminals from one WetLinks acquisition source",
+    "not independent operator, provider, climate campaign, spacecraft RF, or mission outcome validation",
+    "post-hoc terminal-transfer analysis; descriptive metrics without independent-campaign confidence intervals",
+    "source and target calendars can overlap, so this tests terminal transfer rather than prospective time transfer"
+  ],
+  "input_sha256": "a9bcdf7c1d54f91332b884b1b58aa24b0f746bb9b54d65709d59bb8006fbe816",
+  "input_sha256_2": "80528a056c5947e31f1922d5ef9e259d1b8d99a983e355a561868d1060b4a321",
+  "driver_sha256": "df5e8eb5036c1ea90b6b682fc75bc444ef0bdf12b53d44a9c524d0a7b0edc3c8"
+}

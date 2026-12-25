@@ -1,0 +1,5 @@
+site,metric,n_episodes,n_days,mean,lo95,hi95,interpretation
+uos-rz,eust_420_s,122,14,417.5117098931532,417.4970592622641,417.5263769833353,conditional as-recorded-day bootstrap; service data Feb-Mar 2024
+uos-rz,utility_420_s,122,14,416.0277073566641,416.00437294056866,416.0510681432748,conditional as-recorded-day bootstrap; service data Feb-Mar 2024
+utwente,eust_420_s,261,12,417.50013528891066,417.49360823888236,417.5062946835587,conditional as-recorded-day bootstrap; service data Feb-Mar 2024
+utwente,utility_420_s,261,12,416.00927492680034,415.99887775986025,416.0190833124154,conditional as-recorded-day bootstrap; service data Feb-Mar 2024

@@ -1,0 +1,16 @@
+{
+  "original_episodes": 821,
+  "aligned_episode_ids": true,
+  "aligned_site_calendar": true,
+  "aligned_truncated_duration_event": true,
+  "feature_coverage_columns": 16,
+  "identical_builder_to_R50": true,
+  "old_serialized_feature_matrix_available": false,
+  "timezone": "naivesourcetimestamps;builderutcconversionnotindependentlyverified;asrecordeddaygroups",
+  "source_member_sha256": {
+    "analysis_data_Enschede.csv": "a9bcdf7c1d54f91332b884b1b58aa24b0f746bb9b54d65709d59bb8006fbe816",
+    "analysis_data_Osnabrueck.csv": "80528a056c5947e31f1922d5ef9e259d1b8d99a983e355a561868d1060b4a321"
+  },
+  "archive_sha256": "71bce8bf5f0b3d68a89d25e6011efce6f62928fae48e65b22d1a9c9a1b4080be",
+  "feature_matrix_sha256": "557050d040578b73cec9b82be6328011b85e97b9da95a5e05761e34b397ea1f1"
+}

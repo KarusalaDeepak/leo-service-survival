@@ -1,0 +1,18 @@
+{
+  "claim_boundary": "Conditional episode-level uncertainty on this observed cohort; not campaign-to-campaign or deployment uncertainty.",
+  "date": "2026-12-16",
+  "draws": 20000,
+  "horizon_seconds": 420,
+  "measures": [
+    "eust_s",
+    "utility_s",
+    "overestimation",
+    "drop_probability"
+  ],
+  "resampling_unit": "one unique WetLinks episode; episode-level resampling ignores within-day dependence and is supplementary to the as-recorded-day cluster interval",
+  "seed": 20261216,
+  "source": "results/space_measured_bridge_20261216_v2/e5_episode_eust_at_420s.csv",
+  "source_rows": 383,
+  "status": "EPISODE_RESAMPLING_SENSITIVITY_FROZEN_BEFORE_EXECUTION",
+  "unique_episodes": 383
+}

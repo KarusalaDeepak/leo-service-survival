@@ -1,0 +1,133 @@
+{
+  "selected_C": 1e-06,
+  "stability_C": 0.01,
+  "boundary": true,
+  "training_weeks": 16,
+  "training_episodes": 4452,
+  "inner_fit_weeks": [
+    "2023-W37",
+    "2023-W38",
+    "2023-W39",
+    "2023-W40",
+    "2023-W41",
+    "2023-W42",
+    "2023-W43",
+    "2023-W44",
+    "2023-W45",
+    "2023-W46",
+    "2023-W47"
+  ],
+  "inner_validation_weeks": [
+    "2023-W49",
+    "2023-W50",
+    "2023-W51",
+    "2023-W52"
+  ],
+  "selection": [
+    {
+      "C": 1e-06,
+      "integrated_brier": 0.04199086308545127,
+      "mean_calibration_error": 0.025957374670222615,
+      "binary_cross_entropy": 0.18689533551200468,
+      "restricted_mean_time_mae_bins": 0.600223859740743,
+      "c_index": 0.45234985050364307,
+      "n_test_episodes": 1437,
+      "event_fraction": 0.032011134307585246
+    },
+    {
+      "C": 1e-05,
+      "integrated_brier": 0.04199101590964722,
+      "mean_calibration_error": 0.02595745828392502,
+      "binary_cross_entropy": 0.18689857564383397,
+      "restricted_mean_time_mae_bins": 0.6002203482936809,
+      "c_index": 0.45234985050364307,
+      "n_test_episodes": 1437,
+      "event_fraction": 0.032011134307585246
+    },
+    {
+      "C": 0.0001,
+      "integrated_brier": 0.0419925408658377,
+      "mean_calibration_error": 0.025958043282257415,
+      "binary_cross_entropy": 0.18693149688122168,
+      "restricted_mean_time_mae_bins": 0.6001883258572609,
+      "c_index": 0.4523788789224651,
+      "n_test_episodes": 1437,
+      "event_fraction": 0.032011134307585246
+    },
+    {
+      "C": 0.001,
+      "integrated_brier": 0.042011031992206016,
+      "mean_calibration_error": 0.025998564479180652,
+      "binary_cross_entropy": 0.18738581507491237,
+      "restricted_mean_time_mae_bins": 0.5996371275103687,
+      "c_index": 0.44843101396266943,
+      "n_test_episodes": 1437,
+      "event_fraction": 0.032011134307585246
+    },
+    {
+      "C": 0.01,
+      "integrated_brier": 0.04221066485565672,
+      "mean_calibration_error": 0.026952456992248974,
+      "binary_cross_entropy": 0.1936864553134502,
+      "restricted_mean_time_mae_bins": 0.590987223904678,
+      "c_index": 0.43353943510696974,
+      "n_test_episodes": 1437,
+      "event_fraction": 0.032011134307585246
+    },
+    {
+      "C": 0.1,
+      "integrated_brier": 0.04255219559766387,
+      "mean_calibration_error": 0.029685404232166545,
+      "binary_cross_entropy": 0.20739509579637574,
+      "restricted_mean_time_mae_bins": 0.5743869992772138,
+      "c_index": 0.4415222502830271,
+      "n_test_episodes": 1437,
+      "event_fraction": 0.032011134307585246
+    },
+    {
+      "C": 1.0,
+      "integrated_brier": 0.04264081582778224,
+      "mean_calibration_error": 0.030649462502327963,
+      "binary_cross_entropy": 0.21142137645330275,
+      "restricted_mean_time_mae_bins": 0.5718010581712073,
+      "c_index": 0.4540044703764986,
+      "n_test_episodes": 1437,
+      "event_fraction": 0.032011134307585246
+    },
+    {
+      "C": 10.0,
+      "integrated_brier": 0.042640081934965914,
+      "mean_calibration_error": 0.03041932008012729,
+      "binary_cross_entropy": 0.21278730203882615,
+      "restricted_mean_time_mae_bins": 0.575141098494522,
+      "c_index": 0.45252402101657524,
+      "n_test_episodes": 1437,
+      "event_fraction": 0.032011134307585246
+    },
+    {
+      "C": 100.0,
+      "integrated_brier": 0.04262818671118524,
+      "mean_calibration_error": 0.03050464795779996,
+      "binary_cross_entropy": 0.21287458544197396,
+      "restricted_mean_time_mae_bins": 0.5776819881360531,
+      "c_index": 0.45203053789660075,
+      "n_test_episodes": 1437,
+      "event_fraction": 0.032011134307585246
+    }
+  ],
+  "stability": {
+    "leave_week_out": {
+      "slopes": 38,
+      "sign_changes": 11,
+      "ranges_cross_zero": 6
+    },
+    "week_bootstrap": {
+      "slopes": 38,
+      "sign_changes": 34,
+      "ranges_cross_zero": 33
+    }
+  },
+  "missing_category_replicates": 0,
+  "no_evaluation_scored": true,
+  "primary_forecasts_unchanged": true
+}

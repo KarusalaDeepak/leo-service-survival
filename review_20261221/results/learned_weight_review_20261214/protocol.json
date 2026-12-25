@@ -1,0 +1,30 @@
+{
+  "status": "post-review exploratory training-only diagnostic",
+  "C_grid": [
+    1e-06,
+    1e-05,
+    0.0001,
+    0.001,
+    0.01,
+    0.1,
+    1.0,
+    10.0,
+    100.0
+  ],
+  "selection": "original inner chronological training validation; one-week embargo",
+  "bootstrap_replicates": 100,
+  "seed": 20261214,
+  "resampling": "whole calendar training weeks with replacement; preprocessing refitted; original published C=0.01 fixed",
+  "stability": "leave-one-training-week-out and calendar-week bootstrap; common full-training coordinate system",
+  "intervals": "2.5/97.5 percentile descriptive stability ranges, not confidence bounds",
+  "heldout_scoring": false,
+  "primary_results_changed": false,
+  "source_sha256": {
+    "scripts/audit_learned_weight_stability.py": "b18ae0593e3d89319d558c776c8e61d33a9aabc09892f1071e290d86c48c9b10",
+    "src/leo_service_survival/learned_hazard_weights.py": "9ba15a494a629462106eddb7bab50e83369b3412556846f754bc0d127dd77919"
+  },
+  "input_sha256": {
+    "analysis_data_Enschede.csv": "a9bcdf7c1d54f91332b884b1b58aa24b0f746bb9b54d65709d59bb8006fbe816",
+    "analysis_data_Osnabr++ck.csv": "80528a056c5947e31f1922d5ef9e259d1b8d99a983e355a561868d1060b4a321"
+  }
+}

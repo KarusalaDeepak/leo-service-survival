@@ -1,0 +1,9 @@
+{
+  "claim_boundary": "Conditional episode-level uncertainty on this observed cohort; not campaign-to-campaign or deployment uncertainty.",
+  "draws": 20000,
+  "episodes": 383,
+  "output_sha256": "98f0e12d895c53c467d6be5e0804e33e4e600705196dd31029f34f6c89d94830",
+  "protocol_sha256": "58f51c181aecb34cf6833cc0f0ee58f79b9bad9a3d4b417a5f75c3b4698021e6",
+  "source_sha256": "f56e4760cd443f440b11464a7437cf433034b75eae6f15d7c0ed84e23af44874",
+  "status": "EXECUTED_EPISODE_LEVEL_SENSITIVITY"
+}

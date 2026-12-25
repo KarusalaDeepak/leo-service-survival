@@ -1,0 +1,28 @@
+{
+  "status": "retrospective_measured_service_weight_fit",
+  "endpoint": "existing frozen WetLinks RTT/loss endpoint; 12 five-minute horizons",
+  "model": "multinomial logistic discrete hazard, no class balancing or hazard clipping",
+  "C_grid": [
+    0.01,
+    0.1,
+    1.0,
+    10.0,
+    100.0
+  ],
+  "selection": "last four calendar weeks within original training partition; preceding week embargoed",
+  "selected_objective": "mean IPCW Brier across 12 horizons; ties prefer smaller C",
+  "final_fit": "all original training episodes; original calibration and test excluded",
+  "boundary": "QoS event weights; no physical geometry/beam/rain coefficient identification",
+  "final_evaluation": "previously inspected original later cohort; no new untouched campaign",
+  "source_sha256": {
+    "scripts/run_learned_hazard_weights.py": "07703b51cdd0149ad7d5b23c7493a988f1afba97765e20edf1e8a339f87507cc",
+    "src/leo_service_survival/learned_hazard_weights.py": "9ba15a494a629462106eddb7bab50e83369b3412556846f754bc0d127dd77919",
+    "support/frozen_r61/src/leo_service_survival/data.py": "50da8b3b5fce2ee906480a63ab92cb5ad4836dc1d186e6d59582f679b3dcd2af",
+    "support/frozen_r61/src/leo_service_survival/metrics.py": "082f32d74926370eb39a0ef4c0fac5aa702b3aadc87bba2887b0e6338afd516b",
+    "support/frozen_r61/scripts/run_all.py": "8d52c094d4eae0219ac6fc6292e9a24e047a1d77298bc955fc6974dacf150614"
+  },
+  "input_sha256": {
+    "analysis_data_Enschede.csv": "a9bcdf7c1d54f91332b884b1b58aa24b0f746bb9b54d65709d59bb8006fbe816",
+    "analysis_data_Osnabr++ck.csv": "80528a056c5947e31f1922d5ef9e259d1b8d99a983e355a561868d1060b4a321"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "status": "EXECUTED_GEOMETRY_ONLY_SAME_SITE_COMPARISON",
+  "date": "2026-12-16",
+  "sites": {
+    "utwente": [
+      52.2215,
+      6.8937
+    ],
+    "uos-rz": [
+      52.2797,
+      8.0472
+    ],
+    "fairbanks": [
+      64.8378,
+      -147.7164
+    ],
+    "hyderabad": [
+      17.385,
+      78.4867
+    ],
+    "canberra": [
+      -35.2809,
+      149.13
+    ]
+  },
+  "period_days": 3,
+  "step_seconds": 10.0,
+  "elevation_mask_deg": 10.0,
+  "filters": "contact duration >=180 s and mean elevation >=30 deg; no RF signal or physical cause is simulated",
+  "measured_service_period": "2024-02-26 through 2024-03-12; WetLinks predictions retained separately",
+  "boundary": "site coordinates are aligned approximately, but orbital geometry and measured service are two years apart and are not pass-matched",
+  "source_sha256": "a77ded0c816e7037b500652552fb74ad2b5138050b53305ab258b8bccd635198"
+}

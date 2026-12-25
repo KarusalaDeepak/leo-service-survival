@@ -1,0 +1,16 @@
+n_requests,arm,process_peak_rss_mib
+25,link_edf,180.90625
+25,rolling_nominal,180.328125
+25,rolling_isotonic,180.9375
+50,link_edf,179.765625
+50,rolling_nominal,180.609375
+50,rolling_isotonic,171.21875
+100,link_edf,179.546875
+100,rolling_nominal,179.84375
+100,rolling_isotonic,181.5625
+200,link_edf,181.46875
+200,rolling_nominal,182.28125
+200,rolling_isotonic,182.125
+400,link_edf,181.0625
+400,rolling_nominal,184.609375
+400,rolling_isotonic,181.703125

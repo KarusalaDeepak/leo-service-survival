@@ -1,0 +1,153 @@
+{
+  "outer": [
+    {
+      "role": "fit",
+      "rows_before_resolution_purge": 6208,
+      "rows_after_resolution_purge": 6208,
+      "resolution_purge_rows": 0,
+      "next_role_start": "2024-01-08T00:05:00+00:00",
+      "blocks": [
+        "2023-W37",
+        "2023-W38",
+        "2023-W39",
+        "2023-W40",
+        "2023-W41",
+        "2023-W42",
+        "2023-W43",
+        "2023-W44",
+        "2023-W45",
+        "2023-W46",
+        "2023-W47",
+        "2023-W48",
+        "2023-W49",
+        "2023-W50",
+        "2023-W51",
+        "2023-W52"
+      ],
+      "block_embargo": {
+        "reason": "calendar_block_embargo",
+        "excluded_blocks": [
+          "2024-W01",
+          "2024-W06"
+        ],
+        "excluded_episode_count": 1003,
+        "endpoint_censoring": false
+      }
+    },
+    {
+      "role": "calibration",
+      "rows_before_resolution_purge": 1283,
+      "rows_after_resolution_purge": 1283,
+      "resolution_purge_rows": 0,
+      "next_role_start": "2024-02-12T00:25:00+00:00",
+      "blocks": [
+        "2024-W02",
+        "2024-W03",
+        "2024-W04",
+        "2024-W05"
+      ],
+      "block_embargo": {
+        "reason": "calendar_block_embargo",
+        "excluded_blocks": [
+          "2024-W01",
+          "2024-W06"
+        ],
+        "excluded_episode_count": 1003,
+        "endpoint_censoring": false
+      }
+    },
+    {
+      "role": "test",
+      "rows_before_resolution_purge": 1283,
+      "rows_after_resolution_purge": 1283,
+      "resolution_purge_rows": 0,
+      "next_role_start": null,
+      "blocks": [
+        "2024-W07",
+        "2024-W08",
+        "2024-W09",
+        "2024-W10",
+        "2024-W11"
+      ],
+      "block_embargo": {
+        "reason": "calendar_block_embargo",
+        "excluded_blocks": [
+          "2024-W01",
+          "2024-W06"
+        ],
+        "excluded_episode_count": 1003,
+        "endpoint_censoring": false
+      }
+    }
+  ],
+  "inner_development": [
+    {
+      "role": "fit",
+      "rows_before_resolution_purge": 3099,
+      "rows_after_resolution_purge": 3099,
+      "resolution_purge_rows": 0,
+      "next_role_start": "2023-11-20T00:15:00+00:00",
+      "blocks": [
+        "2023-W37",
+        "2023-W38",
+        "2023-W39",
+        "2023-W40",
+        "2023-W41",
+        "2023-W42",
+        "2023-W43",
+        "2023-W44",
+        "2023-W45"
+      ],
+      "block_embargo": {
+        "reason": "calendar_block_embargo",
+        "excluded_blocks": [
+          "2023-W46",
+          "2023-W49"
+        ],
+        "excluded_episode_count": 902,
+        "endpoint_censoring": false
+      }
+    },
+    {
+      "role": "calibration",
+      "rows_before_resolution_purge": 914,
+      "rows_after_resolution_purge": 914,
+      "resolution_purge_rows": 0,
+      "next_role_start": "2023-12-11T00:30:00+00:00",
+      "blocks": [
+        "2023-W47",
+        "2023-W48"
+      ],
+      "block_embargo": {
+        "reason": "calendar_block_embargo",
+        "excluded_blocks": [
+          "2023-W46",
+          "2023-W49"
+        ],
+        "excluded_episode_count": 902,
+        "endpoint_censoring": false
+      }
+    },
+    {
+      "role": "test",
+      "rows_before_resolution_purge": 1293,
+      "rows_after_resolution_purge": 1293,
+      "resolution_purge_rows": 0,
+      "next_role_start": null,
+      "blocks": [
+        "2023-W50",
+        "2023-W51",
+        "2023-W52"
+      ],
+      "block_embargo": {
+        "reason": "calendar_block_embargo",
+        "excluded_blocks": [
+          "2023-W46",
+          "2023-W49"
+        ],
+        "excluded_episode_count": 902,
+        "endpoint_censoring": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "calibrated": {
+    "integrated_brier": 0.07758143015508583,
+    "mean_calibration_error": 0.053271328740307246,
+    "binary_cross_entropy": 0.3122040996903942,
+    "restricted_mean_time_mae_bins": 1.0671219489733734,
+    "c_index": 0.47630771985585424,
+    "n_test_episodes": 821,
+    "event_fraction": 0.10109622411693057
+  },
+  "uncalibrated": {
+    "integrated_brier": 0.08191506125088811,
+    "mean_calibration_error": 0.07892155108176467,
+    "binary_cross_entropy": 0.5144606793356705,
+    "restricted_mean_time_mae_bins": 0.8793693047528314,
+    "c_index": 0.47630771985585424,
+    "n_test_episodes": 821,
+    "event_fraction": 0.10109622411693057
+  },
+  "kaplan_meier": {
+    "integrated_brier": 0.07798276421489338,
+    "mean_calibration_error": 0.05608008873197329,
+    "binary_cross_entropy": 0.3141690068724102,
+    "restricted_mean_time_mae_bins": 1.038516563933404,
+    "c_index": 0.5,
+    "n_test_episodes": 821,
+    "event_fraction": 0.10109622411693057
+  }
+}

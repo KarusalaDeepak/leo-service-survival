@@ -1,0 +1,47 @@
+{
+  "status": "POST_REVIEW_CONTROLLED_SIMULATOR_BENCHMARK",
+  "date": "2026-12-14",
+  "sizes": [
+    25,
+    50,
+    100,
+    200,
+    400
+  ],
+  "arms": [
+    "link_edf",
+    "rolling_nominal",
+    "rolling_isotonic"
+  ],
+  "repeats": [
+    9201,
+    9202,
+    9203,
+    9204,
+    9205
+  ],
+  "geometry": "Frozen 2026-11-05 generated orbital contacts; anchor 20 satellites, 4 stations, 10-degree mask.",
+  "offered_load": "Per-satellite total nominal offered volume is held approximately fixed as request count increases; individual request volumes shrink with N. This isolates queue bookkeeping/planning size, not increasing total traffic load.",
+  "service": "Same frozen 208-episode measured Internet-service prediction pool, deterministically assigned to contacts; not EO RF observations.",
+  "memory": "Process high-water RSS from resource.getrusage, including interpreter and imported libraries; reported as host-specific process memory, not controller-only allocation.",
+  "inference": "Five paired workload/episode-assignment seeds per size and arm; descriptive medians/ranges, not independent mission confidence intervals.",
+  "host": "macOS-26.7.2-arm64-arm-64bit",
+  "python": "3.11.5",
+  "inputs": {
+    "contacts_sha256": "eecd83f61e2e72e9755484887e4a44b687a075a0d543bd6ca19e2c1d1575d48c",
+    "source_sha256": {
+      "scripts/run_request_scale_benchmark.py": "6a8eca2951f468b7da58c3739f96c38f074e26739e47fc432886e50bfdc59a92",
+      "scripts/run_review_geometry.py": "7504562e70d887b31132a8fbda3483e3e9e63bb6dfdd68f3f2ea0e38288902e2",
+      "scripts/review_scheduler.py": "47aa7743a77571789f144fb642bd81d80d753c88c0ed63bb690ef0ba84a60b88",
+      "scripts/review_rolling_planner.py": "14e3c441f68761546e6434cbd4b94f8ef8bc542cad7c9815f1b0772b475d098b",
+      "scripts/review_common.py": "2b508ac524c1b4745f31d7cc18a9aa71b94ea991aded35749fe324ec7794406c",
+      "support/frozen_r61/results/r59_calibration/validated/evaluation_predictions.csv.gz": "f141055c546dc908294e0e476f71444cdb5447516058a085c8c3d14b08e717f7"
+    }
+  },
+  "caveats": [
+    "controlled simulation, not operational validation",
+    "single host and one orbital contact set",
+    "per-request task sizes vary with N",
+    "no onboard deadline guarantee"
+  ]
+}

@@ -13,8 +13,6 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
-import shutil
-import subprocess
 import sys
 from pathlib import Path
 
@@ -51,6 +49,25 @@ def sha256(path: Path) -> str:
         for block in iter(lambda: stream.read(1024 * 1024), b""):
             digest.update(block)
     return digest.hexdigest()
+
+
+def plot_elevation(summary: pd.DataFrame, destination: Path) -> None:
+    """Render directly from this run's table, without manuscript dependencies."""
+    import matplotlib
+    matplotlib.use('Agg')
+    import matplotlib.pyplot as plt
+    fig, axes = plt.subplots(1, 2, figsize=(8, 3.2), constrained_layout=True)
+    for ax, target, label in zip(axes, TARGETS, ['Receiver $E_b/N_0$ (dB)', 'Signal level (dBm)']):
+        part = summary.loc[summary.target.eq(target)]
+        x = (part.elevation_low_deg + part.elevation_high_deg) / 2
+        y = part.mean_link_pass_average
+        ax.plot(x, y, 'o-', markersize=4)
+        ax.fill_between(x, part.link_cluster_bootstrap_95_low,
+                        part.link_cluster_bootstrap_95_high, alpha=.2)
+        ax.set(xlabel='Elevation (degrees)', ylabel=label, xlim=(0, 90))
+        ax.grid(alpha=.2)
+    fig.savefig(destination)
+    plt.close(fig)
 
 
 def main() -> None:
@@ -134,7 +151,7 @@ def main() -> None:
         "alignment": "nearest antenna-position sample within 1 second of receiver telemetry timestamp",
         "elevation_bins_deg": [[float(a), float(b)] for a, b in zip(EDGES[:-1], EDGES[1:])],
         "aggregation": "timestamp rows averaged within pass and elevation bin, then passes averaged within station-satellite link",
-        "interval": "95% percentile interval from 10,000 resamples of observed station-satellite links within each elevation bin; descriptive with only 12 links and 3 stations",
+        "interval": f"95% percentile interval from 10,000 resamples of observed station-satellite links within each elevation bin; descriptive with {data.link_id.nunique()} links and {data.station.nunique()} stations",
         "targets": TARGETS,
         "limitations": [
             "E_b/N_0 and receiver signal level are not packet-success or service-ending outcomes",
@@ -151,18 +168,12 @@ def main() -> None:
         "Rows are first averaged within pass and bin, then within station-satellite link; 95% intervals resample the observed links, not individual timestamps. "
         "The pilot is a plausibility check for signal-versus-elevation structure only. It does not measure service termination, weather or handover causes, EO delivery, or SPACE hazard coefficients.\n\n"
         "Reproduce with `python run_l2d2_elevation_pilot.py --data-dir <L2D2/SatelliteLinkData> --out-dir <output-dir>`. "
-        "The script also regenerates the figure using the Gnuplot file in `latex code for papers/source/figures/`. "
+        "The script also regenerates the figure directly from its output table using Matplotlib; no manuscript files are required. "
         "Source: https://github.com/ConnectedSystemsLab/L2D2 (commit 8f8307cf715a0ae743276487c9b5ed965c447e02).\n"
     )
 
-    repo_root = HERE.parents[2]
-    plot_script = repo_root / "latex code for papers" / "source" / "figures" / "l2d2_signal_vs_elevation.gp"
-    gnuplot = shutil.which("gnuplot")
-    if gnuplot is None:
-        raise SystemExit("gnuplot is required to regenerate the L2D2 elevation figure")
-    subprocess.run([gnuplot, plot_script.name], cwd=plot_script.parent, check=True)
-    figure = plot_script.with_name("l2d2_signal_vs_elevation.pdf")
-    shutil.copy2(figure, args.out_dir / figure.name)
+    figure = args.out_dir / "l2d2_signal_vs_elevation.pdf"
+    plot_elevation(summary, figure)
     output_names = [
         "elevation_bin_summary.csv",
         "link_elevation_bin_means.csv",
@@ -171,10 +182,9 @@ def main() -> None:
         figure.name,
     ]
     manifest = {
-        "analysis_script": str(Path(__file__).relative_to(repo_root)),
+        "analysis_script": Path(__file__).name,
         "analysis_script_sha256": sha256(Path(__file__).resolve()),
-        "plot_script": str(plot_script.relative_to(repo_root)),
-        "plot_script_sha256": sha256(plot_script),
+        "plot_implementation": "plot_elevation in analysis script; Matplotlib",
         "source_commit": "8f8307cf715a0ae743276487c9b5ed965c447e02",
         "outputs_sha256": {name: sha256(args.out_dir / name) for name in output_names},
     }

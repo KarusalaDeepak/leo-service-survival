@@ -26,6 +26,10 @@ the earlier `review_20261213` package in this repository.
 
 ## Reproduction
 
+For the additional S5/S14/S16/S21 executors, R59 authenticated derivatives,
+standalone L2D2 plotting and benchmark provenance, see
+[SUPPLEMENT_REPRODUCTION.md](SUPPLEMENT_REPRODUCTION.md).
+
 From the repository root, use the December Python environment (including
 pytest) and a new output path outside the checkout:
 

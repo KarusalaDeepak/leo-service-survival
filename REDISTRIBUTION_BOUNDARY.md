@@ -16,6 +16,16 @@ This does not alter repository visibility, source rights or data licences.
 
 ## Included
 
+- December 25 supplement closure: authenticated R59 saved prediction/calendar
+  and statistical derivatives under CC BY-SA 4.0 (attribution in
+  `review_20261221/inputs/r59_validated/README.md`), author-generated fitted
+  parameter/aggregate result tables, and 784 synthetic same-site contact
+  elevation profiles. These are explicit derivative exceptions, not raw
+  WetLinks measurements, original Paper 1 geometry records, or RF telemetry.
+  The separately acquired Paper 1 source archive and raw provider inputs are
+  not included; acquisition and reproduction are documented in
+  `review_20261221/SUPPLEMENT_REPRODUCTION.md`.
+
 - Author-written software, tests, configurations, protocol documents, schemas,
   and aggregate summaries.
 - The separately identified WetLinks reviewer prediction derivative under CC

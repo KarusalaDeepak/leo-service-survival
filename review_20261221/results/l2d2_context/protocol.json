@@ -43,7 +43,7 @@
     ]
   ],
   "aggregation": "timestamp rows averaged within pass and elevation bin, then passes averaged within station-satellite link",
-  "interval": "95% percentile interval from 10,000 resamples of observed station-satellite links within each elevation bin; descriptive with only 12 links and 3 stations",
+  "interval": "95% percentile interval from 10,000 resamples of observed station-satellite links within each elevation bin; descriptive with 16 links and 4 stations",
   "targets": [
     "ebno_db",
     "signal_level_dbm"

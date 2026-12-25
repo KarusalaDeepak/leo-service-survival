@@ -1,0 +1,46 @@
+{
+  "status": "REDUCED_DIAGONAL_REFIT_PLAN_FROZEN_BEFORE_EXECUTION",
+  "date": "2026-12-16",
+  "design": "Three joint RTT/loss endpoint profiles, following the specified reduced diagonal; not a full 3x3 factorial.",
+  "profiles": [
+    {
+      "profile_id": "RTT50_loss0p1",
+      "bin_minutes": 5,
+      "latency_limit_ms": 50.0,
+      "loss_limit_pct": 0.1,
+      "sustained_bad_bins": 2,
+      "maximum_gap_bins": 2,
+      "analysis_horizon_bins": 12,
+      "contrast": "reduced_diagonal",
+      "forecast_minutes": 60,
+      "nominal_persistence_minutes": 10
+    },
+    {
+      "profile_id": "RTT65_loss0p5",
+      "bin_minutes": 5,
+      "latency_limit_ms": 65.0,
+      "loss_limit_pct": 0.5,
+      "sustained_bad_bins": 2,
+      "maximum_gap_bins": 2,
+      "analysis_horizon_bins": 12,
+      "contrast": "reduced_diagonal",
+      "forecast_minutes": 60,
+      "nominal_persistence_minutes": 10
+    },
+    {
+      "profile_id": "RTT80_loss1",
+      "bin_minutes": 5,
+      "latency_limit_ms": 80.0,
+      "loss_limit_pct": 1.0,
+      "sustained_bad_bins": 2,
+      "maximum_gap_bins": 2,
+      "analysis_horizon_bins": 12,
+      "contrast": "reduced_diagonal",
+      "forecast_minutes": 60,
+      "nominal_persistence_minutes": 10
+    }
+  ],
+  "data": "Two released WetLinks preprocessed source tables, same regular 5-minute episode construction and chronological/purged roles as the endpoint audit.",
+  "model": "Refit the competing-risk boosted discrete-hazard model and calibration separately for each endpoint; do not compare scores across different endpoint definitions as if they shared a target.",
+  "claim_boundary": "Retrospective endpoint-sensitivity refits on the same two-site collection, not independent external validation or spacecraft-to-ground radio evidence."
+}

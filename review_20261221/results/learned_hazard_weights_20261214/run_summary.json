@@ -1,0 +1,67 @@
+{
+  "selected_C": 0.01,
+  "fit_summary": {
+    "partition_role": "training",
+    "episodes": 4452,
+    "observed_intervals": 24866,
+    "event_counts": {
+      "latency": 18,
+      "loss": 82
+    },
+    "censored_episodes": 4352,
+    "optimizer_iterations": 30,
+    "zero_observed_interval_episodes": 678
+  },
+  "counts": {
+    "training": 4452,
+    "calibration": 816,
+    "evaluation": 821
+  },
+  "frozen_artifact_sha256": "62b2828527cd8553031b6d0a766068582a29484e5870996909602abc2475a321",
+  "max_probability_conservation_error": 1.3322676295501878e-15,
+  "exact_json_prediction_roundtrip": true,
+  "mean_predicted_restricted_duration_seconds": 3525.3729822227424,
+  "metrics": [
+    {
+      "model": "learned_measured_service_weights",
+      "integrated_brier": 0.07838096251401587,
+      "mean_calibration_error": 0.059123131295068104,
+      "binary_cross_entropy": 0.3238653647175972,
+      "restricted_mean_time_mae_bins": 1.0160353455756133,
+      "c_index": 0.48857353895740535,
+      "n_test_episodes": 821,
+      "event_fraction": 0.10109622411693057
+    },
+    {
+      "model": "training_kaplan_meier",
+      "integrated_brier": 0.07798276421489338,
+      "mean_calibration_error": 0.05608008873197329,
+      "binary_cross_entropy": 0.3141690068724102,
+      "restricted_mean_time_mae_bins": 1.038516563933404,
+      "c_index": 0.5,
+      "n_test_episodes": 821,
+      "event_fraction": 0.10109622411693057
+    },
+    {
+      "model": "existing_calibrated_competing_risk",
+      "integrated_brier": 0.07699310418874906,
+      "mean_calibration_error": 0.05008656360818544,
+      "binary_cross_entropy": 0.3025222592519983,
+      "restricted_mean_time_mae_bins": 1.076077727311502,
+      "c_index": 0.5779371936343085,
+      "n_test_episodes": 821,
+      "event_fraction": 0.10109622411693057
+    },
+    {
+      "model": "existing_linear_discrete_hazard",
+      "integrated_brier": 0.0786232485109904,
+      "mean_calibration_error": 0.06001949588903638,
+      "binary_cross_entropy": 0.3310362482984945,
+      "restricted_mean_time_mae_bins": 1.0144640071501765,
+      "c_index": 0.4750095127246682,
+      "n_test_episodes": 821,
+      "event_fraction": 0.10109622411693057
+    }
+  ],
+  "interpretation": "Executed learned service weights; does not fit original physical SPACE weights or replace scheduler experiment forecasts"
+}

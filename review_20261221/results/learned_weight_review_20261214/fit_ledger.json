@@ -1,0 +1,4046 @@
+[
+  {
+    "kind": "leave_week_out",
+    "replicate": 0,
+    "blocks": [
+      "2023-W38",
+      "2023-W39",
+      "2023-W40",
+      "2023-W41",
+      "2023-W42",
+      "2023-W43",
+      "2023-W44",
+      "2023-W45",
+      "2023-W46",
+      "2023-W47",
+      "2023-W48",
+      "2023-W49",
+      "2023-W50",
+      "2023-W51",
+      "2023-W52"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 4404,
+      "observed_intervals": 24478,
+      "event_counts": {
+        "latency": 18,
+        "loss": 79
+      },
+      "censored_episodes": 4307,
+      "optimizer_iterations": 31,
+      "zero_observed_interval_episodes": 676
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "leave_week_out",
+    "replicate": 1,
+    "blocks": [
+      "2023-W37",
+      "2023-W39",
+      "2023-W40",
+      "2023-W41",
+      "2023-W42",
+      "2023-W43",
+      "2023-W44",
+      "2023-W45",
+      "2023-W46",
+      "2023-W47",
+      "2023-W48",
+      "2023-W49",
+      "2023-W50",
+      "2023-W51",
+      "2023-W52"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 4365,
+      "observed_intervals": 24139,
+      "event_counts": {
+        "latency": 18,
+        "loss": 82
+      },
+      "censored_episodes": 4265,
+      "optimizer_iterations": 28,
+      "zero_observed_interval_episodes": 678
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "leave_week_out",
+    "replicate": 2,
+    "blocks": [
+      "2023-W37",
+      "2023-W38",
+      "2023-W40",
+      "2023-W41",
+      "2023-W42",
+      "2023-W43",
+      "2023-W44",
+      "2023-W45",
+      "2023-W46",
+      "2023-W47",
+      "2023-W48",
+      "2023-W49",
+      "2023-W50",
+      "2023-W51",
+      "2023-W52"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 4362,
+      "observed_intervals": 24096,
+      "event_counts": {
+        "latency": 16,
+        "loss": 79
+      },
+      "censored_episodes": 4267,
+      "optimizer_iterations": 30,
+      "zero_observed_interval_episodes": 675
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "leave_week_out",
+    "replicate": 3,
+    "blocks": [
+      "2023-W37",
+      "2023-W38",
+      "2023-W39",
+      "2023-W41",
+      "2023-W42",
+      "2023-W43",
+      "2023-W44",
+      "2023-W45",
+      "2023-W46",
+      "2023-W47",
+      "2023-W48",
+      "2023-W49",
+      "2023-W50",
+      "2023-W51",
+      "2023-W52"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 4378,
+      "observed_intervals": 24147,
+      "event_counts": {
+        "latency": 18,
+        "loss": 81
+      },
+      "censored_episodes": 4279,
+      "optimizer_iterations": 27,
+      "zero_observed_interval_episodes": 675
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "leave_week_out",
+    "replicate": 4,
+    "blocks": [
+      "2023-W37",
+      "2023-W38",
+      "2023-W39",
+      "2023-W40",
+      "2023-W42",
+      "2023-W43",
+      "2023-W44",
+      "2023-W45",
+      "2023-W46",
+      "2023-W47",
+      "2023-W48",
+      "2023-W49",
+      "2023-W50",
+      "2023-W51",
+      "2023-W52"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 4245,
+      "observed_intervals": 23480,
+      "event_counts": {
+        "latency": 18,
+        "loss": 77
+      },
+      "censored_episodes": 4150,
+      "optimizer_iterations": 25,
+      "zero_observed_interval_episodes": 652
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "leave_week_out",
+    "replicate": 5,
+    "blocks": [
+      "2023-W37",
+      "2023-W38",
+      "2023-W39",
+      "2023-W40",
+      "2023-W41",
+      "2023-W43",
+      "2023-W44",
+      "2023-W45",
+      "2023-W46",
+      "2023-W47",
+      "2023-W48",
+      "2023-W49",
+      "2023-W50",
+      "2023-W51",
+      "2023-W52"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 4217,
+      "observed_intervals": 23260,
+      "event_counts": {
+        "latency": 18,
+        "loss": 80
+      },
+      "censored_episodes": 4119,
+      "optimizer_iterations": 29,
+      "zero_observed_interval_episodes": 646
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "leave_week_out",
+    "replicate": 6,
+    "blocks": [
+      "2023-W37",
+      "2023-W38",
+      "2023-W39",
+      "2023-W40",
+      "2023-W41",
+      "2023-W42",
+      "2023-W44",
+      "2023-W45",
+      "2023-W46",
+      "2023-W47",
+      "2023-W48",
+      "2023-W49",
+      "2023-W50",
+      "2023-W51",
+      "2023-W52"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 4037,
+      "observed_intervals": 22583,
+      "event_counts": {
+        "latency": 17,
+        "loss": 71
+      },
+      "censored_episodes": 3949,
+      "optimizer_iterations": 26,
+      "zero_observed_interval_episodes": 614
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "leave_week_out",
+    "replicate": 7,
+    "blocks": [
+      "2023-W37",
+      "2023-W38",
+      "2023-W39",
+      "2023-W40",
+      "2023-W41",
+      "2023-W42",
+      "2023-W43",
+      "2023-W45",
+      "2023-W46",
+      "2023-W47",
+      "2023-W48",
+      "2023-W49",
+      "2023-W50",
+      "2023-W51",
+      "2023-W52"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 4040,
+      "observed_intervals": 22601,
+      "event_counts": {
+        "latency": 17,
+        "loss": 81
+      },
+      "censored_episodes": 3942,
+      "optimizer_iterations": 28,
+      "zero_observed_interval_episodes": 619
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "leave_week_out",
+    "replicate": 8,
+    "blocks": [
+      "2023-W37",
+      "2023-W38",
+      "2023-W39",
+      "2023-W40",
+      "2023-W41",
+      "2023-W42",
+      "2023-W43",
+      "2023-W44",
+      "2023-W46",
+      "2023-W47",
+      "2023-W48",
+      "2023-W49",
+      "2023-W50",
+      "2023-W51",
+      "2023-W52"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 4081,
+      "observed_intervals": 22806,
+      "event_counts": {
+        "latency": 18,
+        "loss": 80
+      },
+      "censored_episodes": 3983,
+      "optimizer_iterations": 28,
+      "zero_observed_interval_episodes": 626
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "leave_week_out",
+    "replicate": 9,
+    "blocks": [
+      "2023-W37",
+      "2023-W38",
+      "2023-W39",
+      "2023-W40",
+      "2023-W41",
+      "2023-W42",
+      "2023-W43",
+      "2023-W44",
+      "2023-W45",
+      "2023-W47",
+      "2023-W48",
+      "2023-W49",
+      "2023-W50",
+      "2023-W51",
+      "2023-W52"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 4052,
+      "observed_intervals": 22656,
+      "event_counts": {
+        "latency": 18,
+        "loss": 80
+      },
+      "censored_episodes": 3954,
+      "optimizer_iterations": 27,
+      "zero_observed_interval_episodes": 612
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "leave_week_out",
+    "replicate": 10,
+    "blocks": [
+      "2023-W37",
+      "2023-W38",
+      "2023-W39",
+      "2023-W40",
+      "2023-W41",
+      "2023-W42",
+      "2023-W43",
+      "2023-W44",
+      "2023-W45",
+      "2023-W46",
+      "2023-W48",
+      "2023-W49",
+      "2023-W50",
+      "2023-W51",
+      "2023-W52"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 4137,
+      "observed_intervals": 23164,
+      "event_counts": {
+        "latency": 18,
+        "loss": 72
+      },
+      "censored_episodes": 4047,
+      "optimizer_iterations": 27,
+      "zero_observed_interval_episodes": 632
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "leave_week_out",
+    "replicate": 11,
+    "blocks": [
+      "2023-W37",
+      "2023-W38",
+      "2023-W39",
+      "2023-W40",
+      "2023-W41",
+      "2023-W42",
+      "2023-W43",
+      "2023-W44",
+      "2023-W45",
+      "2023-W46",
+      "2023-W47",
+      "2023-W49",
+      "2023-W50",
+      "2023-W51",
+      "2023-W52"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 4091,
+      "observed_intervals": 22863,
+      "event_counts": {
+        "latency": 15,
+        "loss": 75
+      },
+      "censored_episodes": 4001,
+      "optimizer_iterations": 28,
+      "zero_observed_interval_episodes": 625
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "leave_week_out",
+    "replicate": 12,
+    "blocks": [
+      "2023-W37",
+      "2023-W38",
+      "2023-W39",
+      "2023-W40",
+      "2023-W41",
+      "2023-W42",
+      "2023-W43",
+      "2023-W44",
+      "2023-W45",
+      "2023-W46",
+      "2023-W47",
+      "2023-W48",
+      "2023-W50",
+      "2023-W51",
+      "2023-W52"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 4115,
+      "observed_intervals": 23290,
+      "event_counts": {
+        "latency": 14,
+        "loss": 76
+      },
+      "censored_episodes": 4025,
+      "optimizer_iterations": 29,
+      "zero_observed_interval_episodes": 620
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "leave_week_out",
+    "replicate": 13,
+    "blocks": [
+      "2023-W37",
+      "2023-W38",
+      "2023-W39",
+      "2023-W40",
+      "2023-W41",
+      "2023-W42",
+      "2023-W43",
+      "2023-W44",
+      "2023-W45",
+      "2023-W46",
+      "2023-W47",
+      "2023-W48",
+      "2023-W49",
+      "2023-W51",
+      "2023-W52"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 4152,
+      "observed_intervals": 23701,
+      "event_counts": {
+        "latency": 16,
+        "loss": 78
+      },
+      "censored_episodes": 4058,
+      "optimizer_iterations": 28,
+      "zero_observed_interval_episodes": 613
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "leave_week_out",
+    "replicate": 14,
+    "blocks": [
+      "2023-W37",
+      "2023-W38",
+      "2023-W39",
+      "2023-W40",
+      "2023-W41",
+      "2023-W42",
+      "2023-W43",
+      "2023-W44",
+      "2023-W45",
+      "2023-W46",
+      "2023-W47",
+      "2023-W48",
+      "2023-W49",
+      "2023-W50",
+      "2023-W52"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 4069,
+      "observed_intervals": 23089,
+      "event_counts": {
+        "latency": 15,
+        "loss": 73
+      },
+      "censored_episodes": 3981,
+      "optimizer_iterations": 28,
+      "zero_observed_interval_episodes": 598
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "leave_week_out",
+    "replicate": 15,
+    "blocks": [
+      "2023-W37",
+      "2023-W38",
+      "2023-W39",
+      "2023-W40",
+      "2023-W41",
+      "2023-W42",
+      "2023-W43",
+      "2023-W44",
+      "2023-W45",
+      "2023-W46",
+      "2023-W47",
+      "2023-W48",
+      "2023-W49",
+      "2023-W50",
+      "2023-W51"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 4035,
+      "observed_intervals": 22637,
+      "event_counts": {
+        "latency": 16,
+        "loss": 66
+      },
+      "censored_episodes": 3953,
+      "optimizer_iterations": 30,
+      "zero_observed_interval_episodes": 609
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 0,
+    "blocks": [
+      "2023-W51",
+      "2023-W46",
+      "2023-W45",
+      "2023-W51",
+      "2023-W44",
+      "2023-W44",
+      "2023-W39",
+      "2023-W40",
+      "2023-W45",
+      "2023-W46",
+      "2023-W40",
+      "2023-W43",
+      "2023-W39",
+      "2023-W48",
+      "2023-W37",
+      "2023-W41"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 4491,
+      "observed_intervals": 25662,
+      "event_counts": {
+        "latency": 16,
+        "loss": 62
+      },
+      "censored_episodes": 4413,
+      "optimizer_iterations": 27,
+      "zero_observed_interval_episodes": 671
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 1,
+    "blocks": [
+      "2023-W45",
+      "2023-W37",
+      "2023-W45",
+      "2023-W47",
+      "2023-W52",
+      "2023-W39",
+      "2023-W49",
+      "2023-W41",
+      "2023-W42",
+      "2023-W38",
+      "2023-W52",
+      "2023-W50",
+      "2023-W52",
+      "2023-W42",
+      "2023-W43",
+      "2023-W43"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 4677,
+      "observed_intervals": 26299,
+      "event_counts": {
+        "latency": 16,
+        "loss": 109
+      },
+      "censored_episodes": 4552,
+      "optimizer_iterations": 28,
+      "zero_observed_interval_episodes": 703
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 2,
+    "blocks": [
+      "2023-W49",
+      "2023-W51",
+      "2023-W52",
+      "2023-W50",
+      "2023-W39",
+      "2023-W43",
+      "2023-W46",
+      "2023-W50",
+      "2023-W50",
+      "2023-W40",
+      "2023-W46",
+      "2023-W46",
+      "2023-W52",
+      "2023-W45",
+      "2023-W47",
+      "2023-W49"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 5256,
+      "observed_intervals": 27046,
+      "event_counts": {
+        "latency": 24,
+        "loss": 98
+      },
+      "censored_episodes": 5134,
+      "optimizer_iterations": 28,
+      "zero_observed_interval_episodes": 895
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 3,
+    "blocks": [
+      "2023-W50",
+      "2023-W38",
+      "2023-W41",
+      "2023-W48",
+      "2023-W46",
+      "2023-W52",
+      "2023-W37",
+      "2023-W37",
+      "2023-W45",
+      "2023-W38",
+      "2023-W42",
+      "2023-W42",
+      "2023-W38",
+      "2023-W51",
+      "2023-W49",
+      "2023-W46"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 4003,
+      "observed_intervals": 22785,
+      "event_counts": {
+        "latency": 14,
+        "loss": 63
+      },
+      "censored_episodes": 3926,
+      "optimizer_iterations": 27,
+      "zero_observed_interval_episodes": 603
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 4,
+    "blocks": [
+      "2023-W39",
+      "2023-W49",
+      "2023-W45",
+      "2023-W47",
+      "2023-W46",
+      "2023-W41",
+      "2023-W43",
+      "2023-W49",
+      "2023-W44",
+      "2023-W46",
+      "2023-W46",
+      "2023-W45",
+      "2023-W52",
+      "2023-W52",
+      "2023-W46",
+      "2023-W44"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 5701,
+      "observed_intervals": 31241,
+      "event_counts": {
+        "latency": 17,
+        "loss": 87
+      },
+      "censored_episodes": 5597,
+      "optimizer_iterations": 28,
+      "zero_observed_interval_episodes": 879
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 5,
+    "blocks": [
+      "2023-W44",
+      "2023-W40",
+      "2023-W46",
+      "2023-W41",
+      "2023-W50",
+      "2023-W48",
+      "2023-W48",
+      "2023-W47",
+      "2023-W40",
+      "2023-W49",
+      "2023-W47",
+      "2023-W38",
+      "2023-W37",
+      "2023-W37",
+      "2023-W37",
+      "2023-W49"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 3724,
+      "observed_intervals": 20917,
+      "event_counts": {
+        "latency": 17,
+        "loss": 69
+      },
+      "censored_episodes": 3638,
+      "optimizer_iterations": 27,
+      "zero_observed_interval_episodes": 542
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 6,
+    "blocks": [
+      "2023-W50",
+      "2023-W39",
+      "2023-W51",
+      "2023-W39",
+      "2023-W40",
+      "2023-W37",
+      "2023-W51",
+      "2023-W45",
+      "2023-W52",
+      "2023-W42",
+      "2023-W47",
+      "2023-W42",
+      "2023-W48",
+      "2023-W49",
+      "2023-W37",
+      "2023-W51"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 4070,
+      "observed_intervals": 22313,
+      "event_counts": {
+        "latency": 24,
+        "loss": 89
+      },
+      "censored_episodes": 3957,
+      "optimizer_iterations": 28,
+      "zero_observed_interval_episodes": 660
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 7,
+    "blocks": [
+      "2023-W52",
+      "2023-W46",
+      "2023-W40",
+      "2023-W44",
+      "2023-W51",
+      "2023-W37",
+      "2023-W41",
+      "2023-W46",
+      "2023-W41",
+      "2023-W48",
+      "2023-W46",
+      "2023-W45",
+      "2023-W47",
+      "2023-W50",
+      "2023-W52",
+      "2023-W48"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 5073,
+      "observed_intervals": 27942,
+      "event_counts": {
+        "latency": 16,
+        "loss": 92
+      },
+      "censored_episodes": 4965,
+      "optimizer_iterations": 29,
+      "zero_observed_interval_episodes": 801
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 8,
+    "blocks": [
+      "2023-W48",
+      "2023-W40",
+      "2023-W49",
+      "2023-W43",
+      "2023-W42",
+      "2023-W43",
+      "2023-W41",
+      "2023-W42",
+      "2023-W49",
+      "2023-W47",
+      "2023-W43",
+      "2023-W48",
+      "2023-W45",
+      "2023-W43",
+      "2023-W51",
+      "2023-W40"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 4950,
+      "observed_intervals": 27865,
+      "event_counts": {
+        "latency": 21,
+        "loss": 102
+      },
+      "censored_episodes": 4827,
+      "optimizer_iterations": 33,
+      "zero_observed_interval_episodes": 752
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 9,
+    "blocks": [
+      "2023-W44",
+      "2023-W45",
+      "2023-W46",
+      "2023-W50",
+      "2023-W45",
+      "2023-W39",
+      "2023-W46",
+      "2023-W39",
+      "2023-W48",
+      "2023-W52",
+      "2023-W43",
+      "2023-W42",
+      "2023-W49",
+      "2023-W49",
+      "2023-W52",
+      "2023-W45"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 5324,
+      "observed_intervals": 29072,
+      "event_counts": {
+        "latency": 23,
+        "loss": 85
+      },
+      "censored_episodes": 5216,
+      "optimizer_iterations": 29,
+      "zero_observed_interval_episodes": 821
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 10,
+    "blocks": [
+      "2023-W44",
+      "2023-W38",
+      "2023-W38",
+      "2023-W39",
+      "2023-W48",
+      "2023-W51",
+      "2023-W47",
+      "2023-W39",
+      "2023-W38",
+      "2023-W50",
+      "2023-W37",
+      "2023-W44",
+      "2023-W47",
+      "2023-W42",
+      "2023-W47",
+      "2023-W46"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 3937,
+      "observed_intervals": 22506,
+      "event_counts": {
+        "latency": 14,
+        "loss": 65
+      },
+      "censored_episodes": 3858,
+      "optimizer_iterations": 23,
+      "zero_observed_interval_episodes": 560
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 11,
+    "blocks": [
+      "2023-W51",
+      "2023-W46",
+      "2023-W41",
+      "2023-W44",
+      "2023-W46",
+      "2023-W38",
+      "2023-W52",
+      "2023-W44",
+      "2023-W44",
+      "2023-W38",
+      "2023-W39",
+      "2023-W39",
+      "2023-W42",
+      "2023-W48",
+      "2023-W48",
+      "2023-W45"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 4725,
+      "observed_intervals": 27273,
+      "event_counts": {
+        "latency": 18,
+        "loss": 61
+      },
+      "censored_episodes": 4646,
+      "optimizer_iterations": 27,
+      "zero_observed_interval_episodes": 680
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 12,
+    "blocks": [
+      "2023-W48",
+      "2023-W50",
+      "2023-W38",
+      "2023-W37",
+      "2023-W50",
+      "2023-W40",
+      "2023-W39",
+      "2023-W40",
+      "2023-W47",
+      "2023-W46",
+      "2023-W47",
+      "2023-W52",
+      "2023-W37",
+      "2023-W38",
+      "2023-W40",
+      "2023-W39"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 3080,
+      "observed_intervals": 18103,
+      "event_counts": {
+        "latency": 13,
+        "loss": 68
+      },
+      "censored_episodes": 2999,
+      "optimizer_iterations": 22,
+      "zero_observed_interval_episodes": 429
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 13,
+    "blocks": [
+      "2023-W46",
+      "2023-W51",
+      "2023-W51",
+      "2023-W51",
+      "2023-W42",
+      "2023-W48",
+      "2023-W52",
+      "2023-W51",
+      "2023-W50",
+      "2023-W37",
+      "2023-W50",
+      "2023-W40",
+      "2023-W51",
+      "2023-W47",
+      "2023-W50",
+      "2023-W40"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 4739,
+      "observed_intervals": 23956,
+      "event_counts": {
+        "latency": 26,
+        "loss": 99
+      },
+      "censored_episodes": 4614,
+      "optimizer_iterations": 28,
+      "zero_observed_interval_episodes": 869
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 14,
+    "blocks": [
+      "2023-W43",
+      "2023-W43",
+      "2023-W41",
+      "2023-W50",
+      "2023-W38",
+      "2023-W43",
+      "2023-W39",
+      "2023-W37",
+      "2023-W45",
+      "2023-W48",
+      "2023-W46",
+      "2023-W45",
+      "2023-W37",
+      "2023-W41",
+      "2023-W52",
+      "2023-W37"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 4200,
+      "observed_intervals": 24009,
+      "event_counts": {
+        "latency": 12,
+        "loss": 88
+      },
+      "censored_episodes": 4100,
+      "optimizer_iterations": 30,
+      "zero_observed_interval_episodes": 610
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 15,
+    "blocks": [
+      "2023-W49",
+      "2023-W43",
+      "2023-W41",
+      "2023-W42",
+      "2023-W52",
+      "2023-W43",
+      "2023-W51",
+      "2023-W47",
+      "2023-W51",
+      "2023-W37",
+      "2023-W49",
+      "2023-W45",
+      "2023-W51",
+      "2023-W41",
+      "2023-W43",
+      "2023-W51"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 5251,
+      "observed_intervals": 27866,
+      "event_counts": {
+        "latency": 25,
+        "loss": 124
+      },
+      "censored_episodes": 5102,
+      "optimizer_iterations": 32,
+      "zero_observed_interval_episodes": 881
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 16,
+    "blocks": [
+      "2023-W41",
+      "2023-W38",
+      "2023-W41",
+      "2023-W49",
+      "2023-W49",
+      "2023-W51",
+      "2023-W37",
+      "2023-W39",
+      "2023-W46",
+      "2023-W50",
+      "2023-W42",
+      "2023-W43",
+      "2023-W46",
+      "2023-W37",
+      "2023-W46",
+      "2023-W45"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 4265,
+      "observed_intervals": 23718,
+      "event_counts": {
+        "latency": 16,
+        "loss": 65
+      },
+      "censored_episodes": 4184,
+      "optimizer_iterations": 27,
+      "zero_observed_interval_episodes": 666
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 17,
+    "blocks": [
+      "2023-W39",
+      "2023-W39",
+      "2023-W48",
+      "2023-W38",
+      "2023-W49",
+      "2023-W46",
+      "2023-W48",
+      "2023-W37",
+      "2023-W49",
+      "2023-W52",
+      "2023-W41",
+      "2023-W45",
+      "2023-W38",
+      "2023-W49",
+      "2023-W43",
+      "2023-W39"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 4035,
+      "observed_intervals": 23054,
+      "event_counts": {
+        "latency": 27,
+        "loss": 80
+      },
+      "censored_episodes": 3928,
+      "optimizer_iterations": 27,
+      "zero_observed_interval_episodes": 568
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 18,
+    "blocks": [
+      "2023-W38",
+      "2023-W40",
+      "2023-W46",
+      "2023-W39",
+      "2023-W39",
+      "2023-W44",
+      "2023-W43",
+      "2023-W51",
+      "2023-W48",
+      "2023-W51",
+      "2023-W40",
+      "2023-W51",
+      "2023-W37",
+      "2023-W37",
+      "2023-W46",
+      "2023-W52"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 4065,
+      "observed_intervals": 23012,
+      "event_counts": {
+        "latency": 20,
+        "loss": 80
+      },
+      "censored_episodes": 3965,
+      "optimizer_iterations": 30,
+      "zero_observed_interval_episodes": 633
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 19,
+    "blocks": [
+      "2023-W44",
+      "2023-W42",
+      "2023-W41",
+      "2023-W40",
+      "2023-W37",
+      "2023-W48",
+      "2023-W51",
+      "2023-W42",
+      "2023-W49",
+      "2023-W41",
+      "2023-W41",
+      "2023-W45",
+      "2023-W47",
+      "2023-W41",
+      "2023-W38",
+      "2023-W45"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 4057,
+      "observed_intervals": 24033,
+      "event_counts": {
+        "latency": 11,
+        "loss": 65
+      },
+      "censored_episodes": 3981,
+      "optimizer_iterations": 28,
+      "zero_observed_interval_episodes": 573
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 20,
+    "blocks": [
+      "2023-W38",
+      "2023-W42",
+      "2023-W38",
+      "2023-W50",
+      "2023-W50",
+      "2023-W40",
+      "2023-W43",
+      "2023-W40",
+      "2023-W37",
+      "2023-W37",
+      "2023-W45",
+      "2023-W41",
+      "2023-W43",
+      "2023-W44",
+      "2023-W41",
+      "2023-W43"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 3695,
+      "observed_intervals": 21550,
+      "event_counts": {
+        "latency": 8,
+        "loss": 64
+      },
+      "censored_episodes": 3623,
+      "optimizer_iterations": 26,
+      "zero_observed_interval_episodes": 527
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 21,
+    "blocks": [
+      "2023-W47",
+      "2023-W48",
+      "2023-W50",
+      "2023-W39",
+      "2023-W46",
+      "2023-W51",
+      "2023-W37",
+      "2023-W46",
+      "2023-W41",
+      "2023-W37",
+      "2023-W37",
+      "2023-W42",
+      "2023-W43",
+      "2023-W44",
+      "2023-W43",
+      "2023-W43"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 4492,
+      "observed_intervals": 25107,
+      "event_counts": {
+        "latency": 14,
+        "loss": 87
+      },
+      "censored_episodes": 4391,
+      "optimizer_iterations": 30,
+      "zero_observed_interval_episodes": 694
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 22,
+    "blocks": [
+      "2023-W41",
+      "2023-W49",
+      "2023-W42",
+      "2023-W44",
+      "2023-W47",
+      "2023-W47",
+      "2023-W49",
+      "2023-W42",
+      "2023-W44",
+      "2023-W38",
+      "2023-W47",
+      "2023-W43",
+      "2023-W50",
+      "2023-W39",
+      "2023-W45",
+      "2023-W42"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 4618,
+      "observed_intervals": 25997,
+      "event_counts": {
+        "latency": 15,
+        "loss": 75
+      },
+      "censored_episodes": 4528,
+      "optimizer_iterations": 26,
+      "zero_observed_interval_episodes": 678
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 23,
+    "blocks": [
+      "2023-W52",
+      "2023-W39",
+      "2023-W49",
+      "2023-W42",
+      "2023-W48",
+      "2023-W40",
+      "2023-W42",
+      "2023-W50",
+      "2023-W41",
+      "2023-W45",
+      "2023-W44",
+      "2023-W48",
+      "2023-W37",
+      "2023-W38",
+      "2023-W39",
+      "2023-W45"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 3996,
+      "observed_intervals": 23333,
+      "event_counts": {
+        "latency": 19,
+        "loss": 64
+      },
+      "censored_episodes": 3913,
+      "optimizer_iterations": 29,
+      "zero_observed_interval_episodes": 562
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 24,
+    "blocks": [
+      "2023-W44",
+      "2023-W40",
+      "2023-W38",
+      "2023-W47",
+      "2023-W40",
+      "2023-W50",
+      "2023-W49",
+      "2023-W40",
+      "2023-W38",
+      "2023-W52",
+      "2023-W44",
+      "2023-W51",
+      "2023-W45",
+      "2023-W51",
+      "2023-W46",
+      "2023-W43"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 4541,
+      "observed_intervals": 24920,
+      "event_counts": {
+        "latency": 17,
+        "loss": 74
+      },
+      "censored_episodes": 4450,
+      "optimizer_iterations": 30,
+      "zero_observed_interval_episodes": 707
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 25,
+    "blocks": [
+      "2023-W48",
+      "2023-W45",
+      "2023-W38",
+      "2023-W37",
+      "2023-W51",
+      "2023-W41",
+      "2023-W42",
+      "2023-W41",
+      "2023-W48",
+      "2023-W46",
+      "2023-W41",
+      "2023-W40",
+      "2023-W37",
+      "2023-W39",
+      "2023-W42",
+      "2023-W51"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 3697,
+      "observed_intervals": 22192,
+      "event_counts": {
+        "latency": 14,
+        "loss": 65
+      },
+      "censored_episodes": 3618,
+      "optimizer_iterations": 28,
+      "zero_observed_interval_episodes": 536
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 26,
+    "blocks": [
+      "2023-W46",
+      "2023-W48",
+      "2023-W48",
+      "2023-W50",
+      "2023-W44",
+      "2023-W51",
+      "2023-W43",
+      "2023-W49",
+      "2023-W42",
+      "2023-W49",
+      "2023-W39",
+      "2023-W38",
+      "2023-W43",
+      "2023-W40",
+      "2023-W40",
+      "2023-W38"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 4368,
+      "observed_intervals": 24409,
+      "event_counts": {
+        "latency": 24,
+        "loss": 71
+      },
+      "censored_episodes": 4273,
+      "optimizer_iterations": 26,
+      "zero_observed_interval_episodes": 661
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 27,
+    "blocks": [
+      "2023-W47",
+      "2023-W51",
+      "2023-W46",
+      "2023-W51",
+      "2023-W48",
+      "2023-W43",
+      "2023-W50",
+      "2023-W38",
+      "2023-W48",
+      "2023-W51",
+      "2023-W50",
+      "2023-W50",
+      "2023-W44",
+      "2023-W51",
+      "2023-W50",
+      "2023-W46"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 5483,
+      "observed_intervals": 27171,
+      "event_counts": {
+        "latency": 28,
+        "loss": 92
+      },
+      "censored_episodes": 5363,
+      "optimizer_iterations": 29,
+      "zero_observed_interval_episodes": 987
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 28,
+    "blocks": [
+      "2023-W41",
+      "2023-W51",
+      "2023-W48",
+      "2023-W51",
+      "2023-W51",
+      "2023-W37",
+      "2023-W39",
+      "2023-W47",
+      "2023-W48",
+      "2023-W44",
+      "2023-W52",
+      "2023-W38",
+      "2023-W44",
+      "2023-W44",
+      "2023-W45",
+      "2023-W38"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 4729,
+      "observed_intervals": 26121,
+      "event_counts": {
+        "latency": 22,
+        "loss": 83
+      },
+      "censored_episodes": 4624,
+      "optimizer_iterations": 28,
+      "zero_observed_interval_episodes": 721
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 29,
+    "blocks": [
+      "2023-W44",
+      "2023-W41",
+      "2023-W37",
+      "2023-W38",
+      "2023-W43",
+      "2023-W50",
+      "2023-W38",
+      "2023-W43",
+      "2023-W48",
+      "2023-W44",
+      "2023-W42",
+      "2023-W42",
+      "2023-W41",
+      "2023-W48",
+      "2023-W47",
+      "2023-W37"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 4145,
+      "observed_intervals": 24183,
+      "event_counts": {
+        "latency": 12,
+        "loss": 72
+      },
+      "censored_episodes": 4061,
+      "optimizer_iterations": 31,
+      "zero_observed_interval_episodes": 583
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 30,
+    "blocks": [
+      "2023-W38",
+      "2023-W45",
+      "2023-W46",
+      "2023-W51",
+      "2023-W39",
+      "2023-W44",
+      "2023-W38",
+      "2023-W48",
+      "2023-W41",
+      "2023-W52",
+      "2023-W43",
+      "2023-W46",
+      "2023-W43",
+      "2023-W43",
+      "2023-W41",
+      "2023-W49"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 5004,
+      "observed_intervals": 28175,
+      "event_counts": {
+        "latency": 18,
+        "loss": 91
+      },
+      "censored_episodes": 4895,
+      "optimizer_iterations": 31,
+      "zero_observed_interval_episodes": 750
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 31,
+    "blocks": [
+      "2023-W40",
+      "2023-W44",
+      "2023-W43",
+      "2023-W47",
+      "2023-W42",
+      "2023-W43",
+      "2023-W43",
+      "2023-W39",
+      "2023-W49",
+      "2023-W52",
+      "2023-W45",
+      "2023-W41",
+      "2023-W46",
+      "2023-W45",
+      "2023-W42",
+      "2023-W50"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 5009,
+      "observed_intervals": 28203,
+      "event_counts": {
+        "latency": 14,
+        "loss": 89
+      },
+      "censored_episodes": 4906,
+      "optimizer_iterations": 29,
+      "zero_observed_interval_episodes": 755
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 32,
+    "blocks": [
+      "2023-W44",
+      "2023-W45",
+      "2023-W52",
+      "2023-W37",
+      "2023-W50",
+      "2023-W49",
+      "2023-W44",
+      "2023-W49",
+      "2023-W49",
+      "2023-W47",
+      "2023-W51",
+      "2023-W50",
+      "2023-W52",
+      "2023-W39",
+      "2023-W52",
+      "2023-W51"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 5276,
+      "observed_intervals": 26749,
+      "event_counts": {
+        "latency": 32,
+        "loss": 112
+      },
+      "censored_episodes": 5132,
+      "optimizer_iterations": 27,
+      "zero_observed_interval_episodes": 892
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 33,
+    "blocks": [
+      "2023-W43",
+      "2023-W52",
+      "2023-W52",
+      "2023-W44",
+      "2023-W46",
+      "2023-W46",
+      "2023-W45",
+      "2023-W52",
+      "2023-W49",
+      "2023-W51",
+      "2023-W43",
+      "2023-W44",
+      "2023-W44",
+      "2023-W50",
+      "2023-W48",
+      "2023-W42"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 6104,
+      "observed_intervals": 32655,
+      "event_counts": {
+        "latency": 23,
+        "loss": 107
+      },
+      "censored_episodes": 5974,
+      "optimizer_iterations": 31,
+      "zero_observed_interval_episodes": 984
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 34,
+    "blocks": [
+      "2023-W52",
+      "2023-W44",
+      "2023-W50",
+      "2023-W37",
+      "2023-W37",
+      "2023-W51",
+      "2023-W49",
+      "2023-W52",
+      "2023-W38",
+      "2023-W52",
+      "2023-W40",
+      "2023-W50",
+      "2023-W43",
+      "2023-W45",
+      "2023-W38",
+      "2023-W52"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 4530,
+      "observed_intervals": 24156,
+      "event_counts": {
+        "latency": 21,
+        "loss": 108
+      },
+      "censored_episodes": 4401,
+      "optimizer_iterations": 26,
+      "zero_observed_interval_episodes": 726
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 35,
+    "blocks": [
+      "2023-W52",
+      "2023-W45",
+      "2023-W42",
+      "2023-W47",
+      "2023-W44",
+      "2023-W39",
+      "2023-W39",
+      "2023-W49",
+      "2023-W48",
+      "2023-W39",
+      "2023-W42",
+      "2023-W37",
+      "2023-W49",
+      "2023-W40",
+      "2023-W51",
+      "2023-W39"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 3885,
+      "observed_intervals": 22587,
+      "event_counts": {
+        "latency": 25,
+        "loss": 77
+      },
+      "censored_episodes": 3783,
+      "optimizer_iterations": 24,
+      "zero_observed_interval_episodes": 556
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 36,
+    "blocks": [
+      "2023-W51",
+      "2023-W37",
+      "2023-W41",
+      "2023-W50",
+      "2023-W42",
+      "2023-W47",
+      "2023-W46",
+      "2023-W51",
+      "2023-W39",
+      "2023-W43",
+      "2023-W40",
+      "2023-W41",
+      "2023-W39",
+      "2023-W48",
+      "2023-W39",
+      "2023-W46"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 3998,
+      "observed_intervals": 22922,
+      "event_counts": {
+        "latency": 18,
+        "loss": 79
+      },
+      "censored_episodes": 3901,
+      "optimizer_iterations": 27,
+      "zero_observed_interval_episodes": 618
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 37,
+    "blocks": [
+      "2023-W46",
+      "2023-W42",
+      "2023-W52",
+      "2023-W43",
+      "2023-W38",
+      "2023-W37",
+      "2023-W37",
+      "2023-W50",
+      "2023-W41",
+      "2023-W47",
+      "2023-W48",
+      "2023-W48",
+      "2023-W48",
+      "2023-W47",
+      "2023-W39",
+      "2023-W47"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 4275,
+      "observed_intervals": 24267,
+      "event_counts": {
+        "latency": 16,
+        "loss": 100
+      },
+      "censored_episodes": 4159,
+      "optimizer_iterations": 30,
+      "zero_observed_interval_episodes": 626
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 38,
+    "blocks": [
+      "2023-W52",
+      "2023-W51",
+      "2023-W49",
+      "2023-W48",
+      "2023-W47",
+      "2023-W51",
+      "2023-W37",
+      "2023-W39",
+      "2023-W46",
+      "2023-W38",
+      "2023-W37",
+      "2023-W50",
+      "2023-W51",
+      "2023-W50",
+      "2023-W38",
+      "2023-W50"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 4239,
+      "observed_intervals": 21546,
+      "event_counts": {
+        "latency": 26,
+        "loss": 89
+      },
+      "censored_episodes": 4124,
+      "optimizer_iterations": 26,
+      "zero_observed_interval_episodes": 734
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 39,
+    "blocks": [
+      "2023-W41",
+      "2023-W40",
+      "2023-W51",
+      "2023-W51",
+      "2023-W51",
+      "2023-W43",
+      "2023-W49",
+      "2023-W45",
+      "2023-W45",
+      "2023-W49",
+      "2023-W48",
+      "2023-W45",
+      "2023-W50",
+      "2023-W45",
+      "2023-W51",
+      "2023-W51"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 5430,
+      "observed_intervals": 27833,
+      "event_counts": {
+        "latency": 29,
+        "loss": 93
+      },
+      "censored_episodes": 5308,
+      "optimizer_iterations": 32,
+      "zero_observed_interval_episodes": 935
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 40,
+    "blocks": [
+      "2023-W42",
+      "2023-W49",
+      "2023-W37",
+      "2023-W39",
+      "2023-W50",
+      "2023-W50",
+      "2023-W40",
+      "2023-W43",
+      "2023-W49",
+      "2023-W47",
+      "2023-W50",
+      "2023-W52",
+      "2023-W45",
+      "2023-W47",
+      "2023-W43",
+      "2023-W40"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 4343,
+      "observed_intervals": 23108,
+      "event_counts": {
+        "latency": 20,
+        "loss": 94
+      },
+      "censored_episodes": 4229,
+      "optimizer_iterations": 26,
+      "zero_observed_interval_episodes": 695
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 41,
+    "blocks": [
+      "2023-W43",
+      "2023-W46",
+      "2023-W51",
+      "2023-W44",
+      "2023-W40",
+      "2023-W48",
+      "2023-W47",
+      "2023-W41",
+      "2023-W49",
+      "2023-W51",
+      "2023-W39",
+      "2023-W47",
+      "2023-W46",
+      "2023-W51",
+      "2023-W48",
+      "2023-W38"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 4923,
+      "observed_intervals": 26887,
+      "event_counts": {
+        "latency": 23,
+        "loss": 92
+      },
+      "censored_episodes": 4808,
+      "optimizer_iterations": 30,
+      "zero_observed_interval_episodes": 783
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 42,
+    "blocks": [
+      "2023-W38",
+      "2023-W52",
+      "2023-W44",
+      "2023-W37",
+      "2023-W40",
+      "2023-W38",
+      "2023-W41",
+      "2023-W37",
+      "2023-W37",
+      "2023-W45",
+      "2023-W46",
+      "2023-W47",
+      "2023-W52",
+      "2023-W41",
+      "2023-W47",
+      "2023-W48"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 3814,
+      "observed_intervals": 22509,
+      "event_counts": {
+        "latency": 8,
+        "loss": 84
+      },
+      "censored_episodes": 3722,
+      "optimizer_iterations": 31,
+      "zero_observed_interval_episodes": 521
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 43,
+    "blocks": [
+      "2023-W41",
+      "2023-W44",
+      "2023-W41",
+      "2023-W46",
+      "2023-W44",
+      "2023-W37",
+      "2023-W49",
+      "2023-W38",
+      "2023-W47",
+      "2023-W45",
+      "2023-W37",
+      "2023-W48",
+      "2023-W47",
+      "2023-W50",
+      "2023-W39",
+      "2023-W37"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 3958,
+      "observed_intervals": 22381,
+      "event_counts": {
+        "latency": 13,
+        "loss": 65
+      },
+      "censored_episodes": 3880,
+      "optimizer_iterations": 28,
+      "zero_observed_interval_episodes": 565
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 44,
+    "blocks": [
+      "2023-W43",
+      "2023-W45",
+      "2023-W45",
+      "2023-W47",
+      "2023-W38",
+      "2023-W49",
+      "2023-W52",
+      "2023-W43",
+      "2023-W40",
+      "2023-W46",
+      "2023-W37",
+      "2023-W49",
+      "2023-W39",
+      "2023-W38",
+      "2023-W37",
+      "2023-W52"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 4229,
+      "observed_intervals": 23927,
+      "event_counts": {
+        "latency": 16,
+        "loss": 92
+      },
+      "censored_episodes": 4121,
+      "optimizer_iterations": 24,
+      "zero_observed_interval_episodes": 608
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 45,
+    "blocks": [
+      "2023-W45",
+      "2023-W48",
+      "2023-W39",
+      "2023-W43",
+      "2023-W46",
+      "2023-W42",
+      "2023-W37",
+      "2023-W37",
+      "2023-W37",
+      "2023-W48",
+      "2023-W41",
+      "2023-W51",
+      "2023-W52",
+      "2023-W43",
+      "2023-W46",
+      "2023-W46"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 4599,
+      "observed_intervals": 26194,
+      "event_counts": {
+        "latency": 15,
+        "loss": 88
+      },
+      "censored_episodes": 4496,
+      "optimizer_iterations": 27,
+      "zero_observed_interval_episodes": 700
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 46,
+    "blocks": [
+      "2023-W47",
+      "2023-W48",
+      "2023-W41",
+      "2023-W51",
+      "2023-W46",
+      "2023-W44",
+      "2023-W47",
+      "2023-W37",
+      "2023-W48",
+      "2023-W49",
+      "2023-W44",
+      "2023-W50",
+      "2023-W45",
+      "2023-W45",
+      "2023-W52",
+      "2023-W51"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 5393,
+      "observed_intervals": 28568,
+      "event_counts": {
+        "latency": 22,
+        "loss": 94
+      },
+      "censored_episodes": 5277,
+      "optimizer_iterations": 31,
+      "zero_observed_interval_episodes": 866
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 47,
+    "blocks": [
+      "2023-W38",
+      "2023-W39",
+      "2023-W41",
+      "2023-W37",
+      "2023-W38",
+      "2023-W38",
+      "2023-W50",
+      "2023-W45",
+      "2023-W49",
+      "2023-W38",
+      "2023-W52",
+      "2023-W48",
+      "2023-W37",
+      "2023-W46",
+      "2023-W42",
+      "2023-W50"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 3462,
+      "observed_intervals": 19854,
+      "event_counts": {
+        "latency": 15,
+        "loss": 57
+      },
+      "censored_episodes": 3390,
+      "optimizer_iterations": 24,
+      "zero_observed_interval_episodes": 493
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 48,
+    "blocks": [
+      "2023-W51",
+      "2023-W46",
+      "2023-W49",
+      "2023-W45",
+      "2023-W48",
+      "2023-W37",
+      "2023-W51",
+      "2023-W42",
+      "2023-W41",
+      "2023-W42",
+      "2023-W39",
+      "2023-W42",
+      "2023-W38",
+      "2023-W37",
+      "2023-W37",
+      "2023-W43"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 3883,
+      "observed_intervals": 22551,
+      "event_counts": {
+        "latency": 16,
+        "loss": 69
+      },
+      "censored_episodes": 3798,
+      "optimizer_iterations": 32,
+      "zero_observed_interval_episodes": 584
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 49,
+    "blocks": [
+      "2023-W46",
+      "2023-W41",
+      "2023-W43",
+      "2023-W45",
+      "2023-W49",
+      "2023-W43",
+      "2023-W50",
+      "2023-W46",
+      "2023-W47",
+      "2023-W37",
+      "2023-W44",
+      "2023-W37",
+      "2023-W50",
+      "2023-W42",
+      "2023-W38",
+      "2023-W40"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 4364,
+      "observed_intervals": 24133,
+      "event_counts": {
+        "latency": 11,
+        "loss": 67
+      },
+      "censored_episodes": 4286,
+      "optimizer_iterations": 27,
+      "zero_observed_interval_episodes": 670
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 50,
+    "blocks": [
+      "2023-W51",
+      "2023-W43",
+      "2023-W45",
+      "2023-W37",
+      "2023-W41",
+      "2023-W38",
+      "2023-W49",
+      "2023-W40",
+      "2023-W51",
+      "2023-W45",
+      "2023-W41",
+      "2023-W48",
+      "2023-W39",
+      "2023-W48",
+      "2023-W48",
+      "2023-W39"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 4146,
+      "observed_intervals": 23688,
+      "event_counts": {
+        "latency": 24,
+        "loss": 80
+      },
+      "censored_episodes": 4042,
+      "optimizer_iterations": 28,
+      "zero_observed_interval_episodes": 608
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 51,
+    "blocks": [
+      "2023-W40",
+      "2023-W49",
+      "2023-W37",
+      "2023-W52",
+      "2023-W41",
+      "2023-W43",
+      "2023-W42",
+      "2023-W52",
+      "2023-W43",
+      "2023-W37",
+      "2023-W48",
+      "2023-W50",
+      "2023-W43",
+      "2023-W52",
+      "2023-W39",
+      "2023-W48"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 4557,
+      "observed_intervals": 25540,
+      "event_counts": {
+        "latency": 23,
+        "loss": 122
+      },
+      "censored_episodes": 4412,
+      "optimizer_iterations": 29,
+      "zero_observed_interval_episodes": 696
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 52,
+    "blocks": [
+      "2023-W38",
+      "2023-W40",
+      "2023-W47",
+      "2023-W44",
+      "2023-W42",
+      "2023-W39",
+      "2023-W45",
+      "2023-W38",
+      "2023-W51",
+      "2023-W46",
+      "2023-W42",
+      "2023-W51",
+      "2023-W48",
+      "2023-W38",
+      "2023-W38",
+      "2023-W39"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 3697,
+      "observed_intervals": 22173,
+      "event_counts": {
+        "latency": 14,
+        "loss": 51
+      },
+      "censored_episodes": 3632,
+      "optimizer_iterations": 23,
+      "zero_observed_interval_episodes": 509
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 53,
+    "blocks": [
+      "2023-W46",
+      "2023-W41",
+      "2023-W48",
+      "2023-W48",
+      "2023-W39",
+      "2023-W40",
+      "2023-W51",
+      "2023-W45",
+      "2023-W42",
+      "2023-W44",
+      "2023-W52",
+      "2023-W37",
+      "2023-W51",
+      "2023-W49",
+      "2023-W43",
+      "2023-W51"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 4877,
+      "observed_intervals": 26829,
+      "event_counts": {
+        "latency": 25,
+        "loss": 93
+      },
+      "censored_episodes": 4759,
+      "optimizer_iterations": 30,
+      "zero_observed_interval_episodes": 780
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 54,
+    "blocks": [
+      "2023-W52",
+      "2023-W39",
+      "2023-W50",
+      "2023-W48",
+      "2023-W45",
+      "2023-W43",
+      "2023-W46",
+      "2023-W49",
+      "2023-W51",
+      "2023-W46",
+      "2023-W40",
+      "2023-W38",
+      "2023-W50",
+      "2023-W39",
+      "2023-W38",
+      "2023-W52"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 4529,
+      "observed_intervals": 24620,
+      "event_counts": {
+        "latency": 23,
+        "loss": 86
+      },
+      "censored_episodes": 4420,
+      "optimizer_iterations": 26,
+      "zero_observed_interval_episodes": 716
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 55,
+    "blocks": [
+      "2023-W45",
+      "2023-W46",
+      "2023-W51",
+      "2023-W45",
+      "2023-W48",
+      "2023-W39",
+      "2023-W48",
+      "2023-W44",
+      "2023-W43",
+      "2023-W49",
+      "2023-W41",
+      "2023-W46",
+      "2023-W44",
+      "2023-W46",
+      "2023-W47",
+      "2023-W47"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 5550,
+      "observed_intervals": 30482,
+      "event_counts": {
+        "latency": 18,
+        "loss": 80
+      },
+      "censored_episodes": 5452,
+      "optimizer_iterations": 28,
+      "zero_observed_interval_episodes": 849
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 56,
+    "blocks": [
+      "2023-W38",
+      "2023-W43",
+      "2023-W41",
+      "2023-W40",
+      "2023-W48",
+      "2023-W42",
+      "2023-W43",
+      "2023-W48",
+      "2023-W38",
+      "2023-W43",
+      "2023-W40",
+      "2023-W48",
+      "2023-W48",
+      "2023-W43",
+      "2023-W50",
+      "2023-W49"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 4505,
+      "observed_intervals": 25769,
+      "event_counts": {
+        "latency": 22,
+        "loss": 91
+      },
+      "censored_episodes": 4392,
+      "optimizer_iterations": 31,
+      "zero_observed_interval_episodes": 655
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 57,
+    "blocks": [
+      "2023-W41",
+      "2023-W45",
+      "2023-W51",
+      "2023-W44",
+      "2023-W45",
+      "2023-W37",
+      "2023-W45",
+      "2023-W42",
+      "2023-W45",
+      "2023-W39",
+      "2023-W41",
+      "2023-W45",
+      "2023-W46",
+      "2023-W50",
+      "2023-W46",
+      "2023-W50"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 4837,
+      "observed_intervals": 26628,
+      "event_counts": {
+        "latency": 10,
+        "loss": 50
+      },
+      "censored_episodes": 4777,
+      "optimizer_iterations": 28,
+      "zero_observed_interval_episodes": 750
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 58,
+    "blocks": [
+      "2023-W40",
+      "2023-W47",
+      "2023-W51",
+      "2023-W41",
+      "2023-W44",
+      "2023-W37",
+      "2023-W41",
+      "2023-W42",
+      "2023-W40",
+      "2023-W49",
+      "2023-W50",
+      "2023-W50",
+      "2023-W40",
+      "2023-W38",
+      "2023-W51",
+      "2023-W43"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 3851,
+      "observed_intervals": 21360,
+      "event_counts": {
+        "latency": 16,
+        "loss": 72
+      },
+      "censored_episodes": 3763,
+      "optimizer_iterations": 28,
+      "zero_observed_interval_episodes": 612
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 59,
+    "blocks": [
+      "2023-W49",
+      "2023-W42",
+      "2023-W37",
+      "2023-W46",
+      "2023-W41",
+      "2023-W46",
+      "2023-W39",
+      "2023-W38",
+      "2023-W50",
+      "2023-W50",
+      "2023-W50",
+      "2023-W51",
+      "2023-W40",
+      "2023-W40",
+      "2023-W40",
+      "2023-W38"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 3396,
+      "observed_intervals": 19029,
+      "event_counts": {
+        "latency": 15,
+        "loss": 47
+      },
+      "censored_episodes": 3334,
+      "optimizer_iterations": 25,
+      "zero_observed_interval_episodes": 537
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 60,
+    "blocks": [
+      "2023-W42",
+      "2023-W50",
+      "2023-W46",
+      "2023-W52",
+      "2023-W42",
+      "2023-W47",
+      "2023-W41",
+      "2023-W42",
+      "2023-W48",
+      "2023-W49",
+      "2023-W49",
+      "2023-W45",
+      "2023-W41",
+      "2023-W50",
+      "2023-W48",
+      "2023-W40"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 4692,
+      "observed_intervals": 25998,
+      "event_counts": {
+        "latency": 20,
+        "loss": 81
+      },
+      "censored_episodes": 4591,
+      "optimizer_iterations": 29,
+      "zero_observed_interval_episodes": 736
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 61,
+    "blocks": [
+      "2023-W47",
+      "2023-W48",
+      "2023-W44",
+      "2023-W46",
+      "2023-W46",
+      "2023-W50",
+      "2023-W39",
+      "2023-W48",
+      "2023-W44",
+      "2023-W52",
+      "2023-W49",
+      "2023-W39",
+      "2023-W43",
+      "2023-W42",
+      "2023-W37",
+      "2023-W41"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 4800,
+      "observed_intervals": 26831,
+      "event_counts": {
+        "latency": 21,
+        "loss": 83
+      },
+      "censored_episodes": 4696,
+      "optimizer_iterations": 29,
+      "zero_observed_interval_episodes": 724
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 62,
+    "blocks": [
+      "2023-W38",
+      "2023-W38",
+      "2023-W45",
+      "2023-W41",
+      "2023-W39",
+      "2023-W37",
+      "2023-W51",
+      "2023-W42",
+      "2023-W49",
+      "2023-W48",
+      "2023-W44",
+      "2023-W41",
+      "2023-W43",
+      "2023-W46",
+      "2023-W47",
+      "2023-W47"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 4270,
+      "observed_intervals": 24568,
+      "event_counts": {
+        "latency": 14,
+        "loss": 76
+      },
+      "censored_episodes": 4180,
+      "optimizer_iterations": 28,
+      "zero_observed_interval_episodes": 613
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 63,
+    "blocks": [
+      "2023-W49",
+      "2023-W44",
+      "2023-W39",
+      "2023-W50",
+      "2023-W50",
+      "2023-W44",
+      "2023-W41",
+      "2023-W46",
+      "2023-W44",
+      "2023-W49",
+      "2023-W37",
+      "2023-W42",
+      "2023-W45",
+      "2023-W47",
+      "2023-W41",
+      "2023-W39"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 4473,
+      "observed_intervals": 24555,
+      "event_counts": {
+        "latency": 19,
+        "loss": 58
+      },
+      "censored_episodes": 4396,
+      "optimizer_iterations": 28,
+      "zero_observed_interval_episodes": 679
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 64,
+    "blocks": [
+      "2023-W44",
+      "2023-W42",
+      "2023-W50",
+      "2023-W37",
+      "2023-W45",
+      "2023-W43",
+      "2023-W41",
+      "2023-W49",
+      "2023-W37",
+      "2023-W51",
+      "2023-W49",
+      "2023-W46",
+      "2023-W47",
+      "2023-W49",
+      "2023-W46",
+      "2023-W49"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 4882,
+      "observed_intervals": 25744,
+      "event_counts": {
+        "latency": 23,
+        "loss": 78
+      },
+      "censored_episodes": 4781,
+      "optimizer_iterations": 31,
+      "zero_observed_interval_episodes": 792
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 65,
+    "blocks": [
+      "2023-W50",
+      "2023-W45",
+      "2023-W44",
+      "2023-W45",
+      "2023-W51",
+      "2023-W51",
+      "2023-W46",
+      "2023-W43",
+      "2023-W50",
+      "2023-W45",
+      "2023-W38",
+      "2023-W52",
+      "2023-W39",
+      "2023-W42",
+      "2023-W47",
+      "2023-W41"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 5057,
+      "observed_intervals": 27242,
+      "event_counts": {
+        "latency": 16,
+        "loss": 82
+      },
+      "censored_episodes": 4959,
+      "optimizer_iterations": 32,
+      "zero_observed_interval_episodes": 811
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 66,
+    "blocks": [
+      "2023-W39",
+      "2023-W43",
+      "2023-W41",
+      "2023-W52",
+      "2023-W48",
+      "2023-W51",
+      "2023-W39",
+      "2023-W45",
+      "2023-W47",
+      "2023-W52",
+      "2023-W47",
+      "2023-W48",
+      "2023-W52",
+      "2023-W44",
+      "2023-W46",
+      "2023-W39"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 5061,
+      "observed_intervals": 28388,
+      "event_counts": {
+        "latency": 23,
+        "loss": 121
+      },
+      "censored_episodes": 4917,
+      "optimizer_iterations": 32,
+      "zero_observed_interval_episodes": 761
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 67,
+    "blocks": [
+      "2023-W49",
+      "2023-W43",
+      "2023-W37",
+      "2023-W46",
+      "2023-W43",
+      "2023-W51",
+      "2023-W43",
+      "2023-W44",
+      "2023-W45",
+      "2023-W51",
+      "2023-W37",
+      "2023-W37",
+      "2023-W48",
+      "2023-W50",
+      "2023-W40",
+      "2023-W50"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 4710,
+      "observed_intervals": 24730,
+      "event_counts": {
+        "latency": 21,
+        "loss": 87
+      },
+      "censored_episodes": 4602,
+      "optimizer_iterations": 25,
+      "zero_observed_interval_episodes": 779
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 68,
+    "blocks": [
+      "2023-W52",
+      "2023-W39",
+      "2023-W40",
+      "2023-W52",
+      "2023-W46",
+      "2023-W47",
+      "2023-W50",
+      "2023-W45",
+      "2023-W37",
+      "2023-W42",
+      "2023-W39",
+      "2023-W51",
+      "2023-W42",
+      "2023-W47",
+      "2023-W43",
+      "2023-W42"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 4340,
+      "observed_intervals": 24822,
+      "event_counts": {
+        "latency": 14,
+        "loss": 96
+      },
+      "censored_episodes": 4230,
+      "optimizer_iterations": 27,
+      "zero_observed_interval_episodes": 664
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 69,
+    "blocks": [
+      "2023-W39",
+      "2023-W43",
+      "2023-W51",
+      "2023-W40",
+      "2023-W44",
+      "2023-W47",
+      "2023-W48",
+      "2023-W45",
+      "2023-W44",
+      "2023-W42",
+      "2023-W42",
+      "2023-W48",
+      "2023-W37",
+      "2023-W47",
+      "2023-W50",
+      "2023-W50"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 4627,
+      "observed_intervals": 25479,
+      "event_counts": {
+        "latency": 18,
+        "loss": 77
+      },
+      "censored_episodes": 4532,
+      "optimizer_iterations": 24,
+      "zero_observed_interval_episodes": 714
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 70,
+    "blocks": [
+      "2023-W45",
+      "2023-W41",
+      "2023-W42",
+      "2023-W38",
+      "2023-W50",
+      "2023-W52",
+      "2023-W40",
+      "2023-W48",
+      "2023-W44",
+      "2023-W48",
+      "2023-W49",
+      "2023-W45",
+      "2023-W42",
+      "2023-W48",
+      "2023-W39",
+      "2023-W38"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 4306,
+      "observed_intervals": 24905,
+      "event_counts": {
+        "latency": 20,
+        "loss": 65
+      },
+      "censored_episodes": 4221,
+      "optimizer_iterations": 27,
+      "zero_observed_interval_episodes": 610
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 71,
+    "blocks": [
+      "2023-W44",
+      "2023-W41",
+      "2023-W39",
+      "2023-W38",
+      "2023-W49",
+      "2023-W50",
+      "2023-W42",
+      "2023-W44",
+      "2023-W49",
+      "2023-W40",
+      "2023-W51",
+      "2023-W52",
+      "2023-W46",
+      "2023-W50",
+      "2023-W46",
+      "2023-W41"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 4598,
+      "observed_intervals": 25032,
+      "event_counts": {
+        "latency": 21,
+        "loss": 67
+      },
+      "censored_episodes": 4510,
+      "optimizer_iterations": 28,
+      "zero_observed_interval_episodes": 735
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 72,
+    "blocks": [
+      "2023-W48",
+      "2023-W38",
+      "2023-W47",
+      "2023-W37",
+      "2023-W43",
+      "2023-W39",
+      "2023-W52",
+      "2023-W38",
+      "2023-W44",
+      "2023-W41",
+      "2023-W40",
+      "2023-W48",
+      "2023-W37",
+      "2023-W38",
+      "2023-W49",
+      "2023-W37"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 3394,
+      "observed_intervals": 20281,
+      "event_counts": {
+        "latency": 16,
+        "loss": 76
+      },
+      "censored_episodes": 3302,
+      "optimizer_iterations": 25,
+      "zero_observed_interval_episodes": 440
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 73,
+    "blocks": [
+      "2023-W37",
+      "2023-W51",
+      "2023-W46",
+      "2023-W38",
+      "2023-W48",
+      "2023-W44",
+      "2023-W44",
+      "2023-W44",
+      "2023-W44",
+      "2023-W43",
+      "2023-W52",
+      "2023-W44",
+      "2023-W39",
+      "2023-W52",
+      "2023-W51",
+      "2023-W43"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 5476,
+      "observed_intervals": 30001,
+      "event_counts": {
+        "latency": 22,
+        "loss": 92
+      },
+      "censored_episodes": 5362,
+      "optimizer_iterations": 26,
+      "zero_observed_interval_episodes": 845
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 74,
+    "blocks": [
+      "2023-W49",
+      "2023-W48",
+      "2023-W45",
+      "2023-W45",
+      "2023-W50",
+      "2023-W38",
+      "2023-W50",
+      "2023-W51",
+      "2023-W49",
+      "2023-W51",
+      "2023-W52",
+      "2023-W52",
+      "2023-W44",
+      "2023-W52",
+      "2023-W45",
+      "2023-W49"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 5601,
+      "observed_intervals": 28474,
+      "event_counts": {
+        "latency": 32,
+        "loss": 106
+      },
+      "censored_episodes": 5463,
+      "optimizer_iterations": 29,
+      "zero_observed_interval_episodes": 939
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 75,
+    "blocks": [
+      "2023-W38",
+      "2023-W46",
+      "2023-W49",
+      "2023-W51",
+      "2023-W50",
+      "2023-W37",
+      "2023-W43",
+      "2023-W38",
+      "2023-W49",
+      "2023-W45",
+      "2023-W44",
+      "2023-W39",
+      "2023-W45",
+      "2023-W38",
+      "2023-W52",
+      "2023-W48"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 4503,
+      "observed_intervals": 24543,
+      "event_counts": {
+        "latency": 22,
+        "loss": 72
+      },
+      "censored_episodes": 4409,
+      "optimizer_iterations": 25,
+      "zero_observed_interval_episodes": 681
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 76,
+    "blocks": [
+      "2023-W39",
+      "2023-W38",
+      "2023-W43",
+      "2023-W51",
+      "2023-W52",
+      "2023-W45",
+      "2023-W37",
+      "2023-W38",
+      "2023-W50",
+      "2023-W47",
+      "2023-W50",
+      "2023-W40",
+      "2023-W50",
+      "2023-W47",
+      "2023-W38",
+      "2023-W47"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 3904,
+      "observed_intervals": 21008,
+      "event_counts": {
+        "latency": 14,
+        "loss": 87
+      },
+      "censored_episodes": 3803,
+      "optimizer_iterations": 25,
+      "zero_observed_interval_episodes": 606
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 77,
+    "blocks": [
+      "2023-W49",
+      "2023-W43",
+      "2023-W40",
+      "2023-W43",
+      "2023-W40",
+      "2023-W43",
+      "2023-W48",
+      "2023-W41",
+      "2023-W41",
+      "2023-W50",
+      "2023-W42",
+      "2023-W40",
+      "2023-W45",
+      "2023-W52",
+      "2023-W40",
+      "2023-W41"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 4183,
+      "observed_intervals": 24522,
+      "event_counts": {
+        "latency": 14,
+        "loss": 89
+      },
+      "censored_episodes": 4080,
+      "optimizer_iterations": 30,
+      "zero_observed_interval_episodes": 611
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 78,
+    "blocks": [
+      "2023-W40",
+      "2023-W39",
+      "2023-W47",
+      "2023-W38",
+      "2023-W50",
+      "2023-W41",
+      "2023-W52",
+      "2023-W45",
+      "2023-W52",
+      "2023-W45",
+      "2023-W38",
+      "2023-W38",
+      "2023-W50",
+      "2023-W50",
+      "2023-W42",
+      "2023-W37"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 3706,
+      "observed_intervals": 20825,
+      "event_counts": {
+        "latency": 12,
+        "loss": 72
+      },
+      "censored_episodes": 3622,
+      "optimizer_iterations": 25,
+      "zero_observed_interval_episodes": 549
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 79,
+    "blocks": [
+      "2023-W50",
+      "2023-W42",
+      "2023-W39",
+      "2023-W41",
+      "2023-W43",
+      "2023-W44",
+      "2023-W50",
+      "2023-W45",
+      "2023-W44",
+      "2023-W45",
+      "2023-W43",
+      "2023-W51",
+      "2023-W41",
+      "2023-W40",
+      "2023-W45",
+      "2023-W41"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 4770,
+      "observed_intervals": 26636,
+      "event_counts": {
+        "latency": 13,
+        "loss": 68
+      },
+      "censored_episodes": 4689,
+      "optimizer_iterations": 32,
+      "zero_observed_interval_episodes": 728
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 80,
+    "blocks": [
+      "2023-W52",
+      "2023-W48",
+      "2023-W42",
+      "2023-W39",
+      "2023-W45",
+      "2023-W41",
+      "2023-W46",
+      "2023-W40",
+      "2023-W43",
+      "2023-W46",
+      "2023-W45",
+      "2023-W40",
+      "2023-W50",
+      "2023-W48",
+      "2023-W37",
+      "2023-W50"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 4424,
+      "observed_intervals": 24976,
+      "event_counts": {
+        "latency": 15,
+        "loss": 72
+      },
+      "censored_episodes": 4337,
+      "optimizer_iterations": 27,
+      "zero_observed_interval_episodes": 674
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 81,
+    "blocks": [
+      "2023-W43",
+      "2023-W49",
+      "2023-W42",
+      "2023-W42",
+      "2023-W52",
+      "2023-W39",
+      "2023-W39",
+      "2023-W51",
+      "2023-W44",
+      "2023-W48",
+      "2023-W41",
+      "2023-W52",
+      "2023-W52",
+      "2023-W41",
+      "2023-W51",
+      "2023-W46"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 5006,
+      "observed_intervals": 28102,
+      "event_counts": {
+        "latency": 25,
+        "loss": 113
+      },
+      "censored_episodes": 4868,
+      "optimizer_iterations": 32,
+      "zero_observed_interval_episodes": 789
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 82,
+    "blocks": [
+      "2023-W39",
+      "2023-W37",
+      "2023-W39",
+      "2023-W46",
+      "2023-W52",
+      "2023-W42",
+      "2023-W49",
+      "2023-W42",
+      "2023-W48",
+      "2023-W44",
+      "2023-W40",
+      "2023-W39",
+      "2023-W49",
+      "2023-W47",
+      "2023-W41",
+      "2023-W40"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 3722,
+      "observed_intervals": 22295,
+      "event_counts": {
+        "latency": 20,
+        "loss": 71
+      },
+      "censored_episodes": 3631,
+      "optimizer_iterations": 27,
+      "zero_observed_interval_episodes": 516
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 83,
+    "blocks": [
+      "2023-W45",
+      "2023-W51",
+      "2023-W45",
+      "2023-W43",
+      "2023-W37",
+      "2023-W43",
+      "2023-W48",
+      "2023-W38",
+      "2023-W47",
+      "2023-W44",
+      "2023-W39",
+      "2023-W43",
+      "2023-W49",
+      "2023-W45",
+      "2023-W51",
+      "2023-W51"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 5157,
+      "observed_intervals": 27791,
+      "event_counts": {
+        "latency": 22,
+        "loss": 96
+      },
+      "censored_episodes": 5039,
+      "optimizer_iterations": 26,
+      "zero_observed_interval_episodes": 809
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 84,
+    "blocks": [
+      "2023-W42",
+      "2023-W37",
+      "2023-W40",
+      "2023-W47",
+      "2023-W52",
+      "2023-W39",
+      "2023-W41",
+      "2023-W47",
+      "2023-W48",
+      "2023-W47",
+      "2023-W37",
+      "2023-W48",
+      "2023-W47",
+      "2023-W49",
+      "2023-W48",
+      "2023-W38"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 3886,
+      "observed_intervals": 22606,
+      "event_counts": {
+        "latency": 17,
+        "loss": 100
+      },
+      "censored_episodes": 3769,
+      "optimizer_iterations": 30,
+      "zero_observed_interval_episodes": 538
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 85,
+    "blocks": [
+      "2023-W40",
+      "2023-W39",
+      "2023-W44",
+      "2023-W47",
+      "2023-W47",
+      "2023-W47",
+      "2023-W51",
+      "2023-W40",
+      "2023-W48",
+      "2023-W37",
+      "2023-W52",
+      "2023-W52",
+      "2023-W50",
+      "2023-W49",
+      "2023-W50",
+      "2023-W46"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 4558,
+      "observed_intervals": 24321,
+      "event_counts": {
+        "latency": 21,
+        "loss": 103
+      },
+      "censored_episodes": 4434,
+      "optimizer_iterations": 28,
+      "zero_observed_interval_episodes": 733
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 86,
+    "blocks": [
+      "2023-W38",
+      "2023-W43",
+      "2023-W38",
+      "2023-W46",
+      "2023-W41",
+      "2023-W45",
+      "2023-W38",
+      "2023-W41",
+      "2023-W39",
+      "2023-W45",
+      "2023-W51",
+      "2023-W39",
+      "2023-W52",
+      "2023-W41",
+      "2023-W46",
+      "2023-W46"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 4219,
+      "observed_intervals": 24918,
+      "event_counts": {
+        "latency": 10,
+        "loss": 67
+      },
+      "censored_episodes": 4142,
+      "optimizer_iterations": 26,
+      "zero_observed_interval_episodes": 599
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 87,
+    "blocks": [
+      "2023-W50",
+      "2023-W46",
+      "2023-W39",
+      "2023-W40",
+      "2023-W50",
+      "2023-W47",
+      "2023-W48",
+      "2023-W44",
+      "2023-W38",
+      "2023-W41",
+      "2023-W50",
+      "2023-W41",
+      "2023-W48",
+      "2023-W48",
+      "2023-W39",
+      "2023-W48"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 4226,
+      "observed_intervals": 23442,
+      "event_counts": {
+        "latency": 23,
+        "loss": 70
+      },
+      "censored_episodes": 4133,
+      "optimizer_iterations": 30,
+      "zero_observed_interval_episodes": 639
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 88,
+    "blocks": [
+      "2023-W52",
+      "2023-W41",
+      "2023-W40",
+      "2023-W49",
+      "2023-W49",
+      "2023-W50",
+      "2023-W46",
+      "2023-W44",
+      "2023-W49",
+      "2023-W38",
+      "2023-W44",
+      "2023-W52",
+      "2023-W38",
+      "2023-W50",
+      "2023-W37",
+      "2023-W47"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 4487,
+      "observed_intervals": 23905,
+      "event_counts": {
+        "latency": 22,
+        "loss": 81
+      },
+      "censored_episodes": 4384,
+      "optimizer_iterations": 26,
+      "zero_observed_interval_episodes": 703
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 89,
+    "blocks": [
+      "2023-W42",
+      "2023-W49",
+      "2023-W47",
+      "2023-W40",
+      "2023-W39",
+      "2023-W44",
+      "2023-W46",
+      "2023-W41",
+      "2023-W42",
+      "2023-W47",
+      "2023-W47",
+      "2023-W38",
+      "2023-W51",
+      "2023-W46",
+      "2023-W38",
+      "2023-W37"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 3940,
+      "observed_intervals": 23073,
+      "event_counts": {
+        "latency": 10,
+        "loss": 66
+      },
+      "censored_episodes": 3864,
+      "optimizer_iterations": 28,
+      "zero_observed_interval_episodes": 565
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 90,
+    "blocks": [
+      "2023-W45",
+      "2023-W50",
+      "2023-W49",
+      "2023-W47",
+      "2023-W41",
+      "2023-W52",
+      "2023-W45",
+      "2023-W39",
+      "2023-W40",
+      "2023-W38",
+      "2023-W48",
+      "2023-W42",
+      "2023-W47",
+      "2023-W38",
+      "2023-W39",
+      "2023-W50"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 3957,
+      "observed_intervals": 22367,
+      "event_counts": {
+        "latency": 17,
+        "loss": 75
+      },
+      "censored_episodes": 3865,
+      "optimizer_iterations": 25,
+      "zero_observed_interval_episodes": 573
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 91,
+    "blocks": [
+      "2023-W44",
+      "2023-W52",
+      "2023-W48",
+      "2023-W51",
+      "2023-W37",
+      "2023-W39",
+      "2023-W50",
+      "2023-W38",
+      "2023-W49",
+      "2023-W52",
+      "2023-W52",
+      "2023-W50",
+      "2023-W40",
+      "2023-W51",
+      "2023-W52",
+      "2023-W49"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 4780,
+      "observed_intervals": 24824,
+      "event_counts": {
+        "latency": 32,
+        "loss": 117
+      },
+      "censored_episodes": 4631,
+      "optimizer_iterations": 27,
+      "zero_observed_interval_episodes": 802
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 92,
+    "blocks": [
+      "2023-W38",
+      "2023-W48",
+      "2023-W47",
+      "2023-W46",
+      "2023-W37",
+      "2023-W51",
+      "2023-W47",
+      "2023-W45",
+      "2023-W52",
+      "2023-W46",
+      "2023-W39",
+      "2023-W47",
+      "2023-W42",
+      "2023-W43",
+      "2023-W46",
+      "2023-W37"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 4600,
+      "observed_intervals": 25967,
+      "event_counts": {
+        "latency": 11,
+        "loss": 92
+      },
+      "censored_episodes": 4497,
+      "optimizer_iterations": 27,
+      "zero_observed_interval_episodes": 693
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 93,
+    "blocks": [
+      "2023-W41",
+      "2023-W45",
+      "2023-W39",
+      "2023-W45",
+      "2023-W43",
+      "2023-W42",
+      "2023-W38",
+      "2023-W46",
+      "2023-W47",
+      "2023-W47",
+      "2023-W44",
+      "2023-W38",
+      "2023-W43",
+      "2023-W44",
+      "2023-W51",
+      "2023-W43"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 4930,
+      "observed_intervals": 28106,
+      "event_counts": {
+        "latency": 10,
+        "loss": 80
+      },
+      "censored_episodes": 4840,
+      "optimizer_iterations": 27,
+      "zero_observed_interval_episodes": 713
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 94,
+    "blocks": [
+      "2023-W43",
+      "2023-W44",
+      "2023-W46",
+      "2023-W41",
+      "2023-W51",
+      "2023-W37",
+      "2023-W52",
+      "2023-W43",
+      "2023-W49",
+      "2023-W49",
+      "2023-W39",
+      "2023-W50",
+      "2023-W39",
+      "2023-W49",
+      "2023-W47",
+      "2023-W44"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 4915,
+      "observed_intervals": 26221,
+      "event_counts": {
+        "latency": 27,
+        "loss": 97
+      },
+      "censored_episodes": 4791,
+      "optimizer_iterations": 29,
+      "zero_observed_interval_episodes": 780
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 95,
+    "blocks": [
+      "2023-W46",
+      "2023-W52",
+      "2023-W47",
+      "2023-W44",
+      "2023-W43",
+      "2023-W45",
+      "2023-W47",
+      "2023-W47",
+      "2023-W38",
+      "2023-W49",
+      "2023-W49",
+      "2023-W50",
+      "2023-W47",
+      "2023-W37",
+      "2023-W48",
+      "2023-W41"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 4952,
+      "observed_intervals": 26676,
+      "event_counts": {
+        "latency": 17,
+        "loss": 103
+      },
+      "censored_episodes": 4832,
+      "optimizer_iterations": 28,
+      "zero_observed_interval_episodes": 756
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 96,
+    "blocks": [
+      "2023-W46",
+      "2023-W39",
+      "2023-W45",
+      "2023-W39",
+      "2023-W44",
+      "2023-W47",
+      "2023-W49",
+      "2023-W52",
+      "2023-W47",
+      "2023-W37",
+      "2023-W51",
+      "2023-W48",
+      "2023-W41",
+      "2023-W40",
+      "2023-W52",
+      "2023-W52"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 4654,
+      "observed_intervals": 26015,
+      "event_counts": {
+        "latency": 21,
+        "loss": 110
+      },
+      "censored_episodes": 4523,
+      "optimizer_iterations": 33,
+      "zero_observed_interval_episodes": 704
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 97,
+    "blocks": [
+      "2023-W40",
+      "2023-W48",
+      "2023-W40",
+      "2023-W51",
+      "2023-W50",
+      "2023-W40",
+      "2023-W43",
+      "2023-W47",
+      "2023-W45",
+      "2023-W48",
+      "2023-W47",
+      "2023-W40",
+      "2023-W40",
+      "2023-W40",
+      "2023-W43",
+      "2023-W37"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 3728,
+      "observed_intervals": 21680,
+      "event_counts": {
+        "latency": 13,
+        "loss": 80
+      },
+      "censored_episodes": 3635,
+      "optimizer_iterations": 27,
+      "zero_observed_interval_episodes": 543
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 98,
+    "blocks": [
+      "2023-W38",
+      "2023-W41",
+      "2023-W52",
+      "2023-W37",
+      "2023-W47",
+      "2023-W37",
+      "2023-W48",
+      "2023-W51",
+      "2023-W49",
+      "2023-W52",
+      "2023-W42",
+      "2023-W43",
+      "2023-W41",
+      "2023-W52",
+      "2023-W51",
+      "2023-W38"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 4364,
+      "observed_intervals": 24413,
+      "event_counts": {
+        "latency": 20,
+        "loss": 118
+      },
+      "censored_episodes": 4226,
+      "optimizer_iterations": 29,
+      "zero_observed_interval_episodes": 676
+    },
+    "coefficient_comparison": "complete"
+  },
+  {
+    "kind": "week_bootstrap",
+    "replicate": 99,
+    "blocks": [
+      "2023-W40",
+      "2023-W43",
+      "2023-W51",
+      "2023-W45",
+      "2023-W44",
+      "2023-W51",
+      "2023-W43",
+      "2023-W46",
+      "2023-W41",
+      "2023-W39",
+      "2023-W46",
+      "2023-W40",
+      "2023-W51",
+      "2023-W52",
+      "2023-W40",
+      "2023-W48"
+    ],
+    "fit_summary": {
+      "partition_role": "training",
+      "episodes": 4859,
+      "observed_intervals": 27187,
+      "event_counts": {
+        "latency": 19,
+        "loss": 90
+      },
+      "censored_episodes": 4750,
+      "optimizer_iterations": 32,
+      "zero_observed_interval_episodes": 771
+    },
+    "coefficient_comparison": "complete"
+  }
+]

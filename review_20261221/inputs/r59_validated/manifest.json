@@ -1,0 +1,72 @@
+{
+  "status": "EXECUTED_VALIDATION_DIAGNOSTICS_NOT_RECALIBRATION",
+  "cohort": 383,
+  "original_test_cohort": 821,
+  "horizons_minutes": [
+    10,
+    30,
+    60
+  ],
+  "methods": [
+    "frozen_logistic",
+    "recent_rate",
+    "updated_logistic",
+    "forward_logistic",
+    "continuous_isotonic"
+  ],
+  "bin_edges": [
+    0.0,
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9,
+    0.95,
+    1.0
+  ],
+  "scope_rows": 195,
+  "uncertainty": "1000synchronizedasrecordeddaybootstrap;Grefit;finitefitconditionalpercentiles;notindependentcampaignCI",
+  "bootstrap_draws": 1000,
+  "bootstrap_seed": 59059,
+  "calendar_days": 14,
+  "fitted_predictor_on_evaluation": false,
+  "ipcw_convention": "censorfirstpostboundaryG;floor.001",
+  "tolerances": {
+    "logit_clip": 1e-06,
+    "constant_logit_range": 1e-10,
+    "condition_limit": 1000000000000.0,
+    "normalized_score_tolerance": 1e-10
+  },
+  "source_sha256": {
+    "scripts/analyze_r59_calibration.py": "dc5f88057127925244e0874857e904cc1685abd4861e66bf1d507289580418d2",
+    "docs/r59_calibration_protocol.md": "a24b3f577a5e5f8de824ee73ea8119453181189836fda7a8e871bbc6404cd2ea",
+    "src/leo_service_survival/metrics.py": "082f32d74926370eb39a0ef4c0fac5aa702b3aadc87bba2887b0e6338afd516b",
+    "results/reviewer_prediction_release/wetlinks_all_pipeline_horizon_predictions.csv.gz": "7a21c54e059da3f2376a9b96113fa735a8173b3f09c7167e1dbfb678f0ef2c21",
+    "results/r52_stable_isotonic/forecast_curves.csv": "27d3ae4e42407b0ea6f4223c6f0dcdc530939409a1752272255d46ebb5c8445c",
+    "results/r38_calibration/fixed_coefficients.csv": "db948e7a5795d00a3ade408b2d8894d216b13c07b80a5aee75f7832fa0e6b4d7",
+    "results/r38_calibration/forward_coefficients.csv": "0114bc75a7a3cd22749a70533ca3a21165cee2afff6e55eef96f61386ea15c14",
+    "results/r50_explainability/manifest.json": "d3ac7398960ddc40a87f48ba2298a863bf9993169228bd29d6dfb3b614ec0e61",
+    "results/r50_explainability/selected_episodes.csv": "642c67c9b61785f6b8ebe67070d8c5c7b57aa15f27bd58cb4efadaf8a083d33c",
+    "results/reviewer_prediction_release/wetlinks_preimputation_feature_coverage.csv": "9fae19ec052f2258924c7241beab3a9278379f0a34d7e5c1c1def81a39c1f26f",
+    "src/leo_service_survival/data.py": "50da8b3b5fce2ee906480a63ab92cb5ad4836dc1d186e6d59582f679b3dcd2af",
+    "src/leo_service_survival/parameters.py": "f7336dbfdeace20a9174ff0364b88e71c238061d14795fd2d5b159ff6300b71f"
+  },
+  "output_sha256": {
+    "calibration_diagnostics.csv": "737f5a753a678de5b20fbce66060d00797d8f19a12d8dfae45184cb47fb11c84",
+    "conditional_day_intervals.csv": "229b9b129ae4faa6c5c376f2d52f9b243d8019207968b39578110de2d7fbb55b",
+    "day_bootstrap_diagnostics.csv.gz": "1573887b275e30698ac63a98c150cb96f0126ad41dbbd44efef3472dc6a6f31b",
+    "day_bootstrap_reliability.csv.gz": "0dbe76bcd8b5c80996c931cfd49a09867feeb4b1c84f9cc30b73fca9e021b6f7",
+    "evaluation_predictions.csv.gz": "f141055c546dc908294e0e476f71444cdb5447516058a085c8c3d14b08e717f7",
+    "metadata_alignment.json": "83e6fb8c5c400062fcd328a58bc445ecd1a3f7b345fa10a18b1d07d22abe0013",
+    "reliability_bins.csv": "9d8ca9a774e8193168b6b830ef40de1d65fdf165d54ee705f230ea8698286981",
+    "reliability_day_intervals.csv": "7aeb56bde104ee3e866f5fdc217da7d9d3c873b173a13fcbefe736b490e123d5",
+    "reliability_diagram.pdf": "697c3311b404e20de2aeb80da6a56ee348c2078ec4b72e56372a9380b2b1c5b3",
+    "reliability_diagram.png": "5cb27e77db419ce80799ec7c8bc2ad52428d13eee20be2e5e95a8452d91e69ce",
+    "synchronized_day_draws.csv": "9dbd489c49c035a67823602a7841e2d6c212614ac5c7003bd5390f9c621c68f9",
+    "verified_episode_calendar.csv": "6f0668a8aa9a20586cec0b597cff69057015a818c585fc34bd71c7e0152f0ca7"
+  }
+}

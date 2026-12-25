@@ -1,0 +1,13 @@
+role,horizon_bins,episodes,observed_events,known_at_horizon,known_failures,known_survivors,unknown_at_horizon,cause_loss,cause_latency,cause_joint,cause_censored,calibration_fitted
+calibration,1,816,29,732,4,728,84,28,1,0,787,True
+calibration,2,816,29,664,5,659,152,28,1,0,787,True
+calibration,3,816,29,594,10,584,222,28,1,0,787,True
+calibration,4,816,29,560,12,548,256,28,1,0,787,True
+calibration,5,816,29,502,14,488,314,28,1,0,787,True
+calibration,6,816,29,471,17,454,345,28,1,0,787,True
+calibration,7,816,29,441,18,423,375,28,1,0,787,True
+calibration,8,816,29,406,21,385,410,28,1,0,787,True
+calibration,9,816,29,377,23,354,439,28,1,0,787,True
+calibration,10,816,29,352,24,328,464,28,1,0,787,True
+calibration,11,816,29,330,28,302,486,28,1,0,787,True
+calibration,12,816,29,307,29,278,509,28,1,0,787,True

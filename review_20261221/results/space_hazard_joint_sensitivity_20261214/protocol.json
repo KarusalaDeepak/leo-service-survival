@@ -1,0 +1,50 @@
+{
+  "scope": "deterministic scenario sensitivity, not physical coefficient estimation",
+  "source_archive": "P01_Risk_Aware_Visibility_Corrected_Code_943efb2_2026-11-05.zip",
+  "source_archive_sha256": "695c0d37cdf2a12ac35e4fe7a230fdae3c5233ed58bb68ab80dd9c243809be34",
+  "reconstructed_scenario_start_utc": "2026-02-18T07:41:34.084067+00:00",
+  "site_latitude_deg": 16.5062,
+  "site_longitude_deg": 80.648,
+  "duration_s": 7200,
+  "time_step_s": 15,
+  "contact_windows": 447,
+  "alpha_grid": {
+    "ALPHA_GEO": [
+      0.0005,
+      0.001,
+      0.002
+    ],
+    "ALPHA_BEAM": [
+      0.001,
+      0.002,
+      0.004
+    ],
+    "ALPHA_RAIN": [
+      0.003,
+      0.005,
+      0.008
+    ]
+  },
+  "grid_scenarios": 27,
+  "declared_beam_proxy_trigger_samples_at_nominal_configuration": 0,
+  "maximum_sampled_angular_rate_deg_s": 1.023103905129559,
+  "beam_proxy_trigger_threshold_deg_s": 1.2,
+  "nominal_mean_eust_s": 322.0295495782703,
+  "grid_mean_eust_min_s": 260.30874316320995,
+  "grid_mean_eust_max_s": 366.98924021752345,
+  "grid_mean_eust_range_s": 106.68049705431349,
+  "average_contact_eust_scenario_width_s": 106.68049705431345,
+  "median_contact_eust_scenario_width_s": 109.16603600039116,
+  "average_contact_eust_scenario_min_s": 260.30874316320995,
+  "average_contact_eust_scenario_max_s": 366.98924021752345,
+  "max_additive_vs_component_product_survival_abs_difference": 3.3306690738754696e-16,
+  "uncertainty_interpretation": "The coefficient combinations have no justified probability weights; report min-max scenario envelopes only, not 95% confidence or credible intervals.",
+  "alternative_formulation_interpretation": "Product of independent component survivals is algebraically equivalent to the additive cause-specific hazard model when each component survival is exp(-integrated component hazard); this verifies implementation equivalence, not an empirically distinct hazard functional form.",
+  "limitations": [
+    "Reconstructed start time is inferred from an archived contact row, not the exact accepted-paper run.",
+    "All contacts share one reconstructed geometry scenario and are not independent observations.",
+    "The coefficient grid uses ranges declared in the archived configuration, not validated physical bounds.",
+    "No coefficient probability distributions are justified by available independent physical evidence.",
+    "No empirical physical hazard calibration or alternative non-equivalent physical model validation is claimed."
+  ]
+}
