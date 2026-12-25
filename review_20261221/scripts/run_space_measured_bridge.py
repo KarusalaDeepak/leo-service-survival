@@ -158,8 +158,16 @@ def main():
     if (OUT/'manifest.json').exists():
         raise FileExistsError(f"Completed results already exist at {OUT}")
     contacts=pd.read_csv(ROOT/'results/orbit_refresh_20261213/contacts.csv',dtype={'sat':str})
-    profile=make_orbital_profiles()
-    profile.to_csv(OUT/'contact_profiles.csv',index=False)
+    packaged = ROOT/'inputs/contact_profiles.csv'
+    if packaged.exists():
+        import shutil
+        if sha(packaged) != '2f5061ace2d825d3cd96bd6e97375306e6e6fddbc91532f4c26344fa53e4b76e' or sha(ROOT/'results/orbit_refresh_20261213/contacts.csv') != 'eecd83f61e2e72e9755484887e4a44b687a075a0d543bd6ca19e2c1d1575d48c':
+            raise ValueError('Orbital profiles or contact inventory differ from the frozen E1 inputs')
+        profile=pd.read_csv(packaged,dtype={'sat':str},float_precision='round_trip')
+        shutil.copyfile(packaged,OUT/'contact_profiles.csv')
+    else:
+        profile=make_orbital_profiles()
+        profile.to_csv(OUT/'contact_profiles.csv',index=False)
     predictions=pd.read_csv(rc.FROZEN/'results/r59_calibration/validated/evaluation_predictions.csv.gz')
     cal=pd.read_csv(rc.FROZEN/'results/r59_calibration/validated/verified_episode_calendar.csv')
     pool=rc.prediction_pool()
@@ -280,7 +288,9 @@ def main():
       claim_boundary='The WetLinks-to-orbit assignment is synthetic and asynchronous; this is not synchronized spacecraft RF or EO mission validation',
       files={'contacts':'results/orbit_refresh_20261213/contacts.csv','predictions':str((rc.FROZEN/'results/r59_calibration/validated/evaluation_predictions.csv.gz').relative_to(ROOT)),
              'verified_calendar':str((rc.FROZEN/'results/r59_calibration/validated/verified_episode_calendar.csv').relative_to(ROOT))},
-      source_sha256={'tle':sha(TLE),'contacts':sha(ROOT/'results/orbit_refresh_20261213/contacts.csv')})
+      source_sha256={'tle':None if packaged.exists() else sha(TLE),
+                     'profiles':sha(OUT/'contact_profiles.csv'),
+                     'contacts':sha(ROOT/'results/orbit_refresh_20261213/contacts.csv')})
     (OUT/'protocol.json').write_text(json.dumps(protocol,indent=2)+'\n')
     print(summary.to_string(index=False))
     print('E1 rows',len(e1),'unique contacts',e1.key.nunique(),'measured episode days',episode_summary.day.nunique())

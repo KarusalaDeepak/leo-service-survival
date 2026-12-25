@@ -21,7 +21,7 @@ import pandas as pd
 from review_common import ROOT, sha, dump
 
 SCRIPTS = Path(__file__).resolve().parent
-SRC = ROOT / "src"
+SRC = ROOT / "support/frozen_r61/src"
 if str(SRC) not in sys.path:
     sys.path.insert(0, str(SRC))
 if str(SCRIPTS) not in sys.path:
@@ -33,7 +33,6 @@ from run_athens_transfer import FEATURES, HORIZONS, make_episodes, score
 from evaluate_lens_transfer import predict_saved
 
 MODEL = ROOT / "results/athens_common_input_transfer_20261213/frozen_reduced_model.json"
-WETLINKS = ROOT / "upstream/paper2/data/external/wetlinks_dataset/Preprocessed_Data"
 DEFAULT_PING = Path("data/oneweb_extract/202501/ping/202501/ping-oneweb-gw-250107-075911.txt")
 DEFAULT_OUT = ROOT / "results/oneweb_jan2025_transfer_20261214_reconciled"
 DEFAULT_AIM_DIR = Path("data/oneweb_extract/202501/aim/202501")
@@ -258,13 +257,8 @@ def main() -> None:
         if (args.outdir / name).exists():
             raise FileExistsError(f"retain first OneWeb evaluation: {args.outdir / name}")
 
-    from leo_service_survival.data import build_wetlinks_episodes, calendar_block_split
-    from leo_service_survival.models import KaplanMeierModel, DiscreteHazardModel
-
     if not MODEL.is_file():
         raise FileNotFoundError(f"frozen WetLinks reduced-feature model missing: {MODEL}")
-    if not WETLINKS.is_dir():
-        raise FileNotFoundError(f"WetLinks source not found: {WETLINKS}")
     reg, audit = parse_ping_trace(args.ping_file, interval_seconds=args.interval_seconds)
     # Parse only the first four AIM columns: some archive rows contain an
     # unquoted JSON field with commas, so a generic CSV parser shifts columns.
@@ -376,7 +370,7 @@ def main() -> None:
         "episode_count": len(frame),
         "event_count": int(frame.event.sum()),
         "censoring_reasons": frame.censor_reason.value_counts().to_dict(),
-        "wetlinks_training_source": str(WETLINKS),
+        "wetlinks_training_source": "WetLinks (frozen model only; no raw training data required)",
     })
     print("Coverage:", audit)
     print("Paired AIM/SINR context:", rf_summary)
