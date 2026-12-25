@@ -1,0 +1,14 @@
+{
+  "arms": 20,
+  "cases": 32,
+  "elapsed_seconds": 192.47118383299676,
+  "hashes": {
+    "means.csv": "3ea844d97ed669d65f48d6630511f2cfbc8861dec9a7d48a81dd5afb7a7c68be",
+    "paired_intervals.csv": "1fd632d762822889d8db0d31373700d4090b701199d371b788d51f95c5b4102c",
+    "runs.csv": "e0574ff28afcc573212d368c8437d1ebdda50aba517c07b5b8e9802c683ccf63"
+  },
+  "interpretation": "Immediate-dispatch mechanism diagnostic only; not a rolling-planner re-evaluation.",
+  "protocol_sha256": "431f2270623c47f6f27a41743693a0359f1b692dc3f8e83b7a01caa1d258a4c7",
+  "runs": 640,
+  "status": "EXECUTED"
+}

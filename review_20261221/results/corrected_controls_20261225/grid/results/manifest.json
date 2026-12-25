@@ -1,0 +1,45 @@
+{
+  "arms_by_config": {
+    "anchor": 21,
+    "fleet10": 7,
+    "fleet40": 7,
+    "load1": 7,
+    "mask20": 7,
+    "priority_skew": 7,
+    "stations2": 7,
+    "stations8": 7,
+    "tight_buffer": 7,
+    "tight_deadlines": 7
+  },
+  "cases": 320,
+  "code_sha256": "7fafa2eeeb5e25493be7d4984d1d9ae3e07fa179aaeed84bceb21a8aab302e7b",
+  "dose_levels": [
+    0.0,
+    0.1,
+    0.244,
+    0.4
+  ],
+  "elapsed_seconds": 2116.0477105829923,
+  "engine_sha256": "0492af2f2ef68364262dcdf85021724a508f56e077890cc650869d26fcb07b9f",
+  "grid_steps_seconds": [
+    150.0,
+    300.0,
+    450.0,
+    600.0,
+    900.0,
+    1200.0
+  ],
+  "outcome_scope": "simulator mechanisms only; asynchronous service/contact assignment; no RF or mission validation",
+  "output_hashes": {
+    "anchor_action_log.csv": "ed368213a1898e8becc3e805e292e64cd74db20e31c031b1c96d754cc5dd601d",
+    "anchor_decomposition_summary.csv": "9fda4a6490f7b2d7975d8f8e194d42fc8d40398553530b12c6bf080e92f2191c",
+    "anchor_request_decomposition.csv": "60382d6d0735a33bec4df710e50abf77e040a4d474cc11713a2228e8efa1a175",
+    "means.csv": "bf522dcc9d8620442e255798c01ba667217c2a3ec61cc24241294c266b8d0975",
+    "paired_pointwise_intervals.csv": "b9d3dcc7e7ada1acbfea1fb0b25b3575aa62e5b3ec9cb1ce58d31535a52c1178",
+    "runs.csv": "6fae3f6385f23f19212457bf708aeba234d9416912ee6dd4e773679e05c82bf6"
+  },
+  "protocol_sha256": "f9de8566f1204f881c171f961fb38278721fb92458f75469cab76bcc51479499",
+  "runs": 2688,
+  "status": "EXECUTED_EXPLORATORY",
+  "workers": 6
+}

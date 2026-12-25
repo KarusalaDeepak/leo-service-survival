@@ -24,7 +24,7 @@ def main():
     sources={n:hashlib.sha256((ROOT/'scripts'/n).read_bytes()).hexdigest() for n in
              ['expected_service_controls.py','review_rolling_planner.py','review_scheduler.py']}
     protocol=dict(status='EXPLORATORY_CORRECTION_FROZEN_BEFORE_RERUN',job=a.job,
-        fixed_alarm_delay_seconds=300,continuous_curve='linear between (0,1) and sampled knots; constant tail',
+        alarm_delay_seconds=([0,60,300] if a.job=='alarm' else 300),continuous_curve='linear between (0,1) and sampled knots; constant tail',
         integration='exact piecewise integration including conditioning cap and residual-service knots',
         inference='original paired seeds and pointwise bootstrap; primary retains simultaneous intervals',
         scope='simulation correction, not new independent data or confirmatory protocol',source_sha256=sources)

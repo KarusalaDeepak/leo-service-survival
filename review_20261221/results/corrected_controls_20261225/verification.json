@@ -1,0 +1,105 @@
+{
+  "status": "VERIFIED",
+  "total_runs": 4992,
+  "groups": [
+    {
+      "job": "probe",
+      "runs": 640,
+      "unique_keys": [
+        "workload",
+        "assignment",
+        "arm"
+      ],
+      "source_hashes_match": true
+    },
+    {
+      "job": "bridge",
+      "runs": 224,
+      "unique_keys": [
+        "workload",
+        "assignment",
+        "arm"
+      ],
+      "source_hashes_match": true
+    },
+    {
+      "job": "grid",
+      "runs": 2688,
+      "unique_keys": [
+        "config",
+        "workload",
+        "assignment",
+        "arm"
+      ],
+      "source_hashes_match": true
+    },
+    {
+      "job": "primary",
+      "runs": 960,
+      "unique_keys": [
+        "case",
+        "arm"
+      ],
+      "source_hashes_match": true
+    },
+    {
+      "job": "alarm",
+      "runs": 480,
+      "unique_keys": [
+        "workload",
+        "assignment",
+        "alarm",
+        "rho",
+        "arm"
+      ],
+      "source_hashes_match": true
+    }
+  ],
+  "primary_all_scientific_fields_and_action_hashes": "MATCH",
+  "primary_simultaneous_intervals": "MATCH",
+  "immediate_non_linear_arms": "MATCH",
+  "output_sha256": {
+    "alarm/correction_protocol.json": "f0b545b4305793b929da70284ebdaa2ed84bf9d31e6917b12a7c777e22a86b20",
+    "alarm/runs.csv": "1bc09715531a7e84ae6a4f278581580ef968d5a2e29e62e9f2e2ce5ea930ff19",
+    "alarm_contrasts.csv": "023885715e8186e8d6efd91e1ad55c389a6194f421c0c7b9981cd23aa533322e",
+    "bridge/correction_protocol.json": "c77081479a81211029a5d35874255b7a8b0c13b0aa43304034b8b51203a3a19b",
+    "bridge/protocol.md": "c77081479a81211029a5d35874255b7a8b0c13b0aa43304034b8b51203a3a19b",
+    "bridge/results/manifest.json": "0379d6f7caa55cb7df2b190a8758656938f8cd06133b5b75f91160fe8e1294e9",
+    "bridge/results/means.csv": "e10ca6590c783f24b61ed66d32d931e487df037ed97a5b6217700f8d9eacb1fe",
+    "bridge/results/paired_intervals.csv": "ee66040aff56e85b18c02d52b2293d0a215e478b25855e7d5d225ad570f5fad8",
+    "bridge/results/runs.csv": "3bc480cd45c72b7785e1bc68a6654d52359077c7048e3b91968a87dfdd7c6c54",
+    "grid/correction_protocol.json": "f9de8566f1204f881c171f961fb38278721fb92458f75469cab76bcc51479499",
+    "grid/protocol.md": "f9de8566f1204f881c171f961fb38278721fb92458f75469cab76bcc51479499",
+    "grid/results/anchor_action_log.csv": "ed368213a1898e8becc3e805e292e64cd74db20e31c031b1c96d754cc5dd601d",
+    "grid/results/anchor_decomposition_summary.csv": "9fda4a6490f7b2d7975d8f8e194d42fc8d40398553530b12c6bf080e92f2191c",
+    "grid/results/anchor_request_decomposition.csv": "60382d6d0735a33bec4df710e50abf77e040a4d474cc11713a2228e8efa1a175",
+    "grid/results/manifest.json": "a87d7325a8f75fd6dea596a46469d6c084fe3c2bc245ba9a4caceed173dda520",
+    "grid/results/means.csv": "bf522dcc9d8620442e255798c01ba667217c2a3ec61cc24241294c266b8d0975",
+    "grid/results/paired_pointwise_intervals.csv": "b9d3dcc7e7ada1acbfea1fb0b25b3575aa62e5b3ec9cb1ce58d31535a52c1178",
+    "grid/results/runs.csv": "6fae3f6385f23f19212457bf708aeba234d9416912ee6dd4e773679e05c82bf6",
+    "grid_setting_summary.csv": "5a11cd4c9e40d6125f732f4273d6a6a413a61fd63315084be18e35be566dbc61",
+    "primary/anchor_action_trace_changes.csv": "99db38e42a65f0d1c8d1ab16779ff1cf2eb9b57f0a1a05bbce65c7fe30003708",
+    "primary/anchor_simultaneous_intervals.csv": "b2d878a8f5682973157053261d8d3e4f9c873e6ed425c1c3e369d33ee7d0f587",
+    "primary/correction_protocol.json": "b733949d849af65555fd73e2371781e8004709083ee4601e1e8c033a6352efb8",
+    "primary/manifest.json": "25809430dc813b8884ec3b07061e08d56465b2886bb2d0514306f649bb5668a4",
+    "primary/means.csv": "9968c6f1202948d885f5333e12f1c77687a3105e1c9815cb514b91f2cb8cfe15",
+    "primary/protocol.json": "4f237b7b1011bac9715e9b1d6af6db8568eb5c4539ec6bd72d8ec20815eb8bc5",
+    "primary/runs.csv": "1fc7237759474a1f3eb7e5bfd61bc007171d460c5fb606e91154f070cd6d7931",
+    "primary/traces.jsonl.gz": "82a91f9c4835944c657dd7bbc47fe781fb690f6b4f915cbff1c9b62dee7b132c",
+    "probe/correction_protocol.json": "9328270cafbc2d42a149bb307b7119c8cd307eb8cfebda63da582f1a229e9c58",
+    "probe/manifest.json": "e97be4837bb173ffde3434031fb132d5f04d8f4535ad2a2e8bd110167a752273",
+    "probe/means.csv": "3ea844d97ed669d65f48d6630511f2cfbc8861dec9a7d48a81dd5afb7a7c68be",
+    "probe/paired_intervals.csv": "1fd632d762822889d8db0d31373700d4090b701199d371b788d51f95c5b4102c",
+    "probe/protocol.json": "431f2270623c47f6f27a41743693a0359f1b692dc3f8e83b7a01caa1d258a4c7",
+    "probe/runs.csv": "e0574ff28afcc573212d368c8437d1ebdda50aba517c07b5b8e9802c683ccf63"
+  },
+  "clean_checkout_bridge": {
+    "runs": 224,
+    "scientific_fields_and_action_hashes": "MATCH",
+    "paired_intervals": "MATCH",
+    "wrapper_exit": "COMPLETE",
+    "runtime_excluded": true
+  },
+  "execution_note": "The first probe/bridge/grid/primary executions completed their result files but the wrapper raised a duplicate status-key error while writing its final marker. The wrapper was fixed; validation here checks all actual result records and hashes, not a completion marker. A separate clean-checkout bridge execution checks normal completion.",
+  "scope": "Corrected controls reuse the original workloads and episodes; not independent measurements."
+}

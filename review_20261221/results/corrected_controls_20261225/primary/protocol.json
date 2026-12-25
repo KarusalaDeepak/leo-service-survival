@@ -1,0 +1,25 @@
+{
+  "arms": [
+    "geometry_only",
+    "space_assumed",
+    "measured_frozen"
+  ],
+  "assignment_mode": "ipcw",
+  "common_dispatcher": "CAED rolling portfolio, CRR observed reservation reclamation, full guards, same reservations and same candidate contact set",
+  "evidence_boundary": "WetLinks episodes are hash-assigned to orbital windows and are not synchronized spacecraft RF or mission data.",
+  "hypotheses": [
+    "Measured curves change first contact/chunk actions relative to both geometry-only and SPACE-assumed curves.",
+    "Decision changes improve all four anchor outcomes under a predeclared simultaneous criterion."
+  ],
+  "interval_method": "20,000 two-axis paired bootstrap replicates: resample 8 workloads and 4 assignments independently; anchor familywise alpha=.05 over four outcomes.",
+  "joint_improvement": "For measured-minus-comparator, all four two-sided Bonferroni simultaneous 95% confidence-interval lower bounds must be greater than zero.",
+  "primary_design": "8 generated workloads x 4 hashed episode assignments x 10 orbital settings; all three arms paired within case",
+  "primary_outcomes": [
+    "completed",
+    "high_completed",
+    "delivered_percent",
+    "high_delivered_percent"
+  ],
+  "question": "Do measured service forecasts change contact choices relative to SPACE assumed hazards, and do those changes reach delivered work?",
+  "status": "PREDECLARED_BEFORE_EXECUTION"
+}

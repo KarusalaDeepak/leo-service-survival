@@ -1,0 +1,17 @@
+{
+  "arms": 7,
+  "cases": 32,
+  "code_sha256": "59028c650eb1671845cb2dc1b6fbda39e369fca86047339ed61dee3c78460a2d",
+  "controller_sha256": "06f6f7ae265b421aa7c727fd4ecae7bfced215cad91fe330c7d839536c63d923",
+  "elapsed_seconds": 188.6558745839866,
+  "engine_sha256": "0492af2f2ef68364262dcdf85021724a508f56e077890cc650869d26fcb07b9f",
+  "output_hashes": {
+    "means.csv": "e10ca6590c783f24b61ed66d32d931e487df037ed97a5b6217700f8d9eacb1fe",
+    "paired_intervals.csv": "ee66040aff56e85b18c02d52b2293d0a215e478b25855e7d5d225ad570f5fad8",
+    "runs.csv": "3bc480cd45c72b7785e1bc68a6654d52359077c7048e3b91968a87dfdd7c6c54"
+  },
+  "protocol_sha256": "c77081479a81211029a5d35874255b7a8b0c13b0aa43304034b8b51203a3a19b",
+  "runs": 224,
+  "scope": "Exploratory asynchronous WetLinks/orbit simulation; not independent mission or EO RF evidence.",
+  "status": "EXECUTED"
+}

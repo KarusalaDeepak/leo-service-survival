@@ -1,0 +1,11 @@
+alarm,rho,arm,completed,high_completed,delivered_percent,high_delivered_percent,changed_outcome_pairs
+0,0.0,space_assumed,0.9375,-0.125,-0.5861401800321506,-1.1281126316185812,32
+0,0.0,measured_frozen,0.0,0.0,0.0,0.0,0
+60,0.0,space_assumed,0.96875,-0.125,-0.590104436900899,-1.1281126316185806,32
+60,0.0,measured_frozen,0.0,0.0,0.0,0.0,0
+60,0.5,space_assumed,0.96875,-0.125,-0.5962347350530013,-1.1423912190900685,32
+60,0.5,measured_frozen,0.0,0.0,0.0,0.0,0
+300,0.0,space_assumed,0.96875,-0.125,-0.5714647063360121,-1.1281126316185799,32
+300,0.0,measured_frozen,0.0,0.0,0.0,0.0,0
+300,0.5,space_assumed,0.9375,-0.125,-0.5709846350483605,-1.1428731346730567,32
+300,0.5,measured_frozen,0.0,0.0,0.0,0.0,0

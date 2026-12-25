@@ -56,3 +56,25 @@ arms are unchanged. Timing is excluded from cross-host equality checks.
 The regression tests include analytic integrals, first-boundary continuity,
 independent alarm/grid parameters, and dense numerical quadrature comparisons.
 Raw provider data and manuscript/LaTeX files are not included in this update.
+
+## Verified outputs
+
+The complete corrected outputs are in `results/corrected_controls_20261225/`.
+`verification.json` records all 4,992 cases, source/output hashes, unchanged
+primary outcomes and action hashes, and an independent clean-checkout replay
+of all 224 rolling-control cases. All scientific fields, action hashes and
+paired intervals matched in that replay. All 41 regression tests passed.
+
+The corrected rolling linear arm has +0.96875 completions and -0.622104 byte
+percentage points versus geometry. The immediate linear arm has +1.375
+completions and -0.508762 byte points. The all-setting 150-second grid mean
+is +0.859375 completions and -0.429443 byte points. The corrected alarm sweep
+ranges from +0.9375 to +0.96875 completions and -0.596235 to -0.570985 byte
+points; measured and geometry outcomes remain identical in that sweep.
+
+Four initial job wrappers raised a duplicate-status-key error only when
+writing their final completion marker, after writing all result files.
+The wrapper is fixed. The validator verifies actual complete records rather
+than relying on that marker; the separate clean-checkout rolling rerun and
+alarm sweep completed normally. This bookkeeping issue and its verification
+are retained in `verification.json`.
