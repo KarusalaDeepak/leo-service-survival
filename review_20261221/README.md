@@ -26,14 +26,30 @@ the earlier `review_20261213` package in this repository.
 
 ## Reproduction
 
-Use this directory as an overlay on the repository's `review_20261213`
-release: place the files under `scripts/`, `src/` and `support/` at the same
-relative paths, then follow the December reproduction instructions in
-`review_20261213/DECEMBER_REPRODUCTION.md`. The runners require the frozen
-public prediction derivative and generated contact inputs identified in that
-protocol. Source measurements are not redistributed here. Re-running an
-experiment writes a new result directory; do not overwrite the frozen result
-files in this update.
+From the repository root, use the December Python environment (including
+pytest) and a new output path outside the checkout:
+
+    python review_20261221/scripts/verify_release.py /tmp/leo-replay --workers 4
+
+The runner overlays scripts, src, support and inputs on a scratch copy of
+review_20261213, reconstructs the frozen predictions, runs the tests,
+and compares E1, E5 and all 960 primary E2 runs with the published tables.
+It checks action hashes, outcomes and anchor intervals, excluding wall time.
+The frozen scheduler and its duration-candidate helper must be used together.
+For the optional OneWeb metrics check append `--oneweb /path/to/202501`
+using the extracted January archive (Zenodo 15786348, ping and aim
+subdirectories). Without it only the OneWeb CLI imports are checked.
+The reduced model is loaded as published, not retrained.
+
+The 3,095 derived contact profiles use the December 13 CelesTrak geometry;
+the bridge checks the profile and contact file hashes before replay. This
+reproduces the analysis from generated profiles, not the original TLE fetch.
+The calendar contains only episode identifiers and recorded UTC days for
+the 821 evaluation episodes. This date-only derivative of D. Laniewski et al.,
+WetLinks (TMA 2024, DOI 10.23919/TMA62044.2024.10558998), is distributed
+under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+See results/reviewer_prediction_release/README.md at the repository root
+for attribution. Raw measurements are not bundled.
 
 The `results/` CSV and JSON files are the frozen outputs used in the manuscript
 and supplement. The R61 folder includes its exact workload inputs, all 1,680
