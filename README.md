@@ -1,6 +1,30 @@
 # LEO usable-service survival evaluation
 
-## Current orbital-contact and diagnostic extension — 13 December 2026
+## Current Paper 4 reproduction package — 25 December 2026
+
+Start with [review_20261221](review_20261221/README.md) for the current
+manuscript's code and results. This package overlays the historical December 13
+snapshot; do not substitute historical outputs for the corrected controls.
+
+- [Primary E1/E2 reproduction](review_20261221/README.md#reproduction): contact
+  summaries, all 960 primary policy runs, action hashes and anchor intervals.
+- [Corrected curve, grid and alarm-delay controls](review_20261221/CURVE_CORRECTIONS.md):
+  4,992 executions and the independent rolling-control verification.
+- [Supplement reproduction](review_20261221/SUPPLEMENT_REPRODUCTION.md):
+  raw-data refits, terminal transfer, diagnostics, queue scaling and provenance.
+- [LENS reproduction](review_20261221/results/lens_summary/README.md): the
+  frozen four-site check, with provider archives acquired separately.
+- [Terminal-holdout verification](review_20261221/results/terminal_reproduction_20261225/README.md):
+  content-identified inputs, matching scientific tables and 48 passing release tests.
+- [R61 run-level package](review_20261221/results/r61_rolling_repeat/README.md):
+  exact simulation inputs, 1,680 run records, action/receipt traces and validation.
+
+Raw provider datasets must be obtained separately under their source terms.
+Current results remain conditional replay evidence, not operational EO validation.
+The sections below preserve historical provenance; their version numbers, test
+counts and entry points do not describe the current package unless stated above.
+
+## Historical orbital-contact and diagnostic extension — 13 December 2026
 
 Start with [the audited code and reproduction instructions](review_20261213/README.md). This extension adds 3,424 controlled policy runs, matched forecast ablations, conventional and bounded optimization baselines, and censoring/site/monotonicity diagnostics. It does not establish a joint delivery advantage from individualized forecasts or operational EO validation. Manuscripts and raw measurements are excluded. The package documents which older executors it does and does not contain.
 
@@ -21,15 +45,16 @@ action/receipt traces, validation certificates, and input/source provenance.
 The README gives the rerun command, attribution, and data license. No raw
 WetLinks measurements or operational EO records are included.
 
-## Local R5 parameter revision
+## Historical local R5 parameter revision
 
-The working tree includes the unpublished 5 November R5 parameter revision:
+The retained 5 November R5 snapshot includes:
 a development-fitted full-chain predictor, rebuilt endpoint sensitivity,
 training-only nested search/guard audits, and probability-mass correctness under
 hazard clipping. Selected aggregate evidence is in `results/parameter_revision_r5/`.
 Full private inputs and row-level experiments remain outside this checkout.
-See `docs/parameter_revision_results.txt` for results and limitations. No new Git
-release or push has been performed; the published release remains v1.3.1.
+See `docs/parameter_revision_results.txt` for results and limitations. At that
+historical snapshot, no new Git release or push had been performed; the published
+release was v1.3.1. This is not the current release status.
 
 The measured prediction derivative retains its original code hashes.
 `reproduction/empirical_core_v1_3_1/` is an exact read-only source snapshot, not
@@ -142,7 +167,7 @@ acknowledgements, first post-installation packets, full loop latency, and real
 application or EO outcomes. See `prospective_trial/STATUS.json` and
 `REDISTRIBUTION_BOUNDARY.md` for the exact boundary.
 
-## Reproduce the primary evaluation
+## Historical integrated-runner evaluation
 
 Obtain each dataset from its cited source and retain its original license and
 attribution. Then run the evaluation into new, empty output directories:
@@ -201,14 +226,15 @@ adapters](docs/public_trace_adapters.md) before obtaining or using any input.
 
 ## Reproducibility snapshot
 
-The public repository contains frozen artifacts through 21 December 2026,
+The public repository contains frozen artifacts and corrections through 25 December 2026,
 including the complete Paper 4 R61 run-level records and licensed inputs. The
 dated release documentation states each experiment's scope and reproducibility
 limits.
 
 ## Citation
 
-Use [CITATION.cff](CITATION.cff). This reviewer archive is version `1.3.1`.
+Use [CITATION.cff](CITATION.cff) for the historical version `1.3.1`;
+identify the checkout revision separately when citing the current Paper 4 package.
 The GitHub repository is public. Repository visibility and source-code reuse
 rights remain separate; no open-source license is asserted for author-written
 code unless a specific directory or file says otherwise.
