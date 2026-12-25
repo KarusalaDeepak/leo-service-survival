@@ -1,0 +1,4 @@
+workload,assignment,setup_overhead_s,arm,completed,high_completed,delivered_percent,high_delivered_percent,chunk_actions
+7207,7204,10,geometry_only,31,16,35.407330408072,33.65228629171642,218
+7207,7204,10,space_assumed,31,16,35.407330408072,33.65228629171642,218
+7207,7204,10,measured_frozen,31,16,35.407330408072,33.65228629171642,218
