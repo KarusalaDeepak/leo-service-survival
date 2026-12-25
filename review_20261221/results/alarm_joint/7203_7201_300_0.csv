@@ -1,0 +1,4 @@
+workload,assignment,setup_overhead_s,alarm,rho,arm,completed,high_completed,delivered_percent,high_delivered_percent,chunk_actions
+7203,7201,10,300,0,geometry_only,44,16,42.33519702912062,62.0207709415571,159
+7203,7201,10,300,0,space_assumed,44,16,41.54947451019797,61.60928630498837,219
+7203,7201,10,300,0,measured_frozen,44,16,42.33519702912062,62.0207709415571,159

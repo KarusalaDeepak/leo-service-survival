@@ -29,7 +29,9 @@ def simulate(tasks, job_specs, fixed, contacts, hidden_onsets, storage, policy,
              reservation_plan=None, priority_threshold=8, residual_rate=0.0, queue_key=None,
              *, reserve=True, forecast=True, completion_term=True, deadline_screen=True, capture_decisions=False, reclaim="none",
              planner="off", planning_horizon=1800., protect_high=True, protect_bytes=True,
-             ack_delay=0., external_planner=None, rolling_options=None):
+             ack_delay=0., external_planner=None, rolling_options=None, alarm_lag=300.):
+    if not math.isfinite(alarm_lag) or alarm_lag < 0:
+        raise ValueError("invalid alarm lag")
     if not math.isfinite(ack_delay) or ack_delay < 0:
         raise ValueError("finite nonnegative ACK delay required")
     if planner not in ("off", "rolling"):
@@ -88,7 +90,7 @@ def simulate(tasks, job_specs, fixed, contacts, hidden_onsets, storage, policy,
         push(c.end, "wake", c.key)
         onset = hidden_onsets[c.key]
         if onset < c.end:
-            push(onset + STOP_OFFSET + 300, "detect", c.key)
+            push(onset + STOP_OFFSET + alarm_lag, "detect", c.key)
     for fixed_slots in fixed.values():
         for b, e in fixed_slots:
             push(b, "wake", "fixed")

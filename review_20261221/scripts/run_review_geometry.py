@@ -144,14 +144,14 @@ class ConventionalPlanner:
             return None,None
         return (first['job'],by[first['contact']],first['duration']),None
 
-def validate(result,spec,contacts,hidden,rho,delay,setup_overhead=10.):
+def validate(result,spec,contacts,hidden,rho,delay,setup_overhead=10.,alarm_lag=300.):
     by={c.key:c for c in contacts};jobs={j['id']:j for j in spec['jobs']};remaining={j:jv['volume'] for j,jv in jobs.items()}
     intervals=defaultdict(list);acks=result['acknowledgements'];actions=result['actions'];bycontact=defaultdict(list)
     for a in actions:bycontact[a[2]].append(a)
     received=defaultdict(float);done={};last_ack={}
     for ack in acks:
         start,jid,key,duration=bycontact[ack['contact']].pop(0);c=by[key]
-        end=min(start+setup_overhead+duration,hidden[key]+300)
+        end=min(start+setup_overhead+duration,hidden[key]+alarm_lag)
         assert math.isclose(ack['received_at'],end,abs_tol=1e-7)
         assert math.isclose(ack['time'],end+delay,abs_tol=1e-7)
         assert start+1e-7>=last_ack.get(jid,-math.inf)
@@ -159,7 +159,7 @@ def validate(result,spec,contacts,hidden,rho,delay,setup_overhead=10.):
         assert jobs[jid]['ready']<=start and end<=min(c.end,jobs[jid]['deadline'])+1e-7
         payload_start=start+setup_overhead
         before=max(0.,min(end,hidden[key])-payload_start)
-        after=max(0.,min(end,hidden[key]+300)-max(payload_start,hidden[key]))
+        after=max(0.,min(end,hidden[key]+alarm_lag)-max(payload_start,hidden[key]))
         amount=min(remaining[jid],duration*c.rate_gb_s,(before+rho*after)*c.rate_gb_s)
         assert math.isclose(amount,ack['acknowledged_bytes'],abs_tol=1e-7)
         remaining[jid]-=amount;received[jid]+=amount

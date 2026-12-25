@@ -78,7 +78,7 @@ def hazard_curve(elevation: np.ndarray, seconds: np.ndarray, cfg=ASSUMED,
     return np.exp(-cum)
 
 
-def make_orbital_profiles():
+def make_orbital_profiles(contacts=None):
     """Recompute contact-aligned assumed survival from the frozen TLE snapshot."""
     from skyfield.api import EarthSatellite, load, wgs84
     spec_path=ROOT/'src/leo_service_survival/eo_geometry_extension.py'
@@ -89,7 +89,8 @@ def make_orbital_profiles():
     ts=load.timescale(builtin=True)
     epoch=ts.from_datetime(datetime.fromisoformat(START.replace('Z','+00:00')))
     coarse=np.arange(0,86401,10,dtype=float); coarse_times=epoch+coarse/86400
-    contacts=pd.read_csv(ROOT/'results/orbit_refresh_20261213/contacts.csv',dtype={'sat':str})
+    if contacts is None:
+        contacts=pd.read_csv(ROOT/'results/orbit_refresh_20261213/contacts.csv',dtype={'sat':str})
     profiles=[]
     for name,l1,l2 in entries:
         sid=str(int(l1[2:7])); sat=EarthSatellite(l1,l2,name,ts)
